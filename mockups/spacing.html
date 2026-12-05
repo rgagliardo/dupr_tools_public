@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Spacing scale mockup</title>
+<style>
+  :root {
+    --bg:#0d0e15; --panel:#13141e; --panel-2:#1a1b28; --line:#222233; --line-soft:#333;
+    --txt:#fff; --txt-2:#c8c8d8; --txt-mid:#9898b0; --txt-dim:#8a8aa0; --cyan:#00e5ff; --red:#ff6b6b;
+    --cc-bg:#0b0c0f; --cc-panel:#15171c; --cc-panel-2:#1a1c22; --cc-line:#262931; --cc-ink:#f5f5f7; --cc-dim:#a1a1aa; --cc-degr:#ffd60a;
+    --font-sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --grid:rgba(0,229,255,.16);
+  }
+  :root[data-theme="light"] {
+    --bg:#fafafa; --panel:#fff; --panel-2:#f7f7f7; --line:#ebebeb; --line-soft:#d4d4d4;
+    --txt:#222; --txt-2:#484848; --txt-mid:#717171; --txt-dim:#767676; --cyan:#008489; --red:#ff5a5f;
+    --cc-bg:#f2f2f5; --cc-panel:#fff; --cc-panel-2:#f7f7f9; --cc-line:#e5e5ea; --cc-ink:#111; --cc-dim:#6e6e76; --cc-degr:#f5c400;
+    --grid:rgba(0,132,137,.18);
+  }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+    --bg:#fafafa; --panel:#fff; --panel-2:#f7f7f7; --line:#ebebeb; --line-soft:#d4d4d4;
+    --txt:#222; --txt-2:#484848; --txt-mid:#717171; --txt-dim:#767676; --cyan:#008489; --red:#ff5a5f;
+    --cc-bg:#f2f2f5; --cc-panel:#fff; --cc-panel-2:#f7f7f9; --cc-line:#e5e5ea; --cc-ink:#111; --cc-dim:#6e6e76; --cc-degr:#f5c400;
+    --grid:rgba(0,132,137,.18);
+  } }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:16px 16px 48px; background:var(--bg); color:var(--txt); font-family:var(--font-sans); -webkit-font-smoothing:antialiased; }
+  .stamp { font-family:var(--font-mono); font-size:11px; color:var(--txt-dim); letter-spacing:.5px; display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
+  .stamp .btns { display:flex; gap:8px; }
+  .stamp button { font:inherit; color:var(--txt-mid); background:var(--panel); border:1px solid var(--line-soft); line-height:13px; --r:13.5px; border-radius:var(--r); padding:6px calc(10px + var(--r) * .2146 - 1px); cursor:pointer; }
+  .stamp button.on { color:var(--cyan); border-color:var(--cyan); }
+  h1 { font-size:18px; margin:0 0 8px; }
+  h2 { font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--txt-mid); margin:32px 0 8px; }
+  p.lead { font-size:13px; color:var(--txt-mid); margin:0 0 8px; line-height:1.5; max-width:620px; }
+  .row { display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start; margin-bottom:16px; }
+  .cell { flex:0 0 auto; width:300px; }
+  .lab { font-size:10px; font-weight:800; letter-spacing:1.2px; text-transform:uppercase; color:var(--txt-dim); margin:0 0 8px; }
+  .lab b { color:var(--txt-mid); } .lab.after b { color:var(--cyan); }
+  .math { font-family:var(--font-mono); font-size:10.5px; color:var(--txt-dim); margin-top:8px; line-height:1.5; }
+  /* 8px grid overlay (the reel's check) — on each sample, not the page */
+  .sample { position:relative; }
+  .grid .sample::after { content:""; position:absolute; inset:0; pointer-events:none; z-index:5;
+    background-image:linear-gradient(to right, var(--grid) 1px, transparent 1px), linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+    background-size:8px 8px; }
+
+  /* ---- 1 · courtcast hero ---- */
+  .cc { background:var(--cc-panel); border:1px solid var(--cc-line); border-radius:14px; padding:18px; color:var(--cc-ink); margin-bottom:14px; }
+  .cc .kicker { display:inline-block; font-size:12px; font-weight:800; letter-spacing:.6px; text-transform:uppercase; color:rgba(0,0,0,.8); background:var(--cc-degr);
+    line-height:17px; --r:9.3px; padding:5px calc(11px + var(--r) * .2146); border-radius:var(--r); margin-bottom:10px; }
+  .cc .headline { font-size:22px; font-weight:800; line-height:1.22; letter-spacing:-.2px; }
+  .cc .reason { font-size:14px; color:var(--cc-dim); margin-top:6px; }
+  .cc .divider { height:1px; background:var(--cc-line); margin:16px 0; }
+  .cc .condrow { display:flex; flex-wrap:wrap; gap:8px; }
+  .cc .chip { font-family:var(--font-mono); font-size:12.5px; font-weight:600; background:var(--cc-panel-2); border:1px solid var(--cc-line); line-height:18px; --r:15px; border-radius:var(--r); padding:5px calc(11px + var(--r) * .2146 - 1px); }
+  .cc .obscap { font-family:var(--font-mono); font-size:11px; color:var(--cc-dim); margin-top:10px; }
+  .cc .microlabel { font-size:10px; font-weight:800; letter-spacing:1.6px; text-transform:uppercase; color:var(--cc-dim); margin-bottom:10px; }
+  .cc .dayrow { display:flex; align-items:baseline; gap:10px; }
+  .cc .dayrow b { font-size:15px; } .cc .dayrow span { font-size:13px; color:var(--cc-dim); }
+  .cc .strip { display:flex; gap:4px; margin-top:12px; }
+  .cc .strip i { flex:1; height:22px; border-radius:4px; background:var(--cc-panel-2); }
+  .cc .strip i.g { background:#30d158; }
+  /* after: one scale, three values (8 / 16 / 32), gutter 16 */
+  .cc.after { padding:16px; margin-bottom:16px; }
+  .cc.after .kicker { margin-bottom:8px; }
+  .cc.after .reason { margin-top:8px; }
+  .cc.after .obscap { margin-top:8px; }
+  .cc.after .microlabel { margin-bottom:8px; }
+  .cc.after .dayrow { gap:8px; }
+  .cc.after .strip { margin-top:8px; gap:4px; }
+
+  /* ---- 2 · journey page top ---- */
+  .jp { background:var(--bg); padding:0 12px; }
+  .jp h3 { font-size:18px; font-weight:800; letter-spacing:1px; color:var(--cyan); margin:0 0 4px; }
+  .jp .sub { font-size:11px; color:var(--txt-dim); letter-spacing:.5px; text-transform:uppercase; margin-bottom:14px; }
+  .jp .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
+  .jp .crow { display:flex; align-items:center; gap:10px; }
+  .jp .sb { font-size:11px; font-weight:700; line-height:13px; border-radius:7px; padding:3px calc(8px + 7px*.2146); background:rgba(255,107,107,.12); color:var(--red); }
+  .jp .pname { font-weight:800; font-size:14px; letter-spacing:.5px; text-transform:uppercase; }
+  .jp .scores { margin-left:auto; font-weight:700; font-size:14px; }
+  .jp .jrow { display:flex; align-items:center; gap:10px; margin-top:10px; padding-top:10px; border-top:1px solid var(--line); }
+  .jp .jlabel { font-size:10px; letter-spacing:1px; color:var(--txt-dim); text-transform:uppercase; }
+  .jp .jcta { margin-left:auto; font-size:10px; font-weight:700; letter-spacing:1px; color:var(--panel); line-height:12px; border-radius:7px; padding:4px calc(10px + 7px*.2146 - 1px); background:var(--cyan); }
+  .jp h4 { font-size:12px; font-weight:700; letter-spacing:1px; color:var(--txt-mid); text-transform:uppercase; margin:22px 0 8px; }
+  .jp .chips { display:flex; gap:8px; padding:2px 0 6px; }
+  .jp .chip { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:8px 6px; min-width:62px; text-align:center; flex:1; }
+  .jp .chip .v { font-size:15px; font-weight:800; } .jp .chip .k { font-size:9px; letter-spacing:1px; color:var(--txt-dim); text-transform:uppercase; margin-top:2px; }
+  .jp .mg { padding:9px 40px 9px 11px; margin:6px 0; background:var(--panel); border:1px solid var(--line); border-left:3px solid var(--cyan); border-radius:10px; font-size:12px; }
+  .jp .mg .mx { display:flex; gap:8px; margin-top:5px; font-size:10px; color:var(--txt-dim); }
+  .jp.after .sub { margin-bottom:16px; }
+  .jp.after .card { padding:16px; }
+  .jp.after .crow { gap:8px; }
+  .jp.after .jrow { gap:8px; margin-top:8px; padding-top:8px; }
+  .jp.after h4 { margin:24px 0 8px; }
+  .jp.after .chips { padding:0 0 8px; }
+  .jp.after .chip { padding:8px; }
+  .jp.after .mg { padding:8px 40px 8px 12px; margin:8px 0; }
+  .jp.after .mg .mx { margin-top:4px; }
+
+  /* ---- 3 · leaderboard header + cards ---- */
+  .lb { background:var(--bg); padding:20px 12px 0; }
+  .lb .ttl { font-size:22px; font-weight:800; margin:0 0 2px; }
+  .lb .upd { font-size:11px; color:var(--txt-dim); margin-bottom:10px; }
+  .lb .search { height:40px; border:1px solid var(--line-soft); border-radius:10px; background:var(--panel); color:var(--txt-dim); font-size:14px; display:flex; align-items:center; padding:0 12px; margin-bottom:10px; }
+  .lb .fsrow { display:flex; align-items:center; gap:10px; margin-top:4px; margin-bottom:14px; }
+  .lb .fsbtn { display:inline-flex; align-items:center; gap:8px; line-height:18px; --r:19px; padding:9px calc(16px + var(--r)*.2146 - 1px) 9px calc(var(--r) - 7.5px - 1px); border-radius:var(--r); border:1px solid var(--line-soft); color:var(--txt); font-size:13px; font-weight:700;
+    background:linear-gradient(color-mix(in srgb, var(--panel) 88%, #fff), var(--panel)); box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -2px 0 rgba(0,0,0,.2), 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -6px rgba(0,0,0,.35); }
+  .lb .fsbtn svg { width:15px; height:15px; }
+  .lb .cnt { font-size:12px; color:var(--txt-dim); }
+  .lb .pc { background:var(--panel); border:1px solid var(--line); border-radius:6px; margin-bottom:3px; padding:9px 10px; display:flex; align-items:center; gap:6px; }
+  .lb .pc .n { font-weight:700; font-size:14px; } .lb .pc .r { margin-left:auto; font-family:var(--font-mono); font-size:14px; font-weight:700; }
+  .lb .pc .t { font-size:9px; font-weight:800; letter-spacing:.5px; line-height:12px; border-radius:5px; padding:1px 5px; background:var(--panel-2); color:var(--txt-mid); }
+  .lb.after { padding:24px 16px 0; }
+  .lb.after .upd { margin-bottom:8px; }
+  .lb.after .search { margin-bottom:8px; }
+  .lb.after .fsrow { gap:8px; margin-top:0; margin-bottom:16px; }
+  .lb.after .pc { margin-bottom:4px; padding:8px 12px; gap:8px; }
+  .note { font-size:12px; color:var(--txt-dim); line-height:1.5; max-width:620px; }
+</style>
+</head>
+<body>
+<div class="stamp"><span>MOCKUP v0.1 — 2026-11-29 · spacing scale 4/8/16/24/32</span><span class="btns"><button type="button" id="grid">8px grid</button><button type="button" id="tgl">theme</button></span></div>
+<h1>One scale, three values</h1>
+<p class="lead">Left is what ships (a 2-offset grid: 6, 10, 14, 18). Right snaps every gap to 4 / 8 / 16 / 24 / 32, with tight / default / section = 8 / 16 / 32 and a 16px gutter. Toggle the 8px grid: on the right every edge lands on a line.</p>
+
+<h2>1 · courtcast hero + a day card</h2>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · pad 18, gaps 10 / 6 / 16 / 10</p>
+    <div class="sample"><div class="cc"><span class="kicker">Hold up</span><div class="headline">Next OK window: Mon 8a</div><div class="reason">drying — clean window Mon 3p</div><div class="divider"></div><div class="condrow"><span class="chip">54°</span><span class="chip">dew 46°</span><span class="chip">wind 9 mph</span></div><div class="obscap">station obs 0.5mm/18h · radar 5.1mm/24h</div></div>
+    <div class="cc"><div class="microlabel">Monday</div><div class="dayrow"><b>B</b><span>best 3p–6p</span></div><div class="strip"><i></i><i></i><i class="g"></i><i class="g"></i><i class="g"></i><i></i></div></div></div>
+    <div class="math">card pad 18 · kicker↓10 · reason↑6 · divider 16 · obs↑10 · card↓14 · label↓10 · strip↑12</div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · pad 16, gaps 8 / 16</p>
+    <div class="sample"><div class="cc after"><span class="kicker">Hold up</span><div class="headline">Next OK window: Mon 8a</div><div class="reason">drying — clean window Mon 3p</div><div class="divider"></div><div class="condrow"><span class="chip">54°</span><span class="chip">dew 46°</span><span class="chip">wind 9 mph</span></div><div class="obscap">station obs 0.5mm/18h · radar 5.1mm/24h</div></div>
+    <div class="cc after"><div class="microlabel">Monday</div><div class="dayrow"><b>B</b><span>best 3p–6p</span></div><div class="strip"><i></i><i></i><i class="g"></i><i class="g"></i><i class="g"></i><i></i></div></div></div>
+    <div class="math">card pad 16 · kicker↓8 · reason↑8 · divider 16 · obs↑8 · card↓16 · label↓8 · strip↑8</div></div>
+</div>
+
+<h2>2 · journey page top</h2>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · pad 12/14, gaps 10 / 14 / 22 / 6 / 5</p>
+    <div class="sample"><div class="jp"><h3>RATING JOURNEY</h3><div class="sub">Ryan Torresin · doubles</div>
+      <div class="card"><div class="crow"><span class="sb">▼ 1L</span><span class="pname">Ryan Torresin</span><span class="scores">6.039</span></div><div class="jrow"><span class="jlabel">journey</span><span class="jcta">FULL JOURNEY →</span></div></div>
+      <h4>Last 90 days</h4><div class="chips"><div class="chip"><div class="v">+0.117</div><div class="k">corr</div></div><div class="chip"><div class="v">5.899</div><div class="k">peak</div></div><div class="chip"><div class="v">12</div><div class="k">played</div></div></div>
+      <div class="mg">W 11–7 vs Johns / Tardio<div class="mx"><span>Nov 22</span><span>+0.012</span></div></div><div class="mg">W 11–9 vs Duong / Klinger<div class="mx"><span>Nov 21</span><span>+0.008</span></div></div></div></div>
+    <div class="math">sub↓14 · card pad 12/14 · row gap 10 · jrow 10/10 · h2 22/8 · chips↓6 · chip pad 8/6 · match pad 9/11 · match↕6 · extra↑5</div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · pad 16, gaps 8 / 16 / 24</p>
+    <div class="sample"><div class="jp after"><h3>RATING JOURNEY</h3><div class="sub">Ryan Torresin · doubles</div>
+      <div class="card"><div class="crow"><span class="sb">▼ 1L</span><span class="pname">Ryan Torresin</span><span class="scores">6.039</span></div><div class="jrow"><span class="jlabel">journey</span><span class="jcta">FULL JOURNEY →</span></div></div>
+      <h4>Last 90 days</h4><div class="chips"><div class="chip"><div class="v">+0.117</div><div class="k">corr</div></div><div class="chip"><div class="v">5.899</div><div class="k">peak</div></div><div class="chip"><div class="v">12</div><div class="k">played</div></div></div>
+      <div class="mg">W 11–7 vs Johns / Tardio<div class="mx"><span>Nov 22</span><span>+0.012</span></div></div><div class="mg">W 11–9 vs Duong / Klinger<div class="mx"><span>Nov 21</span><span>+0.008</span></div></div></div></div>
+    <div class="math">sub↓16 · card pad 16 · row gap 8 · jrow 8/8 · h2 24/8 · chips↓8 · chip pad 8 · match pad 8/12 · match↕8 · extra↑4</div></div>
+</div>
+
+<h2>3 · leaderboard header + cards</h2>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · gutter 12, gaps 10 / 14 / 3</p>
+    <div class="sample"><div class="lb"><div class="ttl">Player Leaderboard</div><div class="upd">Updated Nov 29, 4:41a</div><div class="search">Search players…</div>
+      <div class="fsrow"><span class="fsbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg>Display</span><span class="cnt">Showing 491 players</span></div>
+      <div class="pc"><span class="n">Ben Johns</span><span class="t">PPA</span><span class="r">7.123</span></div><div class="pc"><span class="n">Anna Leigh Waters</span><span class="t">PPA</span><span class="r">7.001</span></div><div class="pc"><span class="n">Ryan Torresin</span><span class="t">BRICK</span><span class="r">6.039</span></div></div></div>
+    <div class="math">header pad 20/12 · updated↓10 · search↓10 · row gap 10, ↑4 ↓14 · card↕3 · card pad 9/10 · in-card gap 6</div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · gutter 16, gaps 8 / 16 / 4</p>
+    <div class="sample"><div class="lb after"><div class="ttl">Player Leaderboard</div><div class="upd">Updated Nov 29, 4:41a</div><div class="search">Search players…</div>
+      <div class="fsrow"><span class="fsbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg>Display</span><span class="cnt">Showing 491 players</span></div>
+      <div class="pc"><span class="n">Ben Johns</span><span class="t">PPA</span><span class="r">7.123</span></div><div class="pc"><span class="n">Anna Leigh Waters</span><span class="t">PPA</span><span class="r">7.001</span></div><div class="pc"><span class="n">Ryan Torresin</span><span class="t">BRICK</span><span class="r">6.039</span></div></div></div>
+    <div class="math">header pad 24/16 · updated↓8 · search↓8 · row gap 8, ↑0 ↓16 · card↕4 · card pad 8/12 · in-card gap 8</div></div>
+</div>
+<p class="note">Not in scope: insets inside pills (those follow the pill rule and stay fractional), and the PPBRVA arcade dashboard, which is on its own 3/6/9 pixel-art scale on purpose.</p>
+<script>
+  (function(){var h=document.documentElement,b=document.getElementById('tgl'),g=document.getElementById('grid');
+  b.addEventListener('click',function(){var d=matchMedia('(prefers-color-scheme: dark)').matches;var cur=h.getAttribute('data-theme')||(d?'dark':'light');h.setAttribute('data-theme',cur==='dark'?'light':'dark');});
+  g.addEventListener('click',function(){document.body.classList.toggle('grid');g.classList.toggle('on');});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Corners + shadows mockup</title>
+<style>
+  :root {
+    --bg:#0d0e15; --panel:#13141e; --panel-2:#1a1b28; --line:#222233; --line-soft:#333;
+    --txt:#fff; --txt-mid:#9898b0; --txt-dim:#8a8aa0; --cyan:#00e5ff; --red:#ff6b6b;
+    --cc-bg:#0b0c0f; --cc-panel:#15171c; --cc-panel-2:#1a1c22; --cc-line:#262931; --cc-ink:#f5f5f7; --cc-dim:#a1a1aa; --cc-ideal:#30d158; --cc-gA:#30d158;
+    --font-sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --font-mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  :root[data-theme="light"] {
+    --bg:#fafafa; --panel:#fff; --panel-2:#f7f7f7; --line:#ebebeb; --line-soft:#d4d4d4;
+    --txt:#222; --txt-mid:#717171; --txt-dim:#767676; --cyan:#008489; --red:#ff5a5f;
+    --cc-bg:#f2f2f5; --cc-panel:#fff; --cc-panel-2:#f7f7f9; --cc-line:#e5e5ea; --cc-ink:#111; --cc-dim:#6e6e76; --cc-ideal:#2fbf58; --cc-gA:#2fbf58;
+  }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+    --bg:#fafafa; --panel:#fff; --panel-2:#f7f7f7; --line:#ebebeb; --line-soft:#d4d4d4;
+    --txt:#222; --txt-mid:#717171; --txt-dim:#767676; --cyan:#008489; --red:#ff5a5f;
+    --cc-bg:#f2f2f5; --cc-panel:#fff; --cc-panel-2:#f7f7f9; --cc-line:#e5e5ea; --cc-ink:#111; --cc-dim:#6e6e76; --cc-ideal:#2fbf58; --cc-gA:#2fbf58;
+  } }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:16px 16px 48px; background:var(--bg); color:var(--txt); font-family:var(--font-sans); -webkit-font-smoothing:antialiased; }
+  .stamp { font-family:var(--font-mono); font-size:11px; color:var(--txt-dim); letter-spacing:.5px; display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:18px; }
+  .stamp button { font:inherit; color:var(--txt-mid); background:var(--panel); border:1px solid var(--line-soft); line-height:13px; --r:13.5px; border-radius:var(--r); padding:6px calc(10px + var(--r) * .2146 - 1px); cursor:pointer; }
+  h1 { font-size:18px; margin:0 0 4px; }
+  h2 { font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--txt-mid); margin:28px 0 10px; }
+  p.lead { font-size:13px; color:var(--txt-mid); margin:0 0 6px; line-height:1.5; max-width:620px; }
+  .row { display:flex; flex-wrap:wrap; gap:14px; align-items:flex-start; margin-bottom:22px; }
+  .cell { flex:0 0 auto; }
+  .lab { font-size:10px; font-weight:800; letter-spacing:1.2px; text-transform:uppercase; color:var(--txt-dim); margin:0 0 6px; }
+  .lab b { color:var(--txt-mid); }
+  .lab.after b { color:var(--cyan); }
+  .math { font-family:var(--font-mono); font-size:10.5px; color:var(--txt-dim); margin-top:6px; line-height:1.5; max-width:280px; }
+  .zoom { width:132px; height:132px; overflow:hidden; border:1px solid var(--line-soft); border-radius:8px; background:var(--bg); position:relative; }
+  .zoom > * { transform:scale(3); transform-origin:top left; position:absolute; top:0; left:0; margin:0 !important; }
+  .zoom.tr > * { transform-origin:top right; left:auto; right:0; }
+
+  /* ---- courtcast hero card ---- */
+  .cc { width:280px; background:var(--cc-panel); border:1px solid var(--cc-line); border-radius:14px; padding:18px; color:var(--cc-ink); font-family:var(--font-sans); }
+  .cc .kicker { display:inline-block; font-size:12px; font-weight:800; letter-spacing:.6px; text-transform:uppercase; color:rgba(0,0,0,.8); background:var(--cc-ideal);
+    line-height:17px; --r:13.5px; padding:5px calc(11px + var(--r) * .2146); border-radius:var(--r); margin-bottom:10px; }
+  .cc.after .kicker { --r:9.3px; }
+  .cc .verdict { font-size:22px; font-weight:800; letter-spacing:-.3px; line-height:1.15; }
+  .cc .sub { font-size:13px; color:var(--cc-dim); margin-top:6px; }
+  .cc .grade { display:flex; gap:14px; align-items:center; }
+  .cc .bigletter { font-family:var(--font-mono); font-size:64px; font-weight:800; line-height:1; flex:none; width:84px; height:84px; display:grid; place-items:center; border-radius:16px; background:var(--cc-gA); color:rgba(0,0,0,.8); }
+  .cc.after .bigletter { border-radius:10.2px; }
+
+  /* ---- journey hero card ---- */
+  .jc { width:280px; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
+  .jc .crow { display:flex; align-items:center; gap:10px; }
+  .jc .streak-badge { font-size:11px; font-weight:700; line-height:13px; border-radius:9.5px; padding:3px calc(8px + 9.5px*.2146); white-space:nowrap; background:rgba(0,229,255,.12); color:var(--cyan); }
+  .jc.after .streak-badge { border-radius:7px; padding:3px calc(8px + 7px*.2146); }
+  .jc .pname { font-weight:800; letter-spacing:.5px; font-size:14px; text-transform:uppercase; }
+  .jc .scores { margin-left:auto; font-weight:700; font-size:14px; }
+  .jc .jrow { display:flex; align-items:center; gap:10px; margin-top:10px; padding-top:10px; border-top:1px solid var(--line); }
+  .jc .jlabel { font-size:10px; letter-spacing:1px; color:var(--txt-dim); text-transform:uppercase; }
+  .jc .jcta { margin-left:auto; font-size:10px; font-weight:700; letter-spacing:1px; color:var(--cyan); border:1px solid var(--cyan); line-height:12px; border-radius:11px; padding:4px calc(10px + 11px*.2146 - 1px); white-space:nowrap; }
+  .jc.after .jcta { border-radius:7px; padding:4px calc(10px + 7px*.2146 - 1px); }
+
+  /* ---- Padel Plant email day card (email is light-only, literal px) ---- */
+  .pp { width:280px; background:#ffffff; border:1px solid #e6e8ec; border-radius:16px; padding:14px 18px; color:#1f2328; font-family:var(--font-sans); }
+  .pp .hd { display:flex; align-items:center; }
+  .pp .dayname { font-size:13px; font-weight:600; color:#6b7280; }
+  .pp .date { font-size:15px; font-weight:700; }
+  .pp .today { margin-left:auto; font-size:10px; font-weight:700; letter-spacing:.06em; color:#fff; background:#14171a; display:inline-block; line-height:12px; border-radius:10px; padding:4px 11px; text-transform:uppercase; }
+  .pp.after .today { border-radius:8px; padding:4px 10.7px; }
+  .pp .slot { margin-top:10px; font-size:12px; color:#4b5563; display:flex; gap:8px; }
+  .pp .slot i { font-style:normal; display:inline-block; width:46px; height:18px; border-radius:8px; background:#e8f5ee; border:1px solid #cfe9da; }
+
+  /* ---- leaderboard sheet close ---- */
+  .sh { width:280px; height:76px; background:var(--panel); border:1px solid var(--line); border-bottom:0; border-radius:20px 20px 0 0; position:relative; }
+  .sh .grab { position:absolute; left:50%; top:8px; width:36px; height:4px; border-radius:2px; background:var(--line-soft); transform:translateX(-50%); }
+  .sh .close { position:absolute; top:6px; right:14px; width:44px; height:44px; border-radius:50%; background:var(--panel-2); border:1px solid var(--line); color:var(--txt-mid); font-size:18px; display:flex; align-items:center; justify-content:center; }
+  .sh.after .close { right:6px; }
+  .sh .ttl { position:absolute; left:16px; bottom:12px; font-size:15px; font-weight:800; }
+
+  /* ---- four shadows ---- */
+  .btnrow { display:flex; flex-wrap:wrap; gap:14px; align-items:flex-start; }
+  .stage { width:280px; padding:22px 18px; background:var(--panel); border:1px solid var(--line); border-radius:14px; display:flex; flex-direction:column; gap:14px; align-items:flex-start; }
+  .stage.cc { background:var(--cc-panel); border-color:var(--cc-line); }
+  .fs-btn { display:inline-flex; align-items:center; gap:8px; line-height:18px; --r:19px; padding:9px calc(16px + var(--r)*.2146 - 1px) 9px calc(var(--r) - 7.5px - 1px); border-radius:var(--r);
+    background:var(--panel); border:1px solid var(--line-soft); color:var(--txt); font-size:13px; font-weight:700; cursor:pointer; font-family:inherit; }
+  .fs-btn svg { width:15px; height:15px; }
+  .fs-btn.lit { background:linear-gradient(color-mix(in srgb, var(--panel) 88%, #fff), var(--panel));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 -2px 0 rgba(0,0,0,.2), 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -6px rgba(0,0,0,.35); }
+  :root[data-theme="light"] .fs-btn.lit, :root:not([data-theme="dark"]) .fs-btn.lit { box-shadow: inset 0 1px 0 rgba(255,255,255,.9), inset 0 -2px 0 rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.18), 0 8px 24px -6px rgba(0,0,0,.18); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .fs-btn.lit { box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 -2px 0 rgba(0,0,0,.2), 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -6px rgba(0,0,0,.35); } }
+  .fs-btn.lit:active { translate:0 1px; box-shadow: inset 0 2px 4px rgba(0,0,0,.25); }
+  .jcta2 { font-size:10px; font-weight:700; letter-spacing:1px; color:var(--cyan); border:1px solid var(--cyan); line-height:12px; border-radius:7px; padding:4px calc(10px + 7px*.2146 - 1px); white-space:nowrap; background:transparent; font-family:inherit; cursor:pointer; }
+  .jcta2.lit { color:#04161a; border-color:transparent; background:linear-gradient(color-mix(in srgb, var(--cyan) 80%, #fff), var(--cyan));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 -2px 0 rgba(0,0,0,.2), 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -6px color-mix(in srgb, var(--cyan) 60%, transparent); }
+  .jcta2.lit:active { translate:0 1px; box-shadow: inset 0 2px 4px rgba(0,0,0,.25); }
+  .retrybtn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; --r:22px; padding:0 calc(20px + var(--r) * .2146 - 1px); border-radius:var(--r); border:1px solid var(--cc-line); background:var(--cc-panel-2); color:var(--cc-ink); font-size:14px; font-weight:700; font-family:inherit; cursor:pointer; }
+  .retrybtn.lit { background:linear-gradient(color-mix(in srgb, var(--cc-panel-2) 86%, #fff), var(--cc-panel-2));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.3), inset 0 -2px 0 rgba(0,0,0,.2), 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -6px rgba(0,0,0,.35); }
+  .retrybtn.lit:active { translate:0 1px; box-shadow: inset 0 2px 4px rgba(0,0,0,.25); }
+  .playbtn { display:inline-flex; align-items:center; min-height:44px; --r:22px; padding:0 calc(20px + var(--r) * .2146); border-radius:var(--r); border:0; background:var(--cc-ideal); color:rgba(0,0,0,.85); font-size:14px; font-weight:800; font-family:inherit; cursor:pointer; }
+  .playbtn.lit { background:linear-gradient(color-mix(in srgb, var(--cc-ideal) 82%, #fff), var(--cc-ideal));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.4), inset 0 -2px 0 rgba(0,0,0,.2), 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -6px color-mix(in srgb, var(--cc-ideal) 60%, transparent); }
+  .playbtn.lit:active { translate:0 1px; box-shadow: inset 0 2px 4px rgba(0,0,0,.25); }
+  .note { font-size:12px; color:var(--txt-dim); line-height:1.5; max-width:620px; }
+</style>
+</head>
+<body>
+<div class="stamp"><span>MOCKUP v0.1 — 2026-11-29 · nested corners + four-shadow buttons</span><button type="button" id="tgl">theme</button></div>
+<h1>Nested corners + lit buttons</h1>
+<p class="lead">Left is what ships today, right applies the rule. The square tiles are the same corner at 3×. Press any button on the right to see the flipped state.</p>
+
+<h2>1 · courtcast hero (every load)</h2>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · kicker r 13.5</p>
+    <div class="cc"><span class="kicker">Play now</span><div class="verdict">Good until 6p</div><div class="sub">Dry, 61°, wind 6 mph</div></div>
+    <div class="math">card r14 · border 1 · pad 18 → d 19<br>d &gt; r: ease 7 → 13.5, t = (19−14)/14 = .36</div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · kicker r 9.3</p>
+    <div class="cc after"><span class="kicker">Play now</span><div class="verdict">Good until 6p</div><div class="sub">Dry, 61°, wind 6 mph</div></div>
+    <div class="math">7 + .36 × (13.5 − 7) = 9.3 · text inset 11 + 9.3·.2146 = 13.0<br>height stays 27</div></div>
+  <div class="cell"><p class="lab"><b>3× before</b></p><div class="zoom"><div class="cc"><span class="kicker">Play now</span></div></div></div>
+  <div class="cell"><p class="lab after"><b>3× after</b></p><div class="zoom"><div class="cc after"><span class="kicker">Play now</span></div></div></div>
+</div>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · ?look=grade, letter r 16</p>
+    <div class="cc"><div class="grade"><div class="bigletter">A</div><div><div class="verdict">Play</div><div class="sub">until 6p</div></div></div></div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · letter r 10.2</p>
+    <div class="cc after"><div class="grade"><div class="bigletter">A</div><div><div class="verdict">Play</div><div class="sub">until 6p</div></div></div></div>
+    <div class="math">7 + .36 × (16 − 7) = 10.2</div></div>
+  <div class="cell"><p class="lab"><b>3× before</b></p><div class="zoom"><div class="cc"><div class="bigletter">A</div></div></div></div>
+  <div class="cell"><p class="lab after"><b>3× after</b></p><div class="zoom"><div class="cc after"><div class="bigletter">A</div></div></div></div>
+</div>
+
+<h2>2 · journey hero card (every page)</h2>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · badge r 9.5, CTA r 11</p>
+    <div class="jc"><div class="crow"><span class="streak-badge">W3</span><span class="pname">Gagliardo</span><span class="scores">11–7</span></div>
+      <div class="jrow"><span class="jlabel">opp dupr delta</span><span class="jcta">OPEN ▸</span></div></div>
+    <div class="math">card r14 · border 1 · pad 12/14 → d 13 top, 15 side<br>14 − 13 = 1 → floor 7; side t = 1/14 = .07</div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · badge r 7, CTA r 7</p>
+    <div class="jc after"><div class="crow"><span class="streak-badge">W3</span><span class="pname">Gagliardo</span><span class="scores">11–7</span></div>
+      <div class="jrow"><span class="jlabel">opp dupr delta</span><span class="jcta">OPEN ▸</span></div></div>
+    <div class="math">badge 7 + .07 × (9.5 − 7) = 7.2 → 7<br>CTA 7 + .07 × (11 − 7) = 7.3 → 7</div></div>
+  <div class="cell"><p class="lab"><b>3× before</b></p><div class="zoom"><div class="jc"><div class="crow"><span class="streak-badge">W3</span></div></div></div></div>
+  <div class="cell"><p class="lab after"><b>3× after</b></p><div class="zoom"><div class="jc after"><div class="crow"><span class="streak-badge">W3</span></div></div></div></div>
+</div>
+
+<h2>3 · Padel Plant email day card (light only, literal px)</h2>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · Today r 10</p>
+    <div class="pp"><div class="hd"><span class="dayname">Sun&nbsp;</span><span class="date">Nov 30</span><span class="today">Today</span></div><div class="slot"><i></i><i></i><i></i><i></i></div></div>
+    <div class="math">card r16 · border 1 · pad 14/18 → d 15 top, 19 side<br>16 − 15 = 1 → floor 8; side t = 3/16 = .19</div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · Today r 8</p>
+    <div class="pp after"><div class="hd"><span class="dayname">Sun&nbsp;</span><span class="date">Nov 30</span><span class="today">Today</span></div><div class="slot"><i></i><i></i><i></i><i></i></div></div>
+    <div class="math">8 + .19 × (10 − 8) = 8.4 → 8 · inset 9 + 8·.2146 = 10.7</div></div>
+  <div class="cell"><p class="lab"><b>3× before</b></p><div class="zoom tr"><div class="pp"><div class="hd"><span class="today">Today</span></div></div></div></div>
+  <div class="cell"><p class="lab after"><b>3× after</b></p><div class="zoom tr"><div class="pp after"><div class="hd"><span class="today">Today</span></div></div></div></div>
+</div>
+
+<h2>4 · leaderboard sheet close (different defect)</h2>
+<div class="row">
+  <div class="cell"><p class="lab"><b>before</b> · 6 top / 14 right</p>
+    <div class="sh"><div class="grab"></div><div class="close">✕</div><div class="ttl">Display</div></div>
+    <div class="math">unequal insets: no radius can share the 20px corner's center</div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · 6 / 6, still a 44px circle</p>
+    <div class="sh after"><div class="grab"></div><div class="close">✕</div><div class="ttl">Display</div></div>
+    <div class="math">equalize the insets; keep the circle for the tap target</div></div>
+</div>
+
+<h2>5 · four-shadow buttons (press to flip)</h2>
+<p class="note">Two highlights + two shadows: top-edge light, bottom shade, contact shadow, soft glow in the button's own colour, plus a gentle top→bottom gradient. Pressed: 1px down, highlight gone.</p>
+<div class="btnrow">
+  <div class="cell"><p class="lab"><b>before</b> · flat</p>
+    <div class="stage">
+      <button class="fs-btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg>Display</button>
+      <button class="jcta2" type="button">OPEN ▸</button>
+    </div>
+    <div class="stage cc" style="margin-top:14px"><button class="playbtn" type="button">Open courtcast</button><button class="retrybtn" type="button">Retry</button></div></div>
+  <div class="cell"><p class="lab after"><b>after</b> · lit from above</p>
+    <div class="stage">
+      <button class="fs-btn lit" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg>Display</button>
+      <button class="jcta2 lit" type="button">OPEN ▸</button>
+    </div>
+    <div class="stage cc" style="margin-top:14px"><button class="playbtn lit" type="button">Open courtcast</button><button class="retrybtn lit" type="button">Retry</button></div>
+    <div class="math">inset 0 1px 0 #fff59 · inset 0 -2px 0 #0003<br>0 1px 2px #0006 · 0 8px 24px -6px &lt;own&gt;99<br>:active { translate:0 1px; inset 0 2px 4px #0004 }</div></div>
+</div>
+<script>
+  (function(){var h=document.documentElement,b=document.getElementById('tgl');b.addEventListener('click',function(){var d=matchMedia('(prefers-color-scheme: dark)').matches;var cur=h.getAttribute('data-theme')||(d?'dark':'light');h.setAttribute('data-theme',cur==='dark'?'light':'dark');});})();
+</script>
+</body>
+</html>
