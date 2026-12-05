@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Cogbill Park",
- "updated": "2026-12-05T08:14:41",
+ "updated": "2026-12-05T09:00:28",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,18 +40,14 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (drying)",
- "wet_note": "court wet? \u2014 0.1mm, drying ~9a",
- "reason": "clean window 9a today",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 7p",
+ "wet_note": null,
+ "reason": "then rain",
  "ranked": [
   {
    "day": "Today",
-   "grade": "A"
-  },
-  {
-   "day": "Sun",
    "grade": "B"
   },
   {
@@ -65,17 +61,21 @@
   {
    "day": "Wed",
    "grade": "B"
+  },
+  {
+   "day": "Sun",
+   "grade": "C"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 61,
-   "dew": 61,
+   "temp": 64,
+   "dew": 62,
    "wind": 7
   },
   "court": {
-   "wet_mm": 0.1,
+   "wet_mm": 0.0,
    "obs_18h_mm": 13.3,
    "radar_24h_mm": 21.4
   },
@@ -84,17 +84,12 @@
     "date": "2026-12-05",
     "label": "Today",
     "sub": "12/5",
-    "grade": "A",
-    "score": 0.971,
-    "best": "9a-9p",
-    "why": "drying 8a",
-    "wet_mm": 0.1,
+    "grade": "B",
+    "score": 0.862,
+    "best": "9a-6p",
+    "why": "wet court? 8p \u00b7 rain 7p \u00b7 drying 9p",
+    "wet_mm": 0.6,
     "cells": {
-     "8": {
-      "t": 61,
-      "v": 1,
-      "c": "dry"
-     },
      "9": {
       "t": 64,
       "v": 2,
@@ -147,18 +142,18 @@
      },
      "19": {
       "t": 62,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "20": {
       "t": 60,
-      "v": 2,
-      "c": ""
+      "v": 0,
+      "c": "wet"
      },
      "21": {
       "t": 59,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "dry"
      }
     }
    },
@@ -166,11 +161,11 @@
     "date": "2026-12-06",
     "label": "Sun",
     "sub": "12/6",
-    "grade": "B",
-    "score": 0.857,
-    "best": "8a-7p",
-    "why": "rain 8p-9p \u00b7 NWS: rain 7p",
-    "wet_mm": 0.0,
+    "grade": "C",
+    "score": 0.7,
+    "best": "8a-11a",
+    "why": "rain 7p-9p \u00b7 rain 12p, 6p \u00b7 drying 1p",
+    "wet_mm": 0.9,
     "cells": {
      "8": {
       "t": 55,
@@ -194,13 +189,13 @@
      },
      "12": {
       "t": 63,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "13": {
       "t": 64,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "dry"
      },
      "14": {
       "t": 64,
@@ -224,13 +219,13 @@
      },
      "18": {
       "t": 62,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "19": {
-      "t": 60,
-      "v": 2,
-      "c": ""
+      "t": 61,
+      "v": 0,
+      "c": "rain"
      },
      "20": {
       "t": 61,
@@ -252,7 +247,7 @@
     "score": 0.833,
     "best": "3p-9p",
     "why": "wind (14 mph) 9a-12p \u00b7 drying 8a",
-    "wet_mm": 0.2,
+    "wet_mm": 0.1,
     "cells": {
      "8": {
       "t": 65,

@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Rockwood Park",
- "updated": "2026-12-05T08:14:39",
+ "updated": "2026-12-05T09:00:10",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (drying)",
- "wet_note": "court wet? \u2014 0.1mm, drying ~9a",
- "reason": "clean window 9a today",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 10p",
+ "wet_note": null,
+ "reason": "back 8a",
  "ranked": [
   {
    "day": "Today",
@@ -55,11 +55,11 @@
    "grade": "B"
   },
   {
-   "day": "Sun",
+   "day": "Wed",
    "grade": "B"
   },
   {
-   "day": "Wed",
+   "day": "Sun",
    "grade": "B"
   },
   {
@@ -70,12 +70,12 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 62,
-   "dew": 61,
+   "temp": 65,
+   "dew": 62,
    "wind": 7
   },
   "court": {
-   "wet_mm": 0.1,
+   "wet_mm": 0.0,
    "obs_18h_mm": 13.3,
    "radar_24h_mm": 18.1
   },
@@ -85,16 +85,11 @@
     "label": "Today",
     "sub": "12/5",
     "grade": "A",
-    "score": 0.971,
+    "score": 1.0,
     "best": "9a-9p",
-    "why": "drying 8a",
-    "wet_mm": 0.1,
+    "why": "",
+    "wet_mm": 0.0,
     "cells": {
-     "8": {
-      "t": 62,
-      "v": 1,
-      "c": "dry"
-     },
      "9": {
       "t": 65,
       "v": 2,
@@ -167,10 +162,10 @@
     "label": "Sun",
     "sub": "12/6",
     "grade": "B",
-    "score": 0.829,
+    "score": 0.757,
     "best": "8a-5p",
-    "why": "rain 8p-9p \u00b7 drying 6p \u00b7 NWS: rain 7p",
-    "wet_mm": 0.1,
+    "why": "rain 7p-9p \u00b7 rain 6p",
+    "wet_mm": 0.6,
     "cells": {
      "8": {
       "t": 55,
@@ -225,12 +220,12 @@
      "18": {
       "t": 62,
       "v": 1,
-      "c": "dry"
+      "c": "rain"
      },
      "19": {
-      "t": 60,
-      "v": 2,
-      "c": ""
+      "t": 61,
+      "v": 0,
+      "c": "rain"
      },
      "20": {
       "t": 61,
@@ -249,15 +244,15 @@
     "label": "Mon",
     "sub": "12/7",
     "grade": "B",
-    "score": 0.833,
+    "score": 0.783,
     "best": "3p-9p",
-    "why": "wind (13 mph) 9a-12p \u00b7 drying 8a",
-    "wet_mm": 0.1,
+    "why": "wet court? 8a \u00b7 wind (13 mph) 9a-12p",
+    "wet_mm": 0.3,
     "cells": {
      "8": {
       "t": 65,
-      "v": 1,
-      "c": "dry"
+      "v": 0,
+      "c": "wet"
      },
      "9": {
       "t": 66,

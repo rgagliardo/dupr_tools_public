@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-05T08:14:38",
+ "updated": "2026-12-05T09:00:01",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,18 +40,18 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (drying)",
- "wet_note": "court wet? \u2014 0.1mm, drying ~9a",
- "reason": "clean window 9a today",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 10p",
+ "wet_note": null,
+ "reason": "back 8a",
  "ranked": [
   {
    "day": "Today",
    "grade": "A"
   },
   {
-   "day": "Sun",
+   "day": "Mon",
    "grade": "B"
   },
   {
@@ -59,23 +59,23 @@
    "grade": "B"
   },
   {
-   "day": "Mon",
+   "day": "Tue",
    "grade": "C"
   },
   {
-   "day": "Tue",
+   "day": "Sun",
    "grade": "C"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 61,
+   "temp": 64,
    "dew": 61,
    "wind": 7
   },
   "court": {
-   "wet_mm": 0.1,
+   "wet_mm": 0.0,
    "obs_18h_mm": 3.0,
    "radar_24h_mm": 11.4
   },
@@ -85,16 +85,11 @@
     "label": "Today",
     "sub": "12/5",
     "grade": "A",
-    "score": 0.971,
+    "score": 1.0,
     "best": "9a-9p",
-    "why": "drying 8a",
-    "wet_mm": 0.1,
+    "why": "",
+    "wet_mm": 0.0,
     "cells": {
-     "8": {
-      "t": 61,
-      "v": 1,
-      "c": "dry"
-     },
      "9": {
       "t": 64,
       "v": 2,
@@ -166,11 +161,11 @@
     "date": "2026-12-06",
     "label": "Sun",
     "sub": "12/6",
-    "grade": "B",
-    "score": 0.857,
-    "best": "8a-7p",
-    "why": "rain 8p-9p \u00b7 NWS: rain 7p",
-    "wet_mm": 0.0,
+    "grade": "C",
+    "score": 0.7,
+    "best": "8a-11a",
+    "why": "rain 7p-9p \u00b7 rain 12p, 6p \u00b7 drying 1p",
+    "wet_mm": 1.1,
     "cells": {
      "8": {
       "t": 55,
@@ -194,13 +189,13 @@
      },
      "12": {
       "t": 62,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "13": {
       "t": 63,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "dry"
      },
      "14": {
       "t": 63,
@@ -224,13 +219,13 @@
      },
      "18": {
       "t": 62,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "19": {
-      "t": 58,
-      "v": 2,
-      "c": ""
+      "t": 61,
+      "v": 0,
+      "c": "rain"
      },
      "20": {
       "t": 61,
@@ -248,16 +243,16 @@
     "date": "2026-12-07",
     "label": "Mon",
     "sub": "12/7",
-    "grade": "C",
-    "score": 0.733,
+    "grade": "B",
+    "score": 0.783,
     "best": "3p-7p",
-    "why": "wet court? 8a-9a \u00b7 chilly 8p-9p \u00b7 drying 10a",
-    "wet_mm": 0.5,
+    "why": "wet court? 9a \u00b7 chilly 8p-9p \u00b7 rain 8a",
+    "wet_mm": 0.4,
     "cells": {
      "8": {
       "t": 64,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "9": {
       "t": 65,

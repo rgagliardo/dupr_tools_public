@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Forest Hill Park",
- "updated": "2026-12-05T08:14:41",
+ "updated": "2026-12-05T09:00:39",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,18 +40,18 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next window: 9a today",
- "wet_note": "court wet? \u2014 0.3mm, drying ~9a",
- "reason": "today grades A, best 9a-9p",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 10p",
+ "wet_note": null,
+ "reason": "back 8a",
  "ranked": [
   {
-   "day": "Tue",
+   "day": "Today",
    "grade": "A"
   },
   {
-   "day": "Today",
+   "day": "Tue",
    "grade": "A"
   },
   {
@@ -59,23 +59,23 @@
    "grade": "B"
   },
   {
-   "day": "Sun",
+   "day": "Mon",
    "grade": "B"
   },
   {
-   "day": "Mon",
+   "day": "Sun",
    "grade": "B"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 62,
-   "dew": 61,
+   "temp": 65,
+   "dew": 62,
    "wind": 7
   },
   "court": {
-   "wet_mm": 0.3,
+   "wet_mm": 0.0,
    "obs_18h_mm": 13.3,
    "radar_24h_mm": 18.9
   },
@@ -85,16 +85,11 @@
     "label": "Today",
     "sub": "12/5",
     "grade": "A",
-    "score": 0.929,
+    "score": 1.0,
     "best": "9a-9p",
-    "why": "wet court? 8a",
-    "wet_mm": 0.3,
+    "why": "",
+    "wet_mm": 0.0,
     "cells": {
-     "8": {
-      "t": 62,
-      "v": 0,
-      "c": "wet"
-     },
      "9": {
       "t": 65,
       "v": 2,
@@ -167,10 +162,10 @@
     "label": "Sun",
     "sub": "12/6",
     "grade": "B",
-    "score": 0.857,
-    "best": "8a-7p",
-    "why": "rain 8p-9p \u00b7 NWS: rain 7p",
-    "wet_mm": 0.0,
+    "score": 0.757,
+    "best": "8a-5p",
+    "why": "rain 7p-9p \u00b7 rain 6p",
+    "wet_mm": 1.2,
     "cells": {
      "8": {
       "t": 55,
@@ -224,13 +219,13 @@
      },
      "18": {
       "t": 62,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "19": {
-      "t": 60,
-      "v": 2,
-      "c": ""
+      "t": 61,
+      "v": 0,
+      "c": "rain"
      },
      "20": {
       "t": 61,

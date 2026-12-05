@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-05T08:14:40",
+ "updated": "2026-12-05T09:00:16",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,20 +42,16 @@
  },
  "playable_now": true,
  "kicker": "PLAY NOW",
- "headline": "until 10p",
+ "headline": "until 7p",
  "wet_note": null,
- "reason": "back 8a",
+ "reason": "then rain",
  "ranked": [
   {
-   "day": "Today",
-   "grade": "A"
-  },
-  {
-   "day": "Sun",
+   "day": "Mon",
    "grade": "B"
   },
   {
-   "day": "Mon",
+   "day": "Today",
    "grade": "B"
   },
   {
@@ -65,13 +61,17 @@
   {
    "day": "Wed",
    "grade": "B"
+  },
+  {
+   "day": "Sun",
+   "grade": "B"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 61,
-   "dew": 61,
+   "temp": 64,
+   "dew": 62,
    "wind": 7
   },
   "court": {
@@ -84,17 +84,12 @@
     "date": "2026-12-05",
     "label": "Today",
     "sub": "12/5",
-    "grade": "A",
-    "score": 1.0,
-    "best": "8a-9p",
-    "why": "",
-    "wet_mm": 0.0,
+    "grade": "B",
+    "score": 0.815,
+    "best": "9a-6p",
+    "why": "wet court? 8p-9p \u00b7 rain 7p",
+    "wet_mm": 0.9,
     "cells": {
-     "8": {
-      "t": 61,
-      "v": 2,
-      "c": ""
-     },
      "9": {
       "t": 64,
       "v": 2,
@@ -147,18 +142,18 @@
      },
      "19": {
       "t": 62,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "20": {
       "t": 60,
-      "v": 2,
-      "c": ""
+      "v": 0,
+      "c": "wet"
      },
      "21": {
       "t": 59,
-      "v": 2,
-      "c": ""
+      "v": 0,
+      "c": "wet"
      }
     }
    },
@@ -167,10 +162,10 @@
     "label": "Sun",
     "sub": "12/6",
     "grade": "B",
-    "score": 0.857,
-    "best": "8a-7p",
-    "why": "rain 8p-9p \u00b7 NWS: rain 7p",
-    "wet_mm": 0.0,
+    "score": 0.757,
+    "best": "8a-5p",
+    "why": "rain 7p-9p \u00b7 rain 6p",
+    "wet_mm": 0.9,
     "cells": {
      "8": {
       "t": 55,
@@ -224,13 +219,13 @@
      },
      "18": {
       "t": 61,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "19": {
-      "t": 60,
-      "v": 2,
-      "c": ""
+      "t": 61,
+      "v": 0,
+      "c": "rain"
      },
      "20": {
       "t": 61,
@@ -252,7 +247,7 @@
     "score": 0.833,
     "best": "3p-9p",
     "why": "wind (14 mph) 9a-12p \u00b7 drying 8a",
-    "wet_mm": 0.2,
+    "wet_mm": 0.3,
     "cells": {
      "8": {
       "t": 65,
