@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Cogbill Park",
- "updated": "2026-12-05T07:59:32",
+ "updated": "2026-12-05T08:14:41",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next OK window: 8a today",
- "wet_note": "court wet? \u2014 1.0mm, drying ~9a",
- "reason": "drying \u2014 clean window 9a today",
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 10p (drying)",
+ "wet_note": "court wet? \u2014 0.1mm, drying ~9a",
+ "reason": "clean window 9a today",
  "ranked": [
   {
    "day": "Today",
@@ -70,12 +70,12 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 58,
-   "dew": 58,
-   "wind": 6
+   "temp": 61,
+   "dew": 61,
+   "wind": 7
   },
   "court": {
-   "wet_mm": 1.0,
+   "wet_mm": 0.1,
    "obs_18h_mm": 13.3,
    "radar_24h_mm": 21.4
   },
