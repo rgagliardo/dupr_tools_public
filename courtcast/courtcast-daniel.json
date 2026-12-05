@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-05T06:28:42",
+ "updated": "2026-12-05T06:43:50",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -249,15 +249,15 @@
     "label": "Mon",
     "sub": "12/7",
     "grade": "B",
-    "score": 0.783,
+    "score": 0.833,
     "best": "3p-9p",
-    "why": "wet court? 8a \u00b7 wind (14 mph) 9a-12p",
-    "wet_mm": 0.7,
+    "why": "wind (14 mph) 9a-12p \u00b7 drying 8a",
+    "wet_mm": 0.2,
     "cells": {
      "8": {
       "t": 65,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "dry"
      },
      "9": {
       "t": 66,
@@ -414,11 +414,11 @@
     "date": "2026-12-10",
     "label": "Thu",
     "sub": "12/10",
-    "grade": "C",
-    "score": 0.514,
+    "grade": "F",
+    "score": 0.0,
     "best": "",
-    "why": "wet court? 3p \u00b7 rain 4p-6p \u00b7 chilly 7p-9p",
-    "wet_mm": 0.5,
+    "why": "wet court? 3p-9p",
+    "wet_mm": 1.1,
     "cells": {
      "15": {
       "t": 54,
@@ -427,33 +427,33 @@
      },
      "16": {
       "t": 53,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "17": {
       "t": 50,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "18": {
       "t": 48,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "19": {
       "t": 45,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "wet"
      },
      "20": {
       "t": 43,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "wet"
      },
      "21": {
       "t": 42,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "wet"
      }
     }
    }
@@ -492,7 +492,7 @@
    {
     "date": "2026-12-17",
     "d": "Th",
-    "g": "F"
+    "g": "D"
    },
    {
     "date": "2026-12-18",
@@ -502,12 +502,12 @@
    {
     "date": "2026-12-19",
     "d": "Sa",
-    "g": "C"
+    "g": "F"
    },
    {
     "date": "2026-12-20",
     "d": "Su",
-    "g": "C"
+    "g": "F"
    }
   ]
  },
