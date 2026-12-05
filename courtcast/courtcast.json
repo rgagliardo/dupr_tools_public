@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-05T09:00:01",
+ "updated": "2026-12-05T10:01:10",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -51,12 +51,12 @@
    "grade": "A"
   },
   {
-   "day": "Mon",
+   "day": "Wed",
    "grade": "B"
   },
   {
-   "day": "Wed",
-   "grade": "B"
+   "day": "Mon",
+   "grade": "C"
   },
   {
    "day": "Tue",
@@ -70,8 +70,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 64,
-   "dew": 61,
+   "temp": 66,
+   "dew": 62,
    "wind": 7
   },
   "court": {
@@ -86,15 +86,10 @@
     "sub": "12/5",
     "grade": "A",
     "score": 1.0,
-    "best": "9a-9p",
+    "best": "10a-9p",
     "why": "",
     "wet_mm": 0.0,
     "cells": {
-     "9": {
-      "t": 64,
-      "v": 2,
-      "c": ""
-     },
      "10": {
       "t": 66,
       "v": 2,
@@ -243,10 +238,10 @@
     "date": "2026-12-07",
     "label": "Mon",
     "sub": "12/7",
-    "grade": "B",
-    "score": 0.783,
+    "grade": "C",
+    "score": 0.717,
     "best": "3p-7p",
-    "why": "wet court? 9a \u00b7 chilly 8p-9p \u00b7 rain 8a",
+    "why": "wet court? 9a \u00b7 wind (13 mph) 11a-12p \u00b7 chilly 8p-9p",
     "wet_mm": 0.4,
     "cells": {
      "8": {
@@ -265,14 +260,14 @@
       "c": "dry"
      },
      "11": {
-      "t": 70,
-      "v": 2,
-      "c": ""
+      "t": 68,
+      "v": 1,
+      "c": "wnd"
      },
      "12": {
-      "t": 67,
-      "v": 2,
-      "c": ""
+      "t": 70,
+      "v": 1,
+      "c": "wnd"
      },
      "15": {
       "t": 71,
