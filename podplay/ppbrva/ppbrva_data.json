@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T11:51:26",
-  "next_scan_at": "2026-12-05T12:21:26",
+  "generated_at": "2026-12-05T15:06:43",
+  "next_scan_at": "2026-12-05T15:36:43",
   "stats": {
     "total": 1253,
     "full_count": 133
@@ -14,10 +14,10 @@
       "end_iso": "2026-12-05T16:00:00",
       "start_display": "SAT DEC 5  12:00 PM",
       "end_display": "4:00 PM",
-      "status": "upcoming",
+      "status": "live",
       "capacity": 47,
-      "count": 43,
-      "pct": 91,
+      "count": 45,
+      "pct": 96,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -27,7 +27,6 @@
         "Roselyn S.",
         "Kashif P.",
         "Scott B.",
-        "Naren K.",
         "Michelle H.",
         "Matt M.",
         "Bikram S.",
@@ -61,14 +60,27 @@
         "Charles N.",
         "Ming W.",
         "Jim M.",
-        "Brooke H.",
         "Caitlin M.",
         "Taylor C.",
+        "Ting H.",
+        "Errin M.",
+        "Gene V.",
+        "long d.",
         "+3 players"
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [
+        {
+          "name": "Naren Konda",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "departed_at": "2026-12-05T15:06:34"
+        },
+        {
+          "name": "Brooke Hopkins",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "departed_at": "2026-12-05T15:06:34"
+        },
         {
           "name": "Robert Nesbitt",
           "uid": "n9OqZktNB5UQDvQGe3a8Q2u0Ihj1",
@@ -80,7 +92,7 @@
           "departed_at": "2026-12-05T00:55:30"
         }
       ],
-      "last_snap_ts": "2026-12-05T11:51:18",
+      "last_snap_ts": "2026-12-05T15:06:34",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -110,7 +122,6 @@
         "LtudHuh5LlPLAOvTknv5bGrq0Pq1",
         "LRjMaFIxlnc0WSz75giqfD677fa2",
         "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72",
         "2dnCAJFnEiXaIC7tCKB0isyNntA2",
         "xzFfENHiCQcrz20ULkhx8fz5nYO2",
         "3yWyYGpalEXL7eHbf3ZGyZKFMNH3",
@@ -144,14 +155,16 @@
         "lBbCtGxxMhd0tLCLB9vJDCK9fUZ2",
         "vmEkP6J7YNRgHC7P6FgOaAIZmQ53",
         null,
-        "gC81u0FQaYgkObdzXAbrrDPKXVn2",
         "a92t19m80JZrAyctVmztALo5vEV2",
-        "DbUUfb3WQAZjNfNNyFBStCSb1T52"
+        "DbUUfb3WQAZjNfNNyFBStCSb1T52",
+        "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+        "7W0wDATzm2YiJzZgWSnPLkROMIr2",
+        "QsZT2jy8fSfbFvOP8g4W9QeokE23",
+        null
       ],
       "ratings_by_uid": {
         "LRjMaFIxlnc0WSz75giqfD677fa2": "3.32",
         "gObDp9OrNiRpG8U73ef7Wm4pDFX2": "2.87",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.92",
         "2dnCAJFnEiXaIC7tCKB0isyNntA2": "3.42",
         "xzFfENHiCQcrz20ULkhx8fz5nYO2": "3.95",
         "3yWyYGpalEXL7eHbf3ZGyZKFMNH3": "3.99",
@@ -167,16 +180,18 @@
         "3Y9umdk4pBdu6Nv2ztVXawb1Mp12": "3.9",
         "lBbCtGxxMhd0tLCLB9vJDCK9fUZ2": "5.34",
         "vmEkP6J7YNRgHC7P6FgOaAIZmQ53": "4.16",
-        "gC81u0FQaYgkObdzXAbrrDPKXVn2": "3.99",
-        "a92t19m80JZrAyctVmztALo5vEV2": "3.37"
+        "a92t19m80JZrAyctVmztALo5vEV2": "3.37",
+        "4kpP91OXh8axPj1PPZDq8VRRkDi1": "3.49",
+        "7W0wDATzm2YiJzZgWSnPLkROMIr2": "4.04",
+        "QsZT2jy8fSfbFvOP8g4W9QeokE23": "3.15"
       },
       "skill": {
-        "med": "3.988",
-        "med_val": 3.9880000000000004,
+        "med": "3.950",
+        "med_val": 3.95,
         "lo": "2.870",
         "hi": "5.343",
-        "rated": 26,
-        "total": 41,
+        "rated": 27,
+        "total": 43,
         "tier": "SKILLED"
       }
     },
@@ -190,8 +205,8 @@
       "end_display": "8:00 PM",
       "status": "upcoming",
       "capacity": 16,
-      "count": 3,
-      "pct": 19,
+      "count": 5,
+      "pct": 31,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -200,12 +215,14 @@
       "registrants": [
         "Jimmy L.",
         "Bikram S.",
+        "Ramesh T.",
+        "David W.",
         "+1 player"
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:18",
+      "last_snap_ts": "2026-12-05T15:06:34",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -219,7 +236,9 @@
       ],
       "registrant_ids": [
         "um6GlR7D2Gcu7AkRM7notOuvWTy1",
-        "3yWyYGpalEXL7eHbf3ZGyZKFMNH3"
+        "3yWyYGpalEXL7eHbf3ZGyZKFMNH3",
+        null,
+        null
       ],
       "ratings_by_uid": {
         "3yWyYGpalEXL7eHbf3ZGyZKFMNH3": "3.99"
@@ -249,7 +268,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:18",
+      "last_snap_ts": "2026-12-05T15:06:34",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -269,8 +288,8 @@
       "end_display": "8:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 3,
-      "pct": 25,
+      "count": 2,
+      "pct": 17,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -278,20 +297,18 @@
       "manually_added": false,
       "registrants": [
         "Luke U.",
-        "Michaela C.",
-        "Ramesh T."
+        "Michaela C."
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:24",
+      "last_snap_ts": "2026-12-05T15:06:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
       "registrant_ids": [
         "Ctz9HcoIyyXzs4jLY2Mb08bDR6Y2",
-        "XlW0AKsf95ao7OZUhqJgXMM7SOl2",
-        null
+        "XlW0AKsf95ao7OZUhqJgXMM7SOl2"
       ],
       "ratings_by_uid": {
         "Ctz9HcoIyyXzs4jLY2Mb08bDR6Y2": "4.06"
@@ -319,7 +336,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:18",
+      "last_snap_ts": "2026-12-05T15:06:35",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -348,7 +365,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:18",
+      "last_snap_ts": "2026-12-05T15:06:35",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -366,8 +383,8 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 18,
-      "count": 11,
-      "pct": 61,
+      "count": 13,
+      "pct": 72,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -384,12 +401,13 @@
         "dale p.",
         "Ed K.",
         "Peggy H.",
-        "+1 player"
+        "Addison S.",
+        "+2 players"
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:19",
+      "last_snap_ts": "2026-12-05T15:06:35",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -398,6 +416,13 @@
           "name": null,
           "full_name": null,
           "rating": "3.71",
+          "joined": null
+        },
+        {
+          "uid": null,
+          "name": null,
+          "full_name": null,
+          "rating": "3.76",
           "joined": null
         }
       ],
@@ -411,6 +436,7 @@
         "x2CDYNU3A0Ux0bfI0LmgAsYiFIu1",
         "MoESwfswXzVJbMYky0LhMzEFm0u1",
         "todJzmfCucYrvmiqt2cLhxTtSul1",
+        null,
         null
       ],
       "ratings_by_uid": {
@@ -423,12 +449,12 @@
         "MoESwfswXzVJbMYky0LhMzEFm0u1": "3.24"
       },
       "skill": {
-        "med": "3.540",
-        "med_val": 3.54,
+        "med": "3.554",
+        "med_val": 3.5549999999999997,
         "lo": "3.200",
-        "hi": "3.800",
-        "rated": 9,
-        "total": 11,
+        "hi": "4.140",
+        "rated": 10,
+        "total": 12,
         "tier": "SKILLED"
       }
     },
@@ -442,8 +468,8 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 18,
-      "count": 13,
-      "pct": 72,
+      "count": 12,
+      "pct": 67,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -454,7 +480,6 @@
         "Naren K.",
         "C. Todd S.",
         "David G.",
-        "Arathi K.",
         "Aaron G.",
         "Gabe B.",
         "Dave S.",
@@ -465,8 +490,14 @@
       ],
       "min_dupr": "4.20",
       "gate_type": "Doubles",
-      "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:19",
+      "departed": [
+        {
+          "name": "Arathi Kashipathi",
+          "uid": "pJUrQ8w95kOMkPr078DFLFUxKEf2",
+          "departed_at": "2026-12-05T15:06:35"
+        }
+      ],
+      "last_snap_ts": "2026-12-05T15:06:35",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -490,7 +521,6 @@
         "A85kYOgvnfhN1vD8OXnb6U1UQr72",
         "8MpmeNpFsXacy197QvfVcVTHZZy1",
         "kMlS1JO6NjeIgd3JwjMxShNl5h83",
-        "pJUrQ8w95kOMkPr078DFLFUxKEf2",
         "ZFNqhn9AAYPNr8kBgpJnW39xtkZ2",
         null,
         "kxtJpFlOslXwKwloRsnEONl8HvN2",
@@ -503,7 +533,6 @@
         "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.92",
         "8MpmeNpFsXacy197QvfVcVTHZZy1": "4.29",
         "kMlS1JO6NjeIgd3JwjMxShNl5h83": "4.08",
-        "pJUrQ8w95kOMkPr078DFLFUxKEf2": "4.2",
         "ZFNqhn9AAYPNr8kBgpJnW39xtkZ2": "4.28",
         "kxtJpFlOslXwKwloRsnEONl8HvN2": "4.24",
         "pppEEp7o4dMxXqtZEcyIcTw3cVH2": "4.36",
@@ -511,12 +540,12 @@
         "0b6yyJRyz6UQi1WNaHSIxMv6qJi1": "4.28"
       },
       "skill": {
-        "med": "4.289",
-        "med_val": 4.289,
+        "med": "4.323",
+        "med_val": 4.323,
         "lo": "4.080",
         "hi": "5.151",
-        "rated": 11,
-        "total": 12,
+        "rated": 10,
+        "total": 11,
         "tier": "ADVANCED"
       }
     },
@@ -563,7 +592,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:19",
+      "last_snap_ts": "2026-12-05T15:06:35",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -624,27 +653,31 @@
       "end_display": "4:00 PM",
       "status": "upcoming",
       "capacity": 16,
-      "count": 2,
-      "pct": 12,
+      "count": 1,
+      "pct": 6,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
       "was_ever_full": false,
       "manually_added": false,
       "registrants": [
-        "Jim M.",
-        "Rishin J."
+        "Jim M."
       ],
       "min_dupr": null,
       "gate_type": null,
-      "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:19",
+      "departed": [
+        {
+          "name": "Rishin Jeenu",
+          "uid": "PhGBYELjF3fvceoqpVrq9NcEBdk1",
+          "departed_at": "2026-12-05T15:06:36"
+        }
+      ],
+      "last_snap_ts": "2026-12-05T15:06:36",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
       "registrant_ids": [
-        null,
-        "PhGBYELjF3fvceoqpVrq9NcEBdk1"
+        null
       ],
       "ratings_by_uid": {},
       "skill": null
@@ -674,7 +707,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:19",
+      "last_snap_ts": "2026-12-05T15:06:36",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -709,7 +742,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:20",
+      "last_snap_ts": "2026-12-05T15:06:36",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -727,8 +760,8 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 10,
-      "pct": 83,
+      "count": 11,
+      "pct": 92,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -743,12 +776,13 @@
         "Kevin A.",
         "David M.",
         "CHARLIE S.",
+        "Andrew W.",
         "+2 players"
       ],
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:21",
+      "last_snap_ts": "2026-12-05T15:06:38",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -775,7 +809,8 @@
         "THwsd4sALRhEgEraKq1KTUK5QAA3",
         "1EAjj8gYMbYNejbiTbxgOQx5bG63",
         "cpTU9d5bC5eC68hVqL84QIOXfSf2",
-        "3Y9umdk4pBdu6Nv2ztVXawb1Mp12"
+        "3Y9umdk4pBdu6Nv2ztVXawb1Mp12",
+        "rHIkSVkC31h9jld7YAkr7RxRhDU2"
       ],
       "ratings_by_uid": {
         "PbXyNNbG9AMUUWwTS6JuSPbubq13": "4.37",
@@ -784,15 +819,16 @@
         "EFxuuoSW0SapX84hg7kvLzb3gaz1": "3.91",
         "1EAjj8gYMbYNejbiTbxgOQx5bG63": "3.72",
         "cpTU9d5bC5eC68hVqL84QIOXfSf2": "4.01",
-        "3Y9umdk4pBdu6Nv2ztVXawb1Mp12": "3.9"
+        "3Y9umdk4pBdu6Nv2ztVXawb1Mp12": "3.9",
+        "rHIkSVkC31h9jld7YAkr7RxRhDU2": "4.15"
       },
       "skill": {
         "med": "4.010",
         "med_val": 4.01,
         "lo": "3.720",
         "hi": "4.370",
-        "rated": 7,
-        "total": 9,
+        "rated": 8,
+        "total": 10,
         "tier": "ADVANCED"
       }
     },
@@ -854,7 +890,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:22",
+      "last_snap_ts": "2026-12-05T15:06:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -958,7 +994,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:22",
+      "last_snap_ts": "2026-12-05T15:06:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -987,7 +1023,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:22",
+      "last_snap_ts": "2026-12-05T15:06:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1016,7 +1052,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:23",
+      "last_snap_ts": "2026-12-05T15:06:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1057,14 +1093,8 @@
       ],
       "min_dupr": null,
       "gate_type": null,
-      "departed": [
-        {
-          "name": "Richard Papcun",
-          "uid": "UU5dWySayafgGsA8TPbbFqo1v922",
-          "departed_at": "2026-12-04T12:53:31"
-        }
-      ],
-      "last_snap_ts": "2026-12-05T11:51:23",
+      "departed": [],
+      "last_snap_ts": "2026-12-05T15:06:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1131,7 +1161,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:20",
+      "last_snap_ts": "2026-12-05T15:06:36",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1205,7 +1235,7 @@
           "departed_at": "2026-12-04T22:44:22"
         }
       ],
-      "last_snap_ts": "2026-12-05T11:51:23",
+      "last_snap_ts": "2026-12-05T15:06:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1315,7 +1345,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:23",
+      "last_snap_ts": "2026-12-05T15:06:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1376,7 +1406,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:23",
+      "last_snap_ts": "2026-12-05T15:06:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1405,7 +1435,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:20",
+      "last_snap_ts": "2026-12-05T15:06:37",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1434,7 +1464,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:20",
+      "last_snap_ts": "2026-12-05T15:06:37",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1475,7 +1505,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:20",
+      "last_snap_ts": "2026-12-05T15:06:37",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1544,7 +1574,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:20",
+      "last_snap_ts": "2026-12-05T15:06:37",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1579,7 +1609,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:21",
+      "last_snap_ts": "2026-12-05T15:06:38",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1612,27 +1642,31 @@
       "end_display": "10:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 1,
-      "pct": 8,
+      "count": 2,
+      "pct": 17,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
       "was_ever_full": false,
       "manually_added": false,
       "registrants": [
-        "Troy H."
+        "Troy H.",
+        "Naren K."
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:21",
+      "last_snap_ts": "2026-12-05T15:06:38",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
       "registrant_ids": [
-        null
+        null,
+        "A85kYOgvnfhN1vD8OXnb6U1UQr72"
       ],
-      "ratings_by_uid": {},
+      "ratings_by_uid": {
+        "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.92"
+      },
       "skill": null
     },
     {
@@ -1663,7 +1697,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:21",
+      "last_snap_ts": "2026-12-05T15:06:37",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1711,7 +1745,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-05T11:51:21",
+      "last_snap_ts": "2026-12-05T15:06:38",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -83100,38 +83134,7 @@
       ],
       "min_dupr": null,
       "gate_type": null,
-      "departed": [
-        {
-          "name": "Melba Tyler",
-          "uid": "NCd1ZY8nRYVaTaFI9EDSv85qDsA2",
-          "departed_at": "2026-12-04T12:06:30"
-        },
-        {
-          "name": "Boodie Mcgurn",
-          "uid": "r7PYSAY4jQN5mbARVGy0xiHqFMj2",
-          "departed_at": "2026-12-04T12:06:30"
-        },
-        {
-          "name": "David Serio",
-          "uid": "C9JDyEPZwebkDantdUo6IlUyW0n2",
-          "departed_at": "2026-12-04T12:06:30"
-        },
-        {
-          "name": "Mike Noble",
-          "uid": "HxtkkeXtmNMwznxG3yFu5DoHZGY2",
-          "departed_at": "2026-12-04T12:06:30"
-        },
-        {
-          "name": "Kristy Wade",
-          "uid": "YpzQoglNv7fqtImlgQDTVe49jMr2",
-          "departed_at": "2026-12-04T12:06:30"
-        },
-        {
-          "name": "Don Barnett",
-          "uid": "yJiUKytjwKeXZ4FV6otMgI5puE42",
-          "departed_at": "2026-12-04T12:06:30"
-        }
-      ],
+      "departed": [],
       "last_snap_ts": "2026-12-04T12:06:30",
       "thieves": [],
       "big_dogs": [],
@@ -84008,13 +84011,13 @@
     "upcoming": [
       {
         "rank": 1,
-        "median": "4.289",
+        "median": "4.323",
         "tier": "ADVANCED",
         "lo": "4.080",
         "hi": "5.151",
-        "avg": "4.434",
-        "rated": 11,
-        "field": 12,
+        "avg": "4.457",
+        "rated": 10,
+        "field": 11,
         "date": "SUN DEC 6  10:00 AM",
         "title": "DUPR 4.5 Open Play",
         "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
@@ -84065,11 +84068,6 @@
             "c": false
           },
           {
-            "n": "Arathi Kashipathi",
-            "r": "4.2",
-            "c": false
-          },
-          {
             "n": "David Glasser",
             "r": "4.08",
             "c": false
@@ -84078,6 +84076,61 @@
       },
       {
         "rank": 2,
+        "median": "4.010",
+        "tier": "ADVANCED",
+        "lo": "3.720",
+        "hi": "4.370",
+        "avg": "4.028",
+        "rated": 8,
+        "field": 10,
+        "date": "MON DEC 7  10:00 AM",
+        "title": "DUPR 4.0 Open Play",
+        "url": "https://ppbrva.podplay.app/community/events/01a20924-a41f-7440-9300-6783186941c1",
+        "players": [
+          {
+            "n": "Mike Barr",
+            "r": "4.37",
+            "c": false
+          },
+          {
+            "n": "Ming Wong",
+            "r": "4.16",
+            "c": false
+          },
+          {
+            "n": "Andrew Wu",
+            "r": "4.15",
+            "c": false
+          },
+          {
+            "n": "Roy Anise",
+            "r": "4.01",
+            "c": false
+          },
+          {
+            "n": "David Magner",
+            "r": "4.01",
+            "c": false
+          },
+          {
+            "n": "Pete Harwood",
+            "r": "3.91",
+            "c": false
+          },
+          {
+            "n": "CHARLIE SHIFLETT",
+            "r": "3.9",
+            "c": false
+          },
+          {
+            "n": "Kevin Adler",
+            "r": "3.72",
+            "c": false
+          }
+        ]
+      },
+      {
+        "rank": 3,
         "median": "4.010",
         "tier": "ADVANCED",
         "lo": "3.900",
@@ -84122,56 +84175,6 @@
           {
             "n": "CHARLIE SHIFLETT",
             "r": "3.9",
-            "c": false
-          }
-        ]
-      },
-      {
-        "rank": 3,
-        "median": "4.010",
-        "tier": "ADVANCED",
-        "lo": "3.720",
-        "hi": "4.370",
-        "avg": "4.011",
-        "rated": 7,
-        "field": 9,
-        "date": "MON DEC 7  10:00 AM",
-        "title": "DUPR 4.0 Open Play",
-        "url": "https://ppbrva.podplay.app/community/events/01a20924-a41f-7440-9300-6783186941c1",
-        "players": [
-          {
-            "n": "Mike Barr",
-            "r": "4.37",
-            "c": false
-          },
-          {
-            "n": "Ming Wong",
-            "r": "4.16",
-            "c": false
-          },
-          {
-            "n": "Roy Anise",
-            "r": "4.01",
-            "c": false
-          },
-          {
-            "n": "David Magner",
-            "r": "4.01",
-            "c": false
-          },
-          {
-            "n": "Pete Harwood",
-            "r": "3.91",
-            "c": false
-          },
-          {
-            "n": "CHARLIE SHIFLETT",
-            "r": "3.9",
-            "c": false
-          },
-          {
-            "n": "Kevin Adler",
-            "r": "3.72",
             "c": false
           }
         ]
@@ -84275,7 +84278,7 @@
       "rating": "4.92",
       "tier": "EXPERT",
       "sessions": 19,
-      "last": "SUN DEC 6  10:00 AM",
+      "last": "WED DEC 9  8:00 PM",
       "cloaked": false
     },
     {
@@ -84631,6 +84634,104 @@
     }
   ],
   "activity": [
+    {
+      "ts": "2026-12-05T15:06:38",
+      "type": "join",
+      "name": "Naren Konda",
+      "title": "4.0 Open Play",
+      "start": "WED DEC 9  8:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a239af-b33f-7bbd-9d99-58ed36a96a53",
+      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+      "rating": "4.92"
+    },
+    {
+      "ts": "2026-12-05T15:06:38",
+      "type": "join",
+      "name": "Andrew Wu",
+      "title": "DUPR 4.0 Open Play",
+      "start": "MON DEC 7  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a20924-a41f-7440-9300-6783186941c1",
+      "uid": "rHIkSVkC31h9jld7YAkr7RxRhDU2",
+      "rating": "4.15"
+    },
+    {
+      "ts": "2026-12-05T15:06:36",
+      "type": "cancel",
+      "name": "Rishin Jeenu",
+      "title": "INTERMEDIATE Performance Play Sunday",
+      "start": "SUN DEC 6  12:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228e1-b01f-7ee3-900b-d23e919ae833",
+      "uid": "PhGBYELjF3fvceoqpVrq9NcEBdk1"
+    },
+    {
+      "ts": "2026-12-05T15:06:35",
+      "type": "cancel",
+      "name": "Arathi Kashipathi",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SUN DEC 6  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
+      "uid": "pJUrQ8w95kOMkPr078DFLFUxKEf2",
+      "rating": "4.2"
+    },
+    {
+      "ts": "2026-12-05T15:06:35",
+      "type": "join",
+      "name": "\ud83d\udc64 Guest Player",
+      "title": "4.0 Open Play",
+      "start": "SUN DEC 6  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228e0-4d58-7ee3-9006-f5e9d84170fd",
+      "guest": true
+    },
+    {
+      "ts": "2026-12-05T15:06:34",
+      "type": "join",
+      "name": "Errin Mills",
+      "title": "ADVANCED Performance Play Saturday",
+      "start": "SAT DEC 5  12:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+      "uid": "7W0wDATzm2YiJzZgWSnPLkROMIr2",
+      "rating": "4.04"
+    },
+    {
+      "ts": "2026-12-05T15:06:34",
+      "type": "join",
+      "name": "Gene Vela",
+      "title": "ADVANCED Performance Play Saturday",
+      "start": "SAT DEC 5  12:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+      "uid": "QsZT2jy8fSfbFvOP8g4W9QeokE23",
+      "rating": "3.15"
+    },
+    {
+      "ts": "2026-12-05T15:06:34",
+      "type": "join",
+      "name": "Ting aka Tang",
+      "title": "ADVANCED Performance Play Saturday",
+      "start": "SAT DEC 5  12:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+      "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+      "rating": "3.49"
+    },
+    {
+      "ts": "2026-12-05T15:06:34",
+      "type": "cancel",
+      "name": "Brooke Hopkins",
+      "title": "ADVANCED Performance Play Saturday",
+      "start": "SAT DEC 5  12:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+      "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+      "rating": "3.99"
+    },
+    {
+      "ts": "2026-12-05T15:06:34",
+      "type": "cancel",
+      "name": "Naren Konda",
+      "title": "ADVANCED Performance Play Saturday",
+      "start": "SAT DEC 5  12:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+      "rating": "4.92"
+    },
     {
       "ts": "2026-12-05T11:51:23",
       "type": "join",
@@ -103005,101 +103106,6 @@
       "start": "FRI NOV 6  10:00 AM",
       "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-3fc7-7eeb-9744-fc7e280ab93e",
       "guest": true
-    },
-    {
-      "ts": "2026-11-05T14:59:38",
-      "type": "join",
-      "name": "Mark Cumbow",
-      "title": "4.5/4.0 Open Play",
-      "start": "MON NOV 9  12:00 PM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1842f-8720-7221-97c7-5447fb441df8",
-      "uid": "PycVbexLB5XBxpFh9s7qQwPXSyi2"
-    },
-    {
-      "ts": "2026-11-05T14:42:36",
-      "type": "cancel",
-      "name": "David Glasser",
-      "title": "4.5/4.0 Open Play",
-      "start": "THU NOV 5  6:00 PM",
-      "url": "https://ppbrva.podplay.app/community/events/01a169e8-eee4-7009-9fba-b945269c5206",
-      "uid": "kMlS1JO6NjeIgd3JwjMxShNl5h83",
-      "rating": "4.08"
-    },
-    {
-      "ts": "2026-11-05T14:01:53",
-      "type": "join",
-      "name": "Chris Meadows",
-      "title": "4.5/4.0 Open Play",
-      "start": "FRI NOV 6  12:00 PM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1a2fd-7604-7eeb-9753-f80f6df5906b",
-      "uid": "1YI32lplMRTAXdlwIuE0tqB3hAQ2",
-      "rating": "3.85"
-    },
-    {
-      "ts": "2026-11-05T14:01:53",
-      "type": "join",
-      "name": "Steven Laubacher",
-      "title": "4.5/4.0 Open Play",
-      "start": "FRI NOV 6  12:00 PM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1a2fd-7604-7eeb-9753-f80f6df5906b",
-      "uid": "ktMj5051QMRdX627as2oDZHeN1y1"
-    },
-    {
-      "ts": "2026-11-05T13:46:47",
-      "type": "join",
-      "name": "Jim Opalka",
-      "title": "4.5/4.0 Open Play",
-      "start": "FRI NOV 6  12:00 PM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1a2fd-7604-7eeb-9753-f80f6df5906b",
-      "uid": "Iv5I6ScjSKPOPhcMtmqdkE0oveC3",
-      "rating": "3.52"
-    },
-    {
-      "ts": "2026-11-05T13:46:46",
-      "type": "full",
-      "name": "42/42",
-      "title": "4.0 Open Play",
-      "start": "FRI NOV 6  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-0b4a-7eeb-9743-438cafd6cccb"
-    },
-    {
-      "ts": "2026-11-05T13:46:46",
-      "type": "join",
-      "name": "Michelle Headley",
-      "title": "4.0 Open Play",
-      "start": "FRI NOV 6  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-0b4a-7eeb-9743-438cafd6cccb",
-      "uid": "2dnCAJFnEiXaIC7tCKB0isyNntA2",
-      "rating": "3.42"
-    },
-    {
-      "ts": "2026-11-05T13:39:15",
-      "type": "join",
-      "name": "Chris Burke",
-      "title": "4.0 Open Play",
-      "start": "MON NOV 9  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a16a00-73cf-7009-9fea-33c877c57428",
-      "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-      "rating": "4.45"
-    },
-    {
-      "ts": "2026-11-05T13:39:15",
-      "type": "cancel",
-      "name": "Arun Rajagopal",
-      "title": "4.0 Open Play",
-      "start": "MON NOV 9  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a16a00-73cf-7009-9fea-33c877c57428",
-      "uid": "OmJfJlpZuPY2x1HhFMBfK5lPkfO2"
-    },
-    {
-      "ts": "2026-11-05T13:00:47",
-      "type": "join",
-      "name": "Dwayne Tasin",
-      "title": "4.0 Open Play",
-      "start": "FRI NOV 6  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-0b4a-7eeb-9743-438cafd6cccb",
-      "uid": "bH6yEQratQhnvamZRtRhq1eeUaj2",
-      "rating": "4.18"
     }
   ],
   "thieves": [
@@ -104639,12 +104645,6 @@
       "cancels": 24
     },
     {
-      "name": "Suhail Arora",
-      "uid": "V29a0bJHSWX0js2OPVAqC693j3j2",
-      "joins": 30,
-      "cancels": 23
-    },
-    {
       "name": "Elton Wade",
       "uid": "Wh5AcpWb0rWufsOqHFPKfa5ovvz1",
       "joins": 18,
@@ -104655,6 +104655,12 @@
       "uid": "0Il47JOt7ra6akOCoXpmnjp2mqm1",
       "joins": 7,
       "cancels": 23
+    },
+    {
+      "name": "Suhail Arora",
+      "uid": "V29a0bJHSWX0js2OPVAqC693j3j2",
+      "joins": 30,
+      "cancels": 22
     },
     {
       "name": "Steph Yim",
@@ -104681,16 +104687,16 @@
       "cancels": 20
     },
     {
-      "name": "Suraj Singh",
-      "uid": "99lO18DA7mMpFAE7M7QWdaB10Yi1",
-      "joins": 32,
-      "cancels": 19
-    },
-    {
       "name": "Bart Zekert",
       "uid": "1CwyNQkJ18dw5Pqt7EIUolLW0dz1",
       "joins": 22,
       "cancels": 19
+    },
+    {
+      "name": "Suraj Singh",
+      "uid": "99lO18DA7mMpFAE7M7QWdaB10Yi1",
+      "joins": 32,
+      "cancels": 18
     },
     {
       "name": "Robert Nesbitt",
@@ -104801,12 +104807,6 @@
       "cancels": 12
     },
     {
-      "name": "Roy Anise",
-      "uid": "4WpOhh7GewZboSxG4uDP3yqDNJo2",
-      "joins": 20,
-      "cancels": 11
-    },
-    {
       "name": "Richard Papcun",
       "uid": "UU5dWySayafgGsA8TPbbFqo1v922",
       "joins": 16,
@@ -104843,6 +104843,12 @@
       "cancels": 10
     },
     {
+      "name": "Roy Anise",
+      "uid": "4WpOhh7GewZboSxG4uDP3yqDNJo2",
+      "joins": 20,
+      "cancels": 10
+    },
+    {
       "name": "Rick Greene",
       "uid": "vOv0TGI5PsNAXbhUTFGAEl3o1rL2",
       "joins": 9,
@@ -104869,12 +104875,6 @@
     {
       "name": "Mike Barr",
       "uid": "PbXyNNbG9AMUUWwTS6JuSPbubq13",
-      "joins": 12,
-      "cancels": 9
-    },
-    {
-      "name": "Brian Pitts",
-      "uid": "Rl7vtD1ulOOPRyCuxM7xLfna1kJ2",
       "joins": 11,
       "cancels": 9
     },
@@ -104900,6 +104900,12 @@
       "name": "Ming Wong",
       "uid": "vmEkP6J7YNRgHC7P6FgOaAIZmQ53",
       "joins": 20,
+      "cancels": 8
+    },
+    {
+      "name": "Brian Pitts",
+      "uid": "Rl7vtD1ulOOPRyCuxM7xLfna1kJ2",
+      "joins": 11,
       "cancels": 8
     },
     {
@@ -104975,12 +104981,6 @@
       "cancels": 6
     },
     {
-      "name": "Joe Notarnicola",
-      "uid": "maZtUu2Z4yRAeVRUti5BR4YIWfG3",
-      "joins": 30,
-      "cancels": 5
-    },
-    {
       "name": "Beth Ashton",
       "uid": "WlUFaY0S5kc6emIcl8jTKQtTCyj1",
       "joins": 24,
@@ -104996,12 +104996,6 @@
       "name": "Chanthachone Williams",
       "uid": "qZ5S9dcT58hF9CMgtWGHZQbEoW02",
       "joins": 18,
-      "cancels": 5
-    },
-    {
-      "name": "Todd Boss",
-      "uid": "D7vaQFt5uqcr0NP5vc4GNrd0o592",
-      "joins": 13,
       "cancels": 5
     },
     {
@@ -105053,6 +105047,24 @@
       "cancels": 5
     },
     {
+      "name": "Joe Notarnicola",
+      "uid": "maZtUu2Z4yRAeVRUti5BR4YIWfG3",
+      "joins": 30,
+      "cancels": 4
+    },
+    {
+      "name": "Brooke Hopkins",
+      "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+      "joins": 18,
+      "cancels": 4
+    },
+    {
+      "name": "Todd Boss",
+      "uid": "D7vaQFt5uqcr0NP5vc4GNrd0o592",
+      "joins": 13,
+      "cancels": 4
+    },
+    {
       "name": "Feras Almomani",
       "uid": "g5j4PxYoXnZ9fwK2qmeVxbbwgO63",
       "joins": 12,
@@ -105065,14 +105077,20 @@
       "cancels": 4
     },
     {
-      "name": "Carrie May",
-      "uid": "a4hpSaMu3uO6pL4WtEjBIQQaa012",
-      "joins": 8,
+      "name": "Naren Konda",
+      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+      "joins": 10,
       "cancels": 4
     },
     {
       "name": "Andrew Wu",
       "uid": "rHIkSVkC31h9jld7YAkr7RxRhDU2",
+      "joins": 9,
+      "cancels": 4
+    },
+    {
+      "name": "Carrie May",
+      "uid": "a4hpSaMu3uO6pL4WtEjBIQQaa012",
       "joins": 8,
       "cancels": 4
     },
@@ -105080,12 +105098,6 @@
       "name": "Kristi King",
       "uid": "iJMC40NsEShSorrd5WTnKvVQhqA3",
       "joins": 7,
-      "cancels": 4
-    },
-    {
-      "name": "Beth Barnett",
-      "uid": "oI4nPgE2GaUG15i04stivpYSPT43",
-      "joins": 6,
       "cancels": 4
     },
     {
@@ -105131,12 +105143,6 @@
       "cancels": 3
     },
     {
-      "name": "Brooke Hopkins",
-      "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-      "joins": 18,
-      "cancels": 3
-    },
-    {
       "name": "David Cazalas",
       "uid": "1D4uFEmDgAPmdKZv7tqxI9ma9PP2",
       "joins": 17,
@@ -105146,6 +105152,12 @@
       "name": "Wendy Wadsworth",
       "uid": "ZNFKXbdut3M7yI63qztB9HpNhOH2",
       "joins": 16,
+      "cancels": 3
+    },
+    {
+      "name": "Arathi Kashipathi",
+      "uid": "pJUrQ8w95kOMkPr078DFLFUxKEf2",
+      "joins": 13,
       "cancels": 3
     },
     {
@@ -105179,12 +105191,6 @@
       "cancels": 3
     },
     {
-      "name": "Naren Konda",
-      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-      "joins": 9,
-      "cancels": 3
-    },
-    {
       "name": "Jessica Hadler",
       "uid": "LxwqIbqJpJMma0pUemKCQtnFpVg1",
       "joins": 8,
@@ -105205,6 +105211,12 @@
     {
       "name": "Michael Hanna",
       "uid": "48nqKgDkiZcseYOuQTYJdQb88GH3",
+      "joins": 6,
+      "cancels": 3
+    },
+    {
+      "name": "Beth Barnett",
+      "uid": "oI4nPgE2GaUG15i04stivpYSPT43",
       "joins": 6,
       "cancels": 3
     },
@@ -105241,12 +105253,6 @@
     {
       "name": "David Nedeff",
       "uid": "BP7YlxYz7GM0q2av8nsBzNJYfZs1",
-      "joins": 13,
-      "cancels": 2
-    },
-    {
-      "name": "Arathi Kashipathi",
-      "uid": "pJUrQ8w95kOMkPr078DFLFUxKEf2",
       "joins": 13,
       "cancels": 2
     },
@@ -105374,6 +105380,12 @@
       "name": "Dave Satterfield",
       "uid": "kxtJpFlOslXwKwloRsnEONl8HvN2",
       "joins": 15,
+      "cancels": 1
+    },
+    {
+      "name": "Rishin Jeenu",
+      "uid": "PhGBYELjF3fvceoqpVrq9NcEBdk1",
+      "joins": 14,
       "cancels": 1
     },
     {
@@ -105629,14 +105641,20 @@
       "cancels": 0
     },
     {
-      "name": "Rishin Jeenu",
-      "uid": "PhGBYELjF3fvceoqpVrq9NcEBdk1",
+      "name": "Brian Bins",
+      "uid": "Qhrhvq7F5Uh8q6tjwY5bfyoyx4h1",
       "joins": 14,
       "cancels": 0
     },
     {
-      "name": "Brian Bins",
-      "uid": "Qhrhvq7F5Uh8q6tjwY5bfyoyx4h1",
+      "name": "Gene Vela",
+      "uid": "QsZT2jy8fSfbFvOP8g4W9QeokE23",
+      "joins": 14,
+      "cancels": 0
+    },
+    {
+      "name": "Errin Mills",
+      "uid": "7W0wDATzm2YiJzZgWSnPLkROMIr2",
       "joins": 14,
       "cancels": 0
     },
@@ -105653,26 +105671,14 @@
       "cancels": 0
     },
     {
-      "name": "Gene Vela",
-      "uid": "QsZT2jy8fSfbFvOP8g4W9QeokE23",
-      "joins": 13,
-      "cancels": 0
-    },
-    {
-      "name": "Errin Mills",
-      "uid": "7W0wDATzm2YiJzZgWSnPLkROMIr2",
-      "joins": 13,
-      "cancels": 0
-    },
-    {
       "name": "Kelli Downs",
       "uid": "uGrl5TqK6mRwv11Qkg7LuX74Ekv1",
       "joins": 13,
       "cancels": 0
     },
     {
-      "name": "Ty Levy",
-      "uid": "WPgEuUvYlBbA6xiZghRJzf1WKn43",
+      "name": "Ting aka Tang",
+      "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
       "joins": 12,
       "cancels": 0
     },
@@ -105695,6 +105701,12 @@
       "cancels": 0
     },
     {
+      "name": "Ty Levy",
+      "uid": "WPgEuUvYlBbA6xiZghRJzf1WKn43",
+      "joins": 11,
+      "cancels": 0
+    },
+    {
       "name": "Chris Meadows",
       "uid": "1YI32lplMRTAXdlwIuE0tqB3hAQ2",
       "joins": 11,
@@ -105703,12 +105715,6 @@
     {
       "name": "Brian Luu",
       "uid": "nRygPGvlGgf6gCXhDQ00MdMsxev2",
-      "joins": 11,
-      "cancels": 0
-    },
-    {
-      "name": "Ting aka Tang",
-      "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
       "joins": 11,
       "cancels": 0
     },
@@ -111552,11 +111558,11 @@
           "end": "4:00 PM",
           "start_iso": "2026-12-05T12:00:00",
           "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "status": "upcoming",
+          "status": "live",
           "capacity": 47,
-          "count": 43,
+          "count": 45,
           "is_full": false,
-          "spots_left": 4
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -111567,9 +111573,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
           "status": "upcoming",
           "capacity": 18,
-          "count": 13,
+          "count": 12,
           "is_full": false,
-          "spots_left": 5
+          "spots_left": 6
         },
         {
           "cloaked": false,
@@ -111897,11 +111903,11 @@
           "end": "4:00 PM",
           "start_iso": "2026-12-05T12:00:00",
           "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "status": "upcoming",
+          "status": "live",
           "capacity": 47,
-          "count": 43,
+          "count": 45,
           "is_full": false,
-          "spots_left": 4
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -112174,664 +112180,6 @@
       "offenses": []
     },
     {
-      "name": "Brooke Hopkins",
-      "name_raw": "Brooke H.",
-      "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-      "cloaked": false,
-      "dupr_id": "84V2J6",
-      "rating": "3.986",
-      "sessions": [
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 5  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-12-05T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "status": "upcoming",
-          "capacity": 47,
-          "count": 43,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED DEC 2  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-12-02T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a20944-0b37-7440-933d-acf7c5aa6bd9",
-          "status": "completed",
-          "capacity": 18,
-          "count": 18,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 29  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-11-29T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad9-50f6-7ff9-9b26-d43607d78fea",
-          "status": "completed",
-          "capacity": 40,
-          "count": 39,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED NOV 25  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-25T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c11a-1fed-7005-91bc-50788ff85828",
-          "status": "completed",
-          "capacity": 42,
-          "count": 40,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "SUN NOV 22  8:00 AM",
-          "end": "10:00 AM",
-          "start_iso": "2026-11-22T08:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad0-5738-7ff9-9b1b-6ee2e2cfc182",
-          "status": "completed",
-          "capacity": 12,
-          "count": 4,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 15  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-11-15T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-5234-7005-9192-42b6d9843a06",
-          "status": "completed",
-          "capacity": 43,
-          "count": 38,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED NOV 11  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-11-11T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1a82c-1400-7eeb-9942-bb67f3c4e768",
-          "status": "completed",
-          "capacity": 18,
-          "count": 18,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED OCT 28  4:00 PM",
-          "end": "7:00 PM",
-          "start_iso": "2026-10-28T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a130dd-3fed-7dd2-b60e-f2ffadaee89f",
-          "status": "completed",
-          "capacity": 24,
-          "count": 17,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU OCT 22  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-10-22T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a12282-177d-7dd2-9053-27c3a804ff0b",
-          "status": "completed",
-          "capacity": 30,
-          "count": 20,
-          "is_full": false,
-          "spots_left": 10
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED OCT 21  5:00 PM",
-          "end": "7:00 PM",
-          "start_iso": "2026-10-21T17:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1229a-61ba-7dd2-90de-cd39aa7efaa1",
-          "status": "completed",
-          "capacity": 24,
-          "count": 10,
-          "is_full": false,
-          "spots_left": 14
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT OCT 10  4:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-10-10T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a100c7-06f9-7aa5-bdaf-dd27eaf02ca5",
-          "status": "completed",
-          "capacity": 32,
-          "count": 32,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI OCT 9  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-10-09T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0cf8d-1f26-7ff5-b2e5-d8913866e7c7",
-          "status": "completed",
-          "capacity": 12,
-          "count": 2,
-          "is_full": false,
-          "spots_left": 10
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED OCT 7  7:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-10-07T19:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0e9a3-ed3a-7bb0-9838-d72ee3aa057b",
-          "status": "completed",
-          "capacity": 18,
-          "count": 13,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED SEP 23  4:00 PM",
-          "end": "7:00 PM",
-          "start_iso": "2026-09-23T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a07d8b-b798-7227-a0e2-51548d02f915",
-          "status": "completed",
-          "capacity": 24,
-          "count": 27,
-          "is_full": true,
-          "spots_left": -3
-        },
-        {
-          "cloaked": false,
-          "title": "Performance Poker Night",
-          "start": "THU SEP 17  6:30 PM",
-          "end": "9:30 PM",
-          "start_iso": "2026-09-17T18:30:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a07d8f-ffba-7227-a0f3-702767bb0f4e",
-          "status": "completed",
-          "capacity": 32,
-          "count": 16,
-          "is_full": false,
-          "spots_left": 16
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN SEP 6  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-09-06T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a053aa-0712-7cc0-9810-67697eac1e9d",
-          "status": "completed",
-          "capacity": 48,
-          "count": 23,
-          "is_full": false,
-          "spots_left": 25
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI SEP 4  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-04T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ffc0f-60c3-7eed-a227-3f55c17819d5",
-          "status": "completed",
-          "capacity": 60,
-          "count": 57,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "Wild Donkey League - DRAFT DAY (Women's)",
-          "start": "SUN AUG 30  12:00 PM",
-          "end": "2:00 PM",
-          "start_iso": "2026-08-30T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019faf7d-0283-7ff4-9f7e-127e78e1c9b2",
-          "status": "completed",
-          "capacity": 36,
-          "count": 36,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN AUG 16  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-08-16T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ff1c8-11f4-7eed-81e4-787b22c8603e",
-          "status": "completed",
-          "capacity": 46,
-          "count": 43,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "FRI AUG 14  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-08-14T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fe67d-a4e3-7554-bbfa-391b533dd447",
-          "status": "completed",
-          "capacity": 24,
-          "count": 20,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED JUL 22  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-07-22T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f7f8b-a0da-7224-993a-c13589fa61ac",
-          "status": "completed",
-          "capacity": 18,
-          "count": 16,
-          "is_full": true,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU JUL 16  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-07-16T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f4750-4aad-777d-a3b3-4e762d1ecb1a",
-          "status": "completed",
-          "capacity": 36,
-          "count": 35,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON JUL 6  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-07-06T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f285a-7e39-7aaf-83ca-9dc33ea45859",
-          "status": "completed",
-          "capacity": 18,
-          "count": 13,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN JUL 5  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-07-05T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ee6d7-ccc3-7000-9bc5-aad3382c6c82",
-          "status": "completed",
-          "capacity": 40,
-          "count": 40,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON JUN 29  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-06-29T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e2c29-1337-7cc5-995d-736a559bf030",
-          "status": "completed",
-          "capacity": 24,
-          "count": 16,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN JUN 28  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-06-28T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ebd74-1f79-766f-89df-2024beb7240a",
-          "status": "completed",
-          "capacity": 38,
-          "count": 27,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED JUN 24  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-06-24T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ea7fb-e33c-7000-94a0-90c11803c8ae",
-          "status": "completed",
-          "capacity": 24,
-          "count": 24,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON JUN 22  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-06-22T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e2c29-117f-7cc8-9ab3-11cab02e0d82",
-          "status": "completed",
-          "capacity": 18,
-          "count": 18,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED JUN 10  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-06-10T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e2c90-92ae-7cc5-9ddd-d14fffd58a8c",
-          "status": "completed",
-          "capacity": 30,
-          "count": 30,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU MAY 28  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-28T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e1882-c792-7112-9e14-f12e1ba7bbea",
-          "status": "completed",
-          "capacity": 18,
-          "count": 18,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED MAY 27  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-27T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e1845-b138-7ee7-a0fe-6fa251272d2f",
-          "status": "completed",
-          "capacity": 18,
-          "count": 17,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON MAY 25  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-05-25T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dbbbd-4fbc-7bb3-92d9-6c1bfc4fd208",
-          "status": "completed",
-          "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN MAY 24  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-05-24T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dcb72-70d0-7dd6-8eed-5471f214556c",
-          "status": "completed",
-          "capacity": 36,
-          "count": 35,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT MAY 23  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-05-23T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dcb69-5c7d-7dd6-8ed3-5adababd71eb",
-          "status": "completed",
-          "capacity": 31,
-          "count": 31,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED MAY 20  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-20T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019df96e-c564-7885-9f0f-8aacfb58dd25",
-          "status": "completed",
-          "capacity": 30,
-          "count": 28,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU MAY 7  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-07T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dab7e-b20d-7bbe-bfdd-e5dc685ed52e",
-          "status": "completed",
-          "capacity": 36,
-          "count": 36,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "TUE MAY 5  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-05T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dd0e2-985a-7ee4-a4dd-1cd33c0098c8",
-          "status": "completed",
-          "capacity": 24,
-          "count": 22,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU APR 23  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-04-23T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019d72f1-d742-799b-9d57-43e6204cbc24",
-          "status": "completed",
-          "capacity": 17,
-          "count": 17,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "FRI APR 10  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-04-10T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/e423b1a4-c441-4537-9267-725b405e6b30",
-          "status": "completed",
-          "capacity": 24,
-          "count": 20,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED APR 8  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-04-08T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/fcdeb1c7-b0d8-453c-bd1b-89d5f0fce0f9",
-          "status": "completed",
-          "capacity": 18,
-          "count": 10,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON APR 6  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-04-06T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/ed3c53bb-7586-441e-bafe-193395a0ff97",
-          "status": "completed",
-          "capacity": 24,
-          "count": 19,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU APR 2  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-04-02T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/60f2865e-1452-4047-b3c0-6d565023ff61",
-          "status": "completed",
-          "capacity": 12,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 1
-        }
-      ],
-      "activity": [
-        {
-          "ts": "2026-12-05T09:40:07",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 5  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "3.99"
-        },
-        {
-          "ts": "2026-11-28T16:46:04",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "4.5/4.0 Open Play",
-          "start": "WED DEC 2  6:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a20944-0b37-7440-933d-acf7c5aa6bd9",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "3.99"
-        },
-        {
-          "ts": "2026-11-27T20:36:45",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 29  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad9-50f6-7ff9-9b26-d43607d78fea",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "3.99"
-        },
-        {
-          "ts": "2026-11-25T09:51:02",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "4.0 Open Play",
-          "start": "WED NOV 25  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c11a-1fed-7005-91bc-50788ff85828",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "3.99"
-        },
-        {
-          "ts": "2026-11-21T18:17:28",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "4.0 Open Play",
-          "start": "SUN NOV 22  8:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad0-5738-7ff9-9b1b-6ee2e2cfc182",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "3.99"
-        },
-        {
-          "ts": "2026-11-15T11:53:26",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 15  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-5234-7005-9192-42b6d9843a06",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "4"
-        },
-        {
-          "ts": "2026-11-11T16:52:21",
-          "type": "cancel",
-          "name": "Brooke Hopkins",
-          "title": "DUPR 4.5 Open Play",
-          "start": "WED NOV 11  4:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1a307-fbb7-7eeb-9764-0683ff0be6ca",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "4"
-        },
-        {
-          "ts": "2026-11-11T13:46:08",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "DUPR 4.5 Open Play",
-          "start": "WED NOV 11  4:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1a307-fbb7-7eeb-9764-0683ff0be6ca",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "4"
-        },
-        {
-          "ts": "2026-11-10T13:16:58",
-          "type": "join",
-          "name": "Brooke Hopkins",
-          "title": "4.0 Open Play",
-          "start": "WED NOV 11  6:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1a82c-1400-7eeb-9942-bb67f3c4e768",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
-          "rating": "4"
-        }
-      ],
-      "offenses": [
-        {
-          "kind": "thief",
-          "session_title": "DUPR 4.5 Open Play",
-          "session_url": "https://ppbrva.podplay.app/community/events/01a1a307-fbb7-7eeb-9764-0683ff0be6ca",
-          "session_start": "WED NOV 11  4:00 PM",
-          "ts": "2026-11-11T13:46:08",
-          "reason": ""
-        }
-      ]
-    },
-    {
       "name": "Charles Neufeldt",
       "name_raw": "Charles N.",
       "uid": "lBbCtGxxMhd0tLCLB9vJDCK9fUZ2",
@@ -112846,11 +112194,11 @@
           "end": "4:00 PM",
           "start_iso": "2026-12-05T12:00:00",
           "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "status": "upcoming",
+          "status": "live",
           "capacity": 47,
-          "count": 43,
+          "count": 45,
           "is_full": false,
-          "spots_left": 4
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -114236,11 +113584,11 @@
           "end": "4:00 PM",
           "start_iso": "2026-12-05T12:00:00",
           "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "status": "upcoming",
+          "status": "live",
           "capacity": 47,
-          "count": 43,
+          "count": 45,
           "is_full": false,
-          "spots_left": 4
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -114310,6 +113658,605 @@
       "offenses": []
     },
     {
+      "name": "Ting aka Tang",
+      "name_raw": "Ting H.",
+      "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+      "cloaked": false,
+      "dupr_id": "PZRLXZ",
+      "rating": "3.494",
+      "sessions": [
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-12-05T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "status": "live",
+          "capacity": 47,
+          "count": 45,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED NOV 25  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-11-25T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a20e72-4f2c-7882-8f08-3e869a99a977",
+          "status": "completed",
+          "capacity": 18,
+          "count": 14,
+          "is_full": false,
+          "spots_left": 4
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 22  5:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-11-22T17:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-5a16-7ff9-9b1f-61f79a12c75c",
+          "status": "completed",
+          "capacity": 32,
+          "count": 25,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "INTERMEDIATE Performance Play Sunday",
+          "start": "SUN NOV 22  5:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-11-22T17:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503",
+          "status": "completed",
+          "capacity": 7,
+          "count": 7,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 15  4:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-11-15T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-8c67-7005-9193-ef03e8e1c03e",
+          "status": "completed",
+          "capacity": 32,
+          "count": 18,
+          "is_full": false,
+          "spots_left": 14
+        },
+        {
+          "cloaked": false,
+          "title": "INTERMEDIATE Performance Play Saturday",
+          "start": "SAT NOV 14  4:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-11-14T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c114-88a2-7005-919f-cef9f69ec4b5",
+          "status": "completed",
+          "capacity": 14,
+          "count": 6,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT NOV 14  4:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-11-14T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c113-fbd1-7005-919d-e8e4056bb9cc",
+          "status": "completed",
+          "capacity": 15,
+          "count": 14,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "FRI OCT 30  4:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-10-30T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1365e-75e9-766e-a6f5-cb47e83e69c6",
+          "status": "completed",
+          "capacity": 36,
+          "count": 23,
+          "is_full": false,
+          "spots_left": 13
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU OCT 15  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-10-15T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1127d-11d5-799f-a4ed-884ac9dcc756",
+          "status": "completed",
+          "capacity": 30,
+          "count": 23,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN OCT 11  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-10-11T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a10869-d0b6-7000-8085-e56035c099b1",
+          "status": "completed",
+          "capacity": 55,
+          "count": 55,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "TUE SEP 22  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-09-22T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0a0ed-24db-7cc2-a138-c153810d02f0",
+          "status": "completed",
+          "capacity": 24,
+          "count": 22,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "INTERMEDIATE Performance Play Sunday",
+          "start": "SUN SEP 13  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-09-13T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0778e-0cb7-7dd7-9fea-86271c5f3dae",
+          "status": "completed",
+          "capacity": 16,
+          "count": 8,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "Wild Donkey League - Men's & Women's Draft Registration - Cannot Attend LIVE",
+          "start": "SUN AUG 30  12:00 PM",
+          "end": "2:00 PM",
+          "start_iso": "2026-08-30T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fcdc9-7d24-7113-b7ec-9d553ccb46f5",
+          "status": "completed",
+          "capacity": 24,
+          "count": 6,
+          "is_full": false,
+          "spots_left": 18
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT AUG 22  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-08-22T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ffcdc-7662-7000-80d6-7046e471acb5",
+          "status": "completed",
+          "capacity": 47,
+          "count": 38,
+          "is_full": false,
+          "spots_left": 9
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "FRI AUG 21  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-08-21T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fd7e6-4836-7ee9-b916-0d5204808ad9",
+          "status": "completed",
+          "capacity": 12,
+          "count": 9,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON AUG 10  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-08-10T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fbaf7-909f-733a-ac18-3a63a1307ece",
+          "status": "completed",
+          "capacity": 30,
+          "count": 25,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "TUE AUG 4  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-08-04T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fba9e-ac77-7448-ab1d-d80824b3a7e4",
+          "status": "completed",
+          "capacity": 24,
+          "count": 22,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED JUL 22  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-22T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-f9b2-7667-80d4-fc56a04ed921",
+          "status": "completed",
+          "capacity": 48,
+          "count": 46,
+          "is_full": true,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU JUL 9  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-09T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f18f1-4f7e-7667-9f4d-b7f821ef9182",
+          "status": "completed",
+          "capacity": 36,
+          "count": 36,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "TUE JUL 7  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-07T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f18f1-4458-7992-a036-6dc47ed18a8f",
+          "status": "completed",
+          "capacity": 36,
+          "count": 36,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON JUL 6  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-07-06T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f1910-0b0b-7667-9f67-e601a44a4e65",
+          "status": "completed",
+          "capacity": 18,
+          "count": 12,
+          "is_full": false,
+          "spots_left": 6
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON JUN 15  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-06-15T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e2c29-1010-7cc8-9ab2-0ec9fac60ac8",
+          "status": "completed",
+          "capacity": 18,
+          "count": 18,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI MAY 22  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-22T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dd4f6-5cd0-7114-94df-51fec5b4a8ad",
+          "status": "completed",
+          "capacity": 24,
+          "count": 24,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN MAY 17  4:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-17T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e0d49-b4ab-7884-9fb2-d724621e9a15",
+          "status": "completed",
+          "capacity": 16,
+          "count": 6,
+          "is_full": false,
+          "spots_left": 10
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI MAY 8  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-05-08T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019d9cf3-39a5-7bbe-b374-45b345d87931",
+          "status": "completed",
+          "capacity": 12,
+          "count": 9,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU MAY 7  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-07T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dab7e-b20d-7bbe-bfdd-e5dc685ed52e",
+          "status": "completed",
+          "capacity": 36,
+          "count": 36,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT MAY 2  4:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-02T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dcb79-7d10-7dd6-8efa-87bf5262fb18",
+          "status": "completed",
+          "capacity": 21,
+          "count": 12,
+          "is_full": false,
+          "spots_left": 9
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON APR 27  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-04-27T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/a44f3d87-6bfa-44bb-8923-46fcddd750dd",
+          "status": "completed",
+          "capacity": 24,
+          "count": 21,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON APR 13  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-04-13T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/76d55b00-3806-4cb1-803f-109f110a97e4",
+          "status": "completed",
+          "capacity": 18,
+          "count": 17,
+          "is_full": false,
+          "spots_left": 1
+        }
+      ],
+      "activity": [
+        {
+          "ts": "2026-12-05T15:06:34",
+          "type": "join",
+          "name": "Ting aka Tang",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+          "rating": "3.49"
+        },
+        {
+          "ts": "2026-11-25T16:25:41",
+          "type": "join",
+          "name": "Ting aka Tang",
+          "title": "4.5/4.0 Open Play",
+          "start": "WED NOV 25  6:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a20e72-4f2c-7882-8f08-3e869a99a977",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+          "rating": "3.49"
+        },
+        {
+          "ts": "2026-11-22T15:31:17",
+          "type": "join",
+          "name": "Ting aka Tang",
+          "title": "INTERMEDIATE Performance Play Sunday",
+          "start": "SUN NOV 22  5:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+          "rating": "3.49"
+        },
+        {
+          "ts": "2026-11-22T13:58:36",
+          "type": "join",
+          "name": "Ting aka Tang",
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 22  5:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-5a16-7ff9-9b1f-61f79a12c75c",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+          "rating": "3.49"
+        },
+        {
+          "ts": "2026-11-15T18:25:47",
+          "type": "join",
+          "name": "Ting aka Tang",
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 15  4:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-8c67-7005-9193-ef03e8e1c03e",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+          "rating": "3.49"
+        },
+        {
+          "ts": "2026-11-14T16:09:41",
+          "type": "join",
+          "name": "Ting aka Tang",
+          "title": "INTERMEDIATE Performance Play Saturday",
+          "start": "SAT NOV 14  4:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c114-88a2-7005-919f-cef9f69ec4b5",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+          "rating": "3.49"
+        },
+        {
+          "ts": "2026-11-14T16:09:41",
+          "type": "join",
+          "name": "Ting aka Tang",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT NOV 14  4:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c113-fbd1-7005-919d-e8e4056bb9cc",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+          "rating": "3.49"
+        }
+      ],
+      "offenses": [
+        {
+          "kind": "thief",
+          "session_title": "INTERMEDIATE Performance Play Sunday",
+          "session_url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503",
+          "session_start": "SUN NOV 22  5:00 PM",
+          "ts": "2026-11-22T17:00:00",
+          "reason": "double-booked"
+        },
+        {
+          "kind": "double-booker",
+          "time": "SUN NOV 22  5:00 PM",
+          "ts": "2026-11-22T17:00:00",
+          "count": 2,
+          "sessions": [
+            {
+              "title": "ADVANCED Performance Play Sunday",
+              "url": "https://ppbrva.podplay.app/community/events/01a1dad2-5a16-7ff9-9b1f-61f79a12c75c"
+            },
+            {
+              "title": "INTERMEDIATE Performance Play Sunday",
+              "url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503"
+            }
+          ],
+          "resolved": false
+        },
+        {
+          "kind": "double-booker",
+          "time": "SAT NOV 14  4:00 PM",
+          "ts": "2026-11-14T16:00:00",
+          "count": 2,
+          "sessions": [
+            {
+              "title": "INTERMEDIATE Performance Play Saturday",
+              "url": "https://ppbrva.podplay.app/community/events/01a1c114-88a2-7005-919f-cef9f69ec4b5"
+            },
+            {
+              "title": "ADVANCED Performance Play Saturday",
+              "url": "https://ppbrva.podplay.app/community/events/01a1c113-fbd1-7005-919d-e8e4056bb9cc"
+            }
+          ],
+          "resolved": false
+        },
+        {
+          "kind": "double-booker",
+          "time": "SUN OCT 11  2:00 PM",
+          "ts": "2026-10-11T14:00:00",
+          "count": 2,
+          "sessions": [
+            {
+              "title": "ADVANCED Performance Play Sunday",
+              "url": "https://ppbrva.podplay.app/community/events/01a10869-d0b6-7000-8085-e56035c099b1"
+            },
+            {
+              "title": "INTERMEDIATE Performance Play Sunday",
+              "url": "https://ppbrva.podplay.app/community/events/01a1086a-440f-7000-808b-574b0421ee74"
+            }
+          ],
+          "resolved": false
+        },
+        {
+          "kind": "double-booker",
+          "time": "SUN AUG 30  12:00 PM",
+          "ts": "2026-08-30T12:00:00",
+          "count": 2,
+          "sessions": [
+            {
+              "title": "Wild Donkey League - DRAFT DAY (Women's)",
+              "url": "https://ppbrva.podplay.app/community/events/019faf7d-0283-7ff4-9f7e-127e78e1c9b2"
+            },
+            {
+              "title": "Wild Donkey League - Men's & Women's Draft Registration - Cannot Attend LIVE",
+              "url": "https://ppbrva.podplay.app/community/events/019fcdc9-7d24-7113-b7ec-9d553ccb46f5"
+            }
+          ],
+          "resolved": false
+        }
+      ]
+    },
+    {
+      "name": "Zach Baker",
+      "name_raw": "Zach B.",
+      "uid": "CEXefslXAbZuvH4aSgW253DQDdq1",
+      "cloaked": false,
+      "dupr_id": "0QRLVX",
+      "rating": "4.665",
+      "sessions": [
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-12-05T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "status": "live",
+          "capacity": 47,
+          "count": 45,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN SEP 13  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-09-13T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a07787-71db-7dd7-9fe5-554927d945b4",
+          "status": "completed",
+          "capacity": 39,
+          "count": 31,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN AUG 2  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-08-02T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f811e-b86d-7ff6-a21d-92e85a4f83e9",
+          "status": "completed",
+          "capacity": 50,
+          "count": 50,
+          "is_full": true,
+          "spots_left": 0
+        }
+      ],
+      "activity": [
+        {
+          "ts": "2026-12-03T16:32:18",
+          "type": "join",
+          "name": "Zach Baker",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "uid": "CEXefslXAbZuvH4aSgW253DQDdq1",
+          "rating": "4.665"
+        }
+      ],
+      "offenses": []
+    },
+    {
       "name": "Naren Konda",
       "name_raw": "Naren K.",
       "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
@@ -114319,19 +114266,6 @@
       "sessions": [
         {
           "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 5  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-12-05T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "status": "upcoming",
-          "capacity": 47,
-          "count": 43,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
           "title": "DUPR 4.5 Open Play",
           "start": "SUN DEC 6  10:00 AM",
           "end": "12:00 PM",
@@ -114339,9 +114273,22 @@
           "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
           "status": "upcoming",
           "capacity": 18,
-          "count": 13,
+          "count": 12,
           "is_full": false,
-          "spots_left": 5
+          "spots_left": 6
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED DEC 9  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-12-09T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a239af-b33f-7bbd-9d99-58ed36a96a53",
+          "status": "upcoming",
+          "capacity": 12,
+          "count": 2,
+          "is_full": false,
+          "spots_left": 10
         },
         {
           "cloaked": false,
@@ -114580,6 +114527,26 @@
       ],
       "activity": [
         {
+          "ts": "2026-12-05T15:06:38",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "4.0 Open Play",
+          "start": "WED DEC 9  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a239af-b33f-7bbd-9d99-58ed36a96a53",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-12-05T15:06:34",
+          "type": "cancel",
+          "name": "Naren Konda",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
           "ts": "2026-11-30T22:38:30",
           "type": "join",
           "name": "Naren Konda",
@@ -114662,68 +114629,6 @@
       ]
     },
     {
-      "name": "Zach Baker",
-      "name_raw": "Zach B.",
-      "uid": "CEXefslXAbZuvH4aSgW253DQDdq1",
-      "cloaked": false,
-      "dupr_id": "0QRLVX",
-      "rating": "4.665",
-      "sessions": [
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 5  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-12-05T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "status": "upcoming",
-          "capacity": 47,
-          "count": 43,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN SEP 13  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-09-13T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a07787-71db-7dd7-9fe5-554927d945b4",
-          "status": "completed",
-          "capacity": 39,
-          "count": 31,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN AUG 2  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-08-02T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f811e-b86d-7ff6-a21d-92e85a4f83e9",
-          "status": "completed",
-          "capacity": 50,
-          "count": 50,
-          "is_full": true,
-          "spots_left": 0
-        }
-      ],
-      "activity": [
-        {
-          "ts": "2026-12-03T16:32:18",
-          "type": "join",
-          "name": "Zach Baker",
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 5  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "uid": "CEXefslXAbZuvH4aSgW253DQDdq1",
-          "rating": "4.665"
-        }
-      ],
-      "offenses": []
-    },
-    {
       "name": "Thaian",
       "name_raw": "Thaian N.",
       "uid": "SFzb5uQN2hbPC3GcSlD4kuXwJRo2",
@@ -114740,9 +114645,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
           "status": "upcoming",
           "capacity": 18,
-          "count": 13,
+          "count": 12,
           "is_full": false,
-          "spots_left": 5
+          "spots_left": 6
         },
         {
           "cloaked": false,
@@ -115647,9 +115552,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
           "status": "upcoming",
           "capacity": 18,
-          "count": 13,
+          "count": 12,
           "is_full": false,
-          "spots_left": 5
+          "spots_left": 6
         },
         {
           "cloaked": false,
@@ -117957,16 +117862,6 @@
           "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-3fc7-7eeb-9744-fc7e280ab93e",
           "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
           "rating": "4.45"
-        },
-        {
-          "ts": "2026-11-05T13:39:15",
-          "type": "join",
-          "name": "Chris Burke",
-          "title": "4.0 Open Play",
-          "start": "MON NOV 9  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a16a00-73cf-7009-9fea-33c877c57428",
-          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-          "rating": "4.45"
         }
       ],
       "offenses": []
@@ -120269,6 +120164,661 @@
       "offenses": []
     },
     {
+      "name": "Brooke Hopkins",
+      "name_raw": "Brooke H.",
+      "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+      "cloaked": false,
+      "dupr_id": "84V2J6",
+      "rating": "3.986",
+      "sessions": [
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED DEC 2  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-12-02T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a20944-0b37-7440-933d-acf7c5aa6bd9",
+          "status": "completed",
+          "capacity": 18,
+          "count": 18,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 29  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-11-29T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad9-50f6-7ff9-9b26-d43607d78fea",
+          "status": "completed",
+          "capacity": 40,
+          "count": 39,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED NOV 25  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-25T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c11a-1fed-7005-91bc-50788ff85828",
+          "status": "completed",
+          "capacity": 42,
+          "count": 40,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "SUN NOV 22  8:00 AM",
+          "end": "10:00 AM",
+          "start_iso": "2026-11-22T08:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad0-5738-7ff9-9b1b-6ee2e2cfc182",
+          "status": "completed",
+          "capacity": 12,
+          "count": 4,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 15  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-11-15T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-5234-7005-9192-42b6d9843a06",
+          "status": "completed",
+          "capacity": 43,
+          "count": 38,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED NOV 11  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-11-11T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1a82c-1400-7eeb-9942-bb67f3c4e768",
+          "status": "completed",
+          "capacity": 18,
+          "count": 18,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED OCT 28  4:00 PM",
+          "end": "7:00 PM",
+          "start_iso": "2026-10-28T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a130dd-3fed-7dd2-b60e-f2ffadaee89f",
+          "status": "completed",
+          "capacity": 24,
+          "count": 17,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU OCT 22  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-10-22T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a12282-177d-7dd2-9053-27c3a804ff0b",
+          "status": "completed",
+          "capacity": 30,
+          "count": 20,
+          "is_full": false,
+          "spots_left": 10
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED OCT 21  5:00 PM",
+          "end": "7:00 PM",
+          "start_iso": "2026-10-21T17:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1229a-61ba-7dd2-90de-cd39aa7efaa1",
+          "status": "completed",
+          "capacity": 24,
+          "count": 10,
+          "is_full": false,
+          "spots_left": 14
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT OCT 10  4:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-10-10T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a100c7-06f9-7aa5-bdaf-dd27eaf02ca5",
+          "status": "completed",
+          "capacity": 32,
+          "count": 32,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI OCT 9  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-10-09T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0cf8d-1f26-7ff5-b2e5-d8913866e7c7",
+          "status": "completed",
+          "capacity": 12,
+          "count": 2,
+          "is_full": false,
+          "spots_left": 10
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED OCT 7  7:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-10-07T19:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0e9a3-ed3a-7bb0-9838-d72ee3aa057b",
+          "status": "completed",
+          "capacity": 18,
+          "count": 13,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED SEP 23  4:00 PM",
+          "end": "7:00 PM",
+          "start_iso": "2026-09-23T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a07d8b-b798-7227-a0e2-51548d02f915",
+          "status": "completed",
+          "capacity": 24,
+          "count": 27,
+          "is_full": true,
+          "spots_left": -3
+        },
+        {
+          "cloaked": false,
+          "title": "Performance Poker Night",
+          "start": "THU SEP 17  6:30 PM",
+          "end": "9:30 PM",
+          "start_iso": "2026-09-17T18:30:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a07d8f-ffba-7227-a0f3-702767bb0f4e",
+          "status": "completed",
+          "capacity": 32,
+          "count": 16,
+          "is_full": false,
+          "spots_left": 16
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN SEP 6  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-09-06T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a053aa-0712-7cc0-9810-67697eac1e9d",
+          "status": "completed",
+          "capacity": 48,
+          "count": 23,
+          "is_full": false,
+          "spots_left": 25
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI SEP 4  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-04T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ffc0f-60c3-7eed-a227-3f55c17819d5",
+          "status": "completed",
+          "capacity": 60,
+          "count": 57,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "Wild Donkey League - DRAFT DAY (Women's)",
+          "start": "SUN AUG 30  12:00 PM",
+          "end": "2:00 PM",
+          "start_iso": "2026-08-30T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019faf7d-0283-7ff4-9f7e-127e78e1c9b2",
+          "status": "completed",
+          "capacity": 36,
+          "count": 36,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN AUG 16  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-08-16T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ff1c8-11f4-7eed-81e4-787b22c8603e",
+          "status": "completed",
+          "capacity": 46,
+          "count": 43,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "FRI AUG 14  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-08-14T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fe67d-a4e3-7554-bbfa-391b533dd447",
+          "status": "completed",
+          "capacity": 24,
+          "count": 20,
+          "is_full": false,
+          "spots_left": 4
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED JUL 22  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-07-22T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f7f8b-a0da-7224-993a-c13589fa61ac",
+          "status": "completed",
+          "capacity": 18,
+          "count": 16,
+          "is_full": true,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU JUL 16  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-07-16T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f4750-4aad-777d-a3b3-4e762d1ecb1a",
+          "status": "completed",
+          "capacity": 36,
+          "count": 35,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON JUL 6  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-07-06T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f285a-7e39-7aaf-83ca-9dc33ea45859",
+          "status": "completed",
+          "capacity": 18,
+          "count": 13,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN JUL 5  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-07-05T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ee6d7-ccc3-7000-9bc5-aad3382c6c82",
+          "status": "completed",
+          "capacity": 40,
+          "count": 40,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON JUN 29  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-06-29T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e2c29-1337-7cc5-995d-736a559bf030",
+          "status": "completed",
+          "capacity": 24,
+          "count": 16,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN JUN 28  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-06-28T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ebd74-1f79-766f-89df-2024beb7240a",
+          "status": "completed",
+          "capacity": 38,
+          "count": 27,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED JUN 24  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-06-24T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ea7fb-e33c-7000-94a0-90c11803c8ae",
+          "status": "completed",
+          "capacity": 24,
+          "count": 24,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON JUN 22  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-06-22T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e2c29-117f-7cc8-9ab3-11cab02e0d82",
+          "status": "completed",
+          "capacity": 18,
+          "count": 18,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED JUN 10  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-06-10T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e2c90-92ae-7cc5-9ddd-d14fffd58a8c",
+          "status": "completed",
+          "capacity": 30,
+          "count": 30,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU MAY 28  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-28T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e1882-c792-7112-9e14-f12e1ba7bbea",
+          "status": "completed",
+          "capacity": 18,
+          "count": 18,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED MAY 27  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-27T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e1845-b138-7ee7-a0fe-6fa251272d2f",
+          "status": "completed",
+          "capacity": 18,
+          "count": 17,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON MAY 25  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-05-25T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dbbbd-4fbc-7bb3-92d9-6c1bfc4fd208",
+          "status": "completed",
+          "capacity": 12,
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN MAY 24  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-05-24T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dcb72-70d0-7dd6-8eed-5471f214556c",
+          "status": "completed",
+          "capacity": 36,
+          "count": 35,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT MAY 23  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-05-23T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dcb69-5c7d-7dd6-8ed3-5adababd71eb",
+          "status": "completed",
+          "capacity": 31,
+          "count": 31,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED MAY 20  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-20T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019df96e-c564-7885-9f0f-8aacfb58dd25",
+          "status": "completed",
+          "capacity": 30,
+          "count": 28,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU MAY 7  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-07T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dab7e-b20d-7bbe-bfdd-e5dc685ed52e",
+          "status": "completed",
+          "capacity": 36,
+          "count": 36,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE MAY 5  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-05T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dd0e2-985a-7ee4-a4dd-1cd33c0098c8",
+          "status": "completed",
+          "capacity": 24,
+          "count": 22,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU APR 23  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-04-23T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019d72f1-d742-799b-9d57-43e6204cbc24",
+          "status": "completed",
+          "capacity": 17,
+          "count": 17,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "FRI APR 10  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-04-10T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/e423b1a4-c441-4537-9267-725b405e6b30",
+          "status": "completed",
+          "capacity": 24,
+          "count": 20,
+          "is_full": false,
+          "spots_left": 4
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED APR 8  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-04-08T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/fcdeb1c7-b0d8-453c-bd1b-89d5f0fce0f9",
+          "status": "completed",
+          "capacity": 18,
+          "count": 10,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON APR 6  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-04-06T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/ed3c53bb-7586-441e-bafe-193395a0ff97",
+          "status": "completed",
+          "capacity": 24,
+          "count": 19,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU APR 2  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-04-02T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/60f2865e-1452-4047-b3c0-6d565023ff61",
+          "status": "completed",
+          "capacity": 12,
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
+        }
+      ],
+      "activity": [
+        {
+          "ts": "2026-12-05T15:06:34",
+          "type": "cancel",
+          "name": "Brooke Hopkins",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "3.99"
+        },
+        {
+          "ts": "2026-12-05T09:40:07",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "3.99"
+        },
+        {
+          "ts": "2026-11-28T16:46:04",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "4.5/4.0 Open Play",
+          "start": "WED DEC 2  6:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a20944-0b37-7440-933d-acf7c5aa6bd9",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "3.99"
+        },
+        {
+          "ts": "2026-11-27T20:36:45",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 29  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad9-50f6-7ff9-9b26-d43607d78fea",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "3.99"
+        },
+        {
+          "ts": "2026-11-25T09:51:02",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "4.0 Open Play",
+          "start": "WED NOV 25  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c11a-1fed-7005-91bc-50788ff85828",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "3.99"
+        },
+        {
+          "ts": "2026-11-21T18:17:28",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "4.0 Open Play",
+          "start": "SUN NOV 22  8:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1dad0-5738-7ff9-9b1b-6ee2e2cfc182",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "3.99"
+        },
+        {
+          "ts": "2026-11-15T11:53:26",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN NOV 15  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-5234-7005-9192-42b6d9843a06",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "4"
+        },
+        {
+          "ts": "2026-11-11T16:52:21",
+          "type": "cancel",
+          "name": "Brooke Hopkins",
+          "title": "DUPR 4.5 Open Play",
+          "start": "WED NOV 11  4:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1a307-fbb7-7eeb-9764-0683ff0be6ca",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "4"
+        },
+        {
+          "ts": "2026-11-11T13:46:08",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "DUPR 4.5 Open Play",
+          "start": "WED NOV 11  4:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1a307-fbb7-7eeb-9764-0683ff0be6ca",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "4"
+        },
+        {
+          "ts": "2026-11-10T13:16:58",
+          "type": "join",
+          "name": "Brooke Hopkins",
+          "title": "4.0 Open Play",
+          "start": "WED NOV 11  6:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1a82c-1400-7eeb-9942-bb67f3c4e768",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "rating": "4"
+        }
+      ],
+      "offenses": [
+        {
+          "kind": "thief",
+          "session_title": "DUPR 4.5 Open Play",
+          "session_url": "https://ppbrva.podplay.app/community/events/01a1a307-fbb7-7eeb-9764-0683ff0be6ca",
+          "session_start": "WED NOV 11  4:00 PM",
+          "ts": "2026-11-11T13:46:08",
+          "reason": ""
+        }
+      ]
+    },
+    {
       "name": "Bryan Still",
       "name_raw": "Bryan S.",
       "uid": "LGoWJn8jkPS6a5OeXokUEK3Hnzy2",
@@ -122005,16 +122555,6 @@
           "title": "DUPR 4.0 Open Play",
           "start": "MON NOV 23  10:00 AM",
           "url": "https://ppbrva.podplay.app/community/events/01a169ff-cd21-7009-9fe1-494521db38b7",
-          "uid": "bH6yEQratQhnvamZRtRhq1eeUaj2",
-          "rating": "4.18"
-        },
-        {
-          "ts": "2026-11-05T13:00:47",
-          "type": "join",
-          "name": "Dwayne Tasin",
-          "title": "4.0 Open Play",
-          "start": "FRI NOV 6  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-0b4a-7eeb-9743-438cafd6cccb",
           "uid": "bH6yEQratQhnvamZRtRhq1eeUaj2",
           "rating": "4.18"
         }
@@ -125410,520 +125950,6 @@
       "offenses": []
     },
     {
-      "name": "Ting aka Tang",
-      "name_raw": "Ting H.",
-      "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
-      "cloaked": false,
-      "dupr_id": "PZRLXZ",
-      "rating": "3.494",
-      "sessions": [
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED NOV 25  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-11-25T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a20e72-4f2c-7882-8f08-3e869a99a977",
-          "status": "completed",
-          "capacity": 18,
-          "count": 14,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 22  5:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-11-22T17:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-5a16-7ff9-9b1f-61f79a12c75c",
-          "status": "completed",
-          "capacity": 32,
-          "count": 25,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "INTERMEDIATE Performance Play Sunday",
-          "start": "SUN NOV 22  5:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-11-22T17:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503",
-          "status": "completed",
-          "capacity": 7,
-          "count": 7,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 15  4:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-11-15T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-8c67-7005-9193-ef03e8e1c03e",
-          "status": "completed",
-          "capacity": 32,
-          "count": 18,
-          "is_full": false,
-          "spots_left": 14
-        },
-        {
-          "cloaked": false,
-          "title": "INTERMEDIATE Performance Play Saturday",
-          "start": "SAT NOV 14  4:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-11-14T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c114-88a2-7005-919f-cef9f69ec4b5",
-          "status": "completed",
-          "capacity": 14,
-          "count": 6,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT NOV 14  4:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-11-14T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c113-fbd1-7005-919d-e8e4056bb9cc",
-          "status": "completed",
-          "capacity": 15,
-          "count": 14,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "FRI OCT 30  4:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-10-30T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1365e-75e9-766e-a6f5-cb47e83e69c6",
-          "status": "completed",
-          "capacity": 36,
-          "count": 23,
-          "is_full": false,
-          "spots_left": 13
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU OCT 15  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-10-15T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1127d-11d5-799f-a4ed-884ac9dcc756",
-          "status": "completed",
-          "capacity": 30,
-          "count": 23,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN OCT 11  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-10-11T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a10869-d0b6-7000-8085-e56035c099b1",
-          "status": "completed",
-          "capacity": 55,
-          "count": 55,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "TUE SEP 22  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-09-22T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0a0ed-24db-7cc2-a138-c153810d02f0",
-          "status": "completed",
-          "capacity": 24,
-          "count": 22,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "INTERMEDIATE Performance Play Sunday",
-          "start": "SUN SEP 13  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-09-13T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0778e-0cb7-7dd7-9fea-86271c5f3dae",
-          "status": "completed",
-          "capacity": 16,
-          "count": 8,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "Wild Donkey League - Men's & Women's Draft Registration - Cannot Attend LIVE",
-          "start": "SUN AUG 30  12:00 PM",
-          "end": "2:00 PM",
-          "start_iso": "2026-08-30T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fcdc9-7d24-7113-b7ec-9d553ccb46f5",
-          "status": "completed",
-          "capacity": 24,
-          "count": 6,
-          "is_full": false,
-          "spots_left": 18
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT AUG 22  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-08-22T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ffcdc-7662-7000-80d6-7046e471acb5",
-          "status": "completed",
-          "capacity": 47,
-          "count": 38,
-          "is_full": false,
-          "spots_left": 9
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "FRI AUG 21  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-08-21T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fd7e6-4836-7ee9-b916-0d5204808ad9",
-          "status": "completed",
-          "capacity": 12,
-          "count": 9,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON AUG 10  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-08-10T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fbaf7-909f-733a-ac18-3a63a1307ece",
-          "status": "completed",
-          "capacity": 30,
-          "count": 25,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "TUE AUG 4  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-08-04T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fba9e-ac77-7448-ab1d-d80824b3a7e4",
-          "status": "completed",
-          "capacity": 24,
-          "count": 22,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED JUL 22  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-22T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-f9b2-7667-80d4-fc56a04ed921",
-          "status": "completed",
-          "capacity": 48,
-          "count": 46,
-          "is_full": true,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU JUL 9  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-09T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f18f1-4f7e-7667-9f4d-b7f821ef9182",
-          "status": "completed",
-          "capacity": 36,
-          "count": 36,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "TUE JUL 7  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-07T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f18f1-4458-7992-a036-6dc47ed18a8f",
-          "status": "completed",
-          "capacity": 36,
-          "count": 36,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON JUL 6  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-07-06T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f1910-0b0b-7667-9f67-e601a44a4e65",
-          "status": "completed",
-          "capacity": 18,
-          "count": 12,
-          "is_full": false,
-          "spots_left": 6
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON JUN 15  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-06-15T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e2c29-1010-7cc8-9ab2-0ec9fac60ac8",
-          "status": "completed",
-          "capacity": 18,
-          "count": 18,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI MAY 22  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-22T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dd4f6-5cd0-7114-94df-51fec5b4a8ad",
-          "status": "completed",
-          "capacity": 24,
-          "count": 24,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN MAY 17  4:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-17T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e0d49-b4ab-7884-9fb2-d724621e9a15",
-          "status": "completed",
-          "capacity": 16,
-          "count": 6,
-          "is_full": false,
-          "spots_left": 10
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI MAY 8  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-05-08T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019d9cf3-39a5-7bbe-b374-45b345d87931",
-          "status": "completed",
-          "capacity": 12,
-          "count": 9,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU MAY 7  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-07T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dab7e-b20d-7bbe-bfdd-e5dc685ed52e",
-          "status": "completed",
-          "capacity": 36,
-          "count": 36,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT MAY 2  4:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-02T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dcb79-7d10-7dd6-8efa-87bf5262fb18",
-          "status": "completed",
-          "capacity": 21,
-          "count": 12,
-          "is_full": false,
-          "spots_left": 9
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON APR 27  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-04-27T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/a44f3d87-6bfa-44bb-8923-46fcddd750dd",
-          "status": "completed",
-          "capacity": 24,
-          "count": 21,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON APR 13  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-04-13T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/76d55b00-3806-4cb1-803f-109f110a97e4",
-          "status": "completed",
-          "capacity": 18,
-          "count": 17,
-          "is_full": false,
-          "spots_left": 1
-        }
-      ],
-      "activity": [
-        {
-          "ts": "2026-11-25T16:25:41",
-          "type": "join",
-          "name": "Ting aka Tang",
-          "title": "4.5/4.0 Open Play",
-          "start": "WED NOV 25  6:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a20e72-4f2c-7882-8f08-3e869a99a977",
-          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
-          "rating": "3.49"
-        },
-        {
-          "ts": "2026-11-22T15:31:17",
-          "type": "join",
-          "name": "Ting aka Tang",
-          "title": "INTERMEDIATE Performance Play Sunday",
-          "start": "SUN NOV 22  5:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503",
-          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
-          "rating": "3.49"
-        },
-        {
-          "ts": "2026-11-22T13:58:36",
-          "type": "join",
-          "name": "Ting aka Tang",
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 22  5:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dad2-5a16-7ff9-9b1f-61f79a12c75c",
-          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
-          "rating": "3.49"
-        },
-        {
-          "ts": "2026-11-15T18:25:47",
-          "type": "join",
-          "name": "Ting aka Tang",
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN NOV 15  4:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c10d-8c67-7005-9193-ef03e8e1c03e",
-          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
-          "rating": "3.49"
-        },
-        {
-          "ts": "2026-11-14T16:09:41",
-          "type": "join",
-          "name": "Ting aka Tang",
-          "title": "INTERMEDIATE Performance Play Saturday",
-          "start": "SAT NOV 14  4:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c114-88a2-7005-919f-cef9f69ec4b5",
-          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
-          "rating": "3.49"
-        },
-        {
-          "ts": "2026-11-14T16:09:41",
-          "type": "join",
-          "name": "Ting aka Tang",
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT NOV 14  4:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c113-fbd1-7005-919d-e8e4056bb9cc",
-          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
-          "rating": "3.49"
-        }
-      ],
-      "offenses": [
-        {
-          "kind": "thief",
-          "session_title": "INTERMEDIATE Performance Play Sunday",
-          "session_url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503",
-          "session_start": "SUN NOV 22  5:00 PM",
-          "ts": "2026-11-22T17:00:00",
-          "reason": "double-booked"
-        },
-        {
-          "kind": "double-booker",
-          "time": "SUN NOV 22  5:00 PM",
-          "ts": "2026-11-22T17:00:00",
-          "count": 2,
-          "sessions": [
-            {
-              "title": "ADVANCED Performance Play Sunday",
-              "url": "https://ppbrva.podplay.app/community/events/01a1dad2-5a16-7ff9-9b1f-61f79a12c75c"
-            },
-            {
-              "title": "INTERMEDIATE Performance Play Sunday",
-              "url": "https://ppbrva.podplay.app/community/events/01a1dad2-bd24-7ff9-9b21-522d9fcfd503"
-            }
-          ],
-          "resolved": false
-        },
-        {
-          "kind": "double-booker",
-          "time": "SAT NOV 14  4:00 PM",
-          "ts": "2026-11-14T16:00:00",
-          "count": 2,
-          "sessions": [
-            {
-              "title": "INTERMEDIATE Performance Play Saturday",
-              "url": "https://ppbrva.podplay.app/community/events/01a1c114-88a2-7005-919f-cef9f69ec4b5"
-            },
-            {
-              "title": "ADVANCED Performance Play Saturday",
-              "url": "https://ppbrva.podplay.app/community/events/01a1c113-fbd1-7005-919d-e8e4056bb9cc"
-            }
-          ],
-          "resolved": false
-        },
-        {
-          "kind": "double-booker",
-          "time": "SUN OCT 11  2:00 PM",
-          "ts": "2026-10-11T14:00:00",
-          "count": 2,
-          "sessions": [
-            {
-              "title": "ADVANCED Performance Play Sunday",
-              "url": "https://ppbrva.podplay.app/community/events/01a10869-d0b6-7000-8085-e56035c099b1"
-            },
-            {
-              "title": "INTERMEDIATE Performance Play Sunday",
-              "url": "https://ppbrva.podplay.app/community/events/01a1086a-440f-7000-808b-574b0421ee74"
-            }
-          ],
-          "resolved": false
-        },
-        {
-          "kind": "double-booker",
-          "time": "SUN AUG 30  12:00 PM",
-          "ts": "2026-08-30T12:00:00",
-          "count": 2,
-          "sessions": [
-            {
-              "title": "Wild Donkey League - DRAFT DAY (Women's)",
-              "url": "https://ppbrva.podplay.app/community/events/019faf7d-0283-7ff4-9f7e-127e78e1c9b2"
-            },
-            {
-              "title": "Wild Donkey League - Men's & Women's Draft Registration - Cannot Attend LIVE",
-              "url": "https://ppbrva.podplay.app/community/events/019fcdc9-7d24-7113-b7ec-9d553ccb46f5"
-            }
-          ],
-          "resolved": false
-        }
-      ]
-    },
-    {
       "name": "Todd Boss",
       "name_raw": "Todd B.",
       "uid": "D7vaQFt5uqcr0NP5vc4GNrd0o592",
@@ -127055,7 +127081,7 @@
       "end": "4:00 PM",
       "start_iso": "2026-12-05T12:00:00",
       "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-      "status": "upcoming",
+      "status": "live",
       "friends": [
         {
           "name": "Aimee Zona",
@@ -127065,11 +127091,6 @@
         {
           "name": "Allison Newman",
           "uid": "7OfSK8LyRyciEBt19YcarPw5lgy1",
-          "cloaked": false
-        },
-        {
-          "name": "Brooke Hopkins",
-          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
           "cloaked": false
         },
         {
@@ -127083,8 +127104,8 @@
           "cloaked": false
         },
         {
-          "name": "Naren Konda",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "name": "Ting aka Tang",
+          "uid": "4kpP91OXh8axPj1PPZDq8VRRkDi1",
           "cloaked": false
         },
         {
@@ -127093,16 +127114,15 @@
           "cloaked": false
         }
       ],
-      "count": 7,
-      "registered": 43,
+      "count": 6,
+      "registered": 45,
       "capacity": 47,
-      "spots_left": 4,
+      "spots_left": 2,
       "is_full": false,
       "registrants": [
         "Roselyn S.",
         "Kashif P.",
         "Scott B.",
-        "Naren K.",
         "Michelle H.",
         "Matt M.",
         "Bikram S.",
@@ -127136,16 +127156,18 @@
         "Charles N.",
         "Ming W.",
         "Jim M.",
-        "Brooke H.",
         "Caitlin M.",
         "Taylor C.",
+        "Ting H.",
+        "Errin M.",
+        "Gene V.",
+        "long d.",
         "+3 players"
       ],
       "registrant_ids": [
         "LtudHuh5LlPLAOvTknv5bGrq0Pq1",
         "LRjMaFIxlnc0WSz75giqfD677fa2",
         "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72",
         "2dnCAJFnEiXaIC7tCKB0isyNntA2",
         "xzFfENHiCQcrz20ULkhx8fz5nYO2",
         "3yWyYGpalEXL7eHbf3ZGyZKFMNH3",
@@ -127179,14 +127201,16 @@
         "lBbCtGxxMhd0tLCLB9vJDCK9fUZ2",
         "vmEkP6J7YNRgHC7P6FgOaAIZmQ53",
         null,
-        "gC81u0FQaYgkObdzXAbrrDPKXVn2",
         "a92t19m80JZrAyctVmztALo5vEV2",
-        "DbUUfb3WQAZjNfNNyFBStCSb1T52"
+        "DbUUfb3WQAZjNfNNyFBStCSb1T52",
+        "4kpP91OXh8axPj1PPZDq8VRRkDi1",
+        "7W0wDATzm2YiJzZgWSnPLkROMIr2",
+        "QsZT2jy8fSfbFvOP8g4W9QeokE23",
+        null
       ],
       "ratings_by_uid": {
         "LRjMaFIxlnc0WSz75giqfD677fa2": "3.32",
         "gObDp9OrNiRpG8U73ef7Wm4pDFX2": "2.87",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.92",
         "2dnCAJFnEiXaIC7tCKB0isyNntA2": "3.42",
         "xzFfENHiCQcrz20ULkhx8fz5nYO2": "3.95",
         "3yWyYGpalEXL7eHbf3ZGyZKFMNH3": "3.99",
@@ -127202,8 +127226,10 @@
         "3Y9umdk4pBdu6Nv2ztVXawb1Mp12": "3.9",
         "lBbCtGxxMhd0tLCLB9vJDCK9fUZ2": "5.34",
         "vmEkP6J7YNRgHC7P6FgOaAIZmQ53": "4.16",
-        "gC81u0FQaYgkObdzXAbrrDPKXVn2": "3.99",
-        "a92t19m80JZrAyctVmztALo5vEV2": "3.37"
+        "a92t19m80JZrAyctVmztALo5vEV2": "3.37",
+        "4kpP91OXh8axPj1PPZDq8VRRkDi1": "3.49",
+        "7W0wDATzm2YiJzZgWSnPLkROMIr2": "4.04",
+        "QsZT2jy8fSfbFvOP8g4W9QeokE23": "3.15"
       },
       "cloaked_members": [
         {
@@ -127230,6 +127256,16 @@
       ],
       "departed": [
         {
+          "name": "Naren Konda",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "departed_at": "2026-12-05T15:06:34"
+        },
+        {
+          "name": "Brooke Hopkins",
+          "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+          "departed_at": "2026-12-05T15:06:34"
+        },
+        {
           "name": "Robert Nesbitt",
           "uid": "n9OqZktNB5UQDvQGe3a8Q2u0Ihj1",
           "departed_at": "2026-12-05T11:51:18"
@@ -127241,12 +127277,12 @@
         }
       ],
       "skill": {
-        "med": "3.988",
-        "med_val": 3.9880000000000004,
+        "med": "3.950",
+        "med_val": 3.95,
         "lo": "2.870",
         "hi": "5.343",
-        "rated": 26,
-        "total": 41,
+        "rated": 27,
+        "total": 43,
         "tier": "SKILLED"
       }
     },
@@ -127280,16 +127316,15 @@
         }
       ],
       "count": 4,
-      "registered": 13,
+      "registered": 12,
       "capacity": 18,
-      "spots_left": 5,
+      "spots_left": 6,
       "is_full": false,
       "registrants": [
         "Suraj Singh C.",
         "Naren K.",
         "C. Todd S.",
         "David G.",
-        "Arathi K.",
         "Aaron G.",
         "Gabe B.",
         "Dave S.",
@@ -127303,7 +127338,6 @@
         "A85kYOgvnfhN1vD8OXnb6U1UQr72",
         "8MpmeNpFsXacy197QvfVcVTHZZy1",
         "kMlS1JO6NjeIgd3JwjMxShNl5h83",
-        "pJUrQ8w95kOMkPr078DFLFUxKEf2",
         "ZFNqhn9AAYPNr8kBgpJnW39xtkZ2",
         null,
         "kxtJpFlOslXwKwloRsnEONl8HvN2",
@@ -127316,7 +127350,6 @@
         "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.92",
         "8MpmeNpFsXacy197QvfVcVTHZZy1": "4.29",
         "kMlS1JO6NjeIgd3JwjMxShNl5h83": "4.08",
-        "pJUrQ8w95kOMkPr078DFLFUxKEf2": "4.2",
         "ZFNqhn9AAYPNr8kBgpJnW39xtkZ2": "4.28",
         "kxtJpFlOslXwKwloRsnEONl8HvN2": "4.24",
         "pppEEp7o4dMxXqtZEcyIcTw3cVH2": "4.36",
@@ -127339,14 +127372,20 @@
           "joined": null
         }
       ],
-      "departed": [],
+      "departed": [
+        {
+          "name": "Arathi Kashipathi",
+          "uid": "pJUrQ8w95kOMkPr078DFLFUxKEf2",
+          "departed_at": "2026-12-05T15:06:35"
+        }
+      ],
       "skill": {
-        "med": "4.289",
-        "med_val": 4.289,
+        "med": "4.323",
+        "med_val": 4.323,
         "lo": "4.080",
         "hi": "5.151",
-        "rated": 11,
-        "total": 12,
+        "rated": 10,
+        "total": 11,
         "tier": "ADVANCED"
       }
     },
@@ -155751,9 +155790,9 @@
       "end": "4:00 PM",
       "start_iso": "2026-12-05T12:00:00",
       "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-      "status": "upcoming",
+      "status": "live",
       "cloaked_count": 3,
-      "total_count": 43,
+      "total_count": 45,
       "capacity": 47,
       "members": [
         {
@@ -155777,6 +155816,31 @@
       ]
     },
     {
+      "title": "4.0 Open Play",
+      "start": "SUN DEC 6  10:00 AM",
+      "end": "12:00 PM",
+      "start_iso": "2026-12-06T10:00:00",
+      "url": "https://ppbrva.podplay.app/community/events/01a228e0-4d58-7ee3-9006-f5e9d84170fd",
+      "status": "upcoming",
+      "cloaked_count": 2,
+      "total_count": 13,
+      "capacity": 18,
+      "members": [
+        {
+          "name": "Guest",
+          "uid": null,
+          "rating": "3.71",
+          "joined_display": ""
+        },
+        {
+          "name": "Guest",
+          "uid": null,
+          "rating": "3.76",
+          "joined_display": ""
+        }
+      ]
+    },
+    {
       "title": "DUPR 4.5 Open Play",
       "start": "SUN DEC 6  10:00 AM",
       "end": "12:00 PM",
@@ -155784,7 +155848,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
       "status": "upcoming",
       "cloaked_count": 2,
-      "total_count": 13,
+      "total_count": 12,
       "capacity": 18,
       "members": [
         {
@@ -155809,7 +155873,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a20924-a41f-7440-9300-6783186941c1",
       "status": "upcoming",
       "cloaked_count": 2,
-      "total_count": 10,
+      "total_count": 11,
       "capacity": 12,
       "members": [
         {
@@ -155859,32 +155923,13 @@
       "url": "https://ppbrva.podplay.app/community/events/01a228dc-c5b9-7ee3-9000-63cd8f05eecc",
       "status": "upcoming",
       "cloaked_count": 1,
-      "total_count": 3,
+      "total_count": 5,
       "capacity": 16,
       "members": [
         {
           "name": "Guest",
           "uid": null,
           "rating": "4.33",
-          "joined_display": ""
-        }
-      ]
-    },
-    {
-      "title": "4.0 Open Play",
-      "start": "SUN DEC 6  10:00 AM",
-      "end": "12:00 PM",
-      "start_iso": "2026-12-06T10:00:00",
-      "url": "https://ppbrva.podplay.app/community/events/01a228e0-4d58-7ee3-9006-f5e9d84170fd",
-      "status": "upcoming",
-      "cloaked_count": 1,
-      "total_count": 11,
-      "capacity": 18,
-      "members": [
-        {
-          "name": "Guest",
-          "uid": null,
-          "rating": "3.71",
           "joined_display": ""
         }
       ]
