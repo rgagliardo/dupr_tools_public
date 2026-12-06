@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-05T20:58:08",
+ "updated": "2026-12-05T21:13:16",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,16 +40,12 @@
    "D": 0.25
   }
  },
- "playable_now": true,
- "kicker": "PLAY NOW",
- "headline": "until 10p",
+ "playable_now": false,
+ "kicker": "HOLD UP",
+ "headline": "Next window: Sun 8a",
  "wet_note": null,
- "reason": "back 8a",
+ "reason": "Sun grades A, best 8a-7p \u00b7 today: raining now",
  "ranked": [
-  {
-   "day": "Today",
-   "grade": "A"
-  },
   {
    "day": "Sun",
    "grade": "A"
@@ -65,40 +61,39 @@
   {
    "day": "Tue",
    "grade": "C"
+  },
+  {
+   "day": "Today",
+   "grade": "F"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 61,
+   "temp": 60,
    "dew": 56,
    "wind": 1
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0.5,
-   "radar_24h_mm": 5.9
+   "radar_24h_mm": 5.6
   },
   "days": [
    {
     "date": "2026-12-05",
     "label": "Today",
     "sub": "12/5",
-    "grade": "A",
-    "score": 1.0,
-    "best": "8p-9p",
-    "why": "",
+    "grade": "F",
+    "score": 0.0,
+    "best": "",
+    "why": "raining now 9p",
     "wet_mm": 0.0,
     "cells": {
-     "20": {
-      "t": 61,
-      "v": 2,
-      "c": ""
-     },
      "21": {
       "t": 60,
-      "v": 2,
-      "c": ""
+      "v": 0,
+      "c": "rnow"
      }
     }
    },
