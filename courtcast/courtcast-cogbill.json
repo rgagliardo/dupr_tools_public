@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Cogbill Park",
- "updated": "2026-12-06T12:37:15",
+ "updated": "2026-12-06T12:52:23",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -55,15 +55,15 @@
    "grade": "B"
   },
   {
+   "day": "Thu",
+   "grade": "B"
+  },
+  {
    "day": "Mon",
    "grade": "B"
   },
   {
    "day": "Tue",
-   "grade": "C"
-  },
-  {
-   "day": "Thu",
    "grade": "C"
   }
  ],
@@ -312,16 +312,16 @@
     "date": "2026-12-10",
     "label": "Thu",
     "sub": "12/10",
-    "grade": "C",
-    "score": 0.629,
-    "best": "4p-5p",
-    "why": "wet court? 3p \u00b7 chilly 6p-9p",
-    "wet_mm": 0.4,
+    "grade": "B",
+    "score": 0.771,
+    "best": "3p-5p",
+    "why": "chilly 6p-9p",
+    "wet_mm": 0.0,
     "cells": {
      "15": {
       "t": 55,
-      "v": 0,
-      "c": "wet"
+      "v": 2,
+      "c": ""
      },
      "16": {
       "t": 54,
@@ -360,9 +360,9 @@
     "label": "Fri",
     "sub": "12/11",
     "grade": "D",
-    "score": 0.483,
-    "best": "3p",
-    "why": "gusts (28 mph) 10a-12p \u00b7 wind (16 mph) 8a-9a, 4p-5p \u00b7 chilly 6p-9p \u00b7 NWS: gusts 3p",
+    "score": 0.45,
+    "best": "",
+    "why": "gusts (28 mph) 10a-12p \u00b7 wind (16 mph) 8a-9a, 3p-5p \u00b7 chilly 6p-9p \u00b7 NWS: gusts 3p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -392,8 +392,8 @@
      },
      "15": {
       "t": 51,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
       "t": 53,
@@ -442,12 +442,12 @@
    {
     "date": "2026-12-14",
     "d": "Mo",
-    "g": "D"
+    "g": "F"
    },
    {
     "date": "2026-12-15",
     "d": "Tu",
-    "g": "B"
+    "g": "D"
    },
    {
     "date": "2026-12-16",
@@ -457,17 +457,17 @@
    {
     "date": "2026-12-17",
     "d": "Th",
-    "g": "C"
+    "g": "F"
    },
    {
     "date": "2026-12-18",
     "d": "Fr",
-    "g": "B"
+    "g": "F"
    },
    {
     "date": "2026-12-19",
     "d": "Sa",
-    "g": "C"
+    "g": "F"
    },
    {
     "date": "2026-12-20",

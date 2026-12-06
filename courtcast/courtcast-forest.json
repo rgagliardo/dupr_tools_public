@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Forest Hill Park",
- "updated": "2026-12-06T12:37:15",
+ "updated": "2026-12-06T12:52:23",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -59,11 +59,11 @@
    "grade": "B"
   },
   {
-   "day": "Mon",
-   "grade": "C"
+   "day": "Thu",
+   "grade": "B"
   },
   {
-   "day": "Thu",
+   "day": "Mon",
    "grade": "C"
   }
  ],
@@ -312,16 +312,16 @@
     "date": "2026-12-10",
     "label": "Thu",
     "sub": "12/10",
-    "grade": "C",
-    "score": 0.714,
-    "best": "4p-5p",
-    "why": "chilly 6p-9p \u00b7 drying 3p",
-    "wet_mm": 0.1,
+    "grade": "B",
+    "score": 0.771,
+    "best": "3p-5p",
+    "why": "chilly 6p-9p",
+    "wet_mm": 0.0,
     "cells": {
      "15": {
       "t": 56,
-      "v": 1,
-      "c": "dry"
+      "v": 2,
+      "c": ""
      },
      "16": {
       "t": 55,
@@ -360,9 +360,9 @@
     "label": "Fri",
     "sub": "12/11",
     "grade": "D",
-    "score": 0.467,
-    "best": "3p-4p",
-    "why": "gusts (28 mph) 9a-12p \u00b7 chilly 6p-9p \u00b7 wind (15 mph) 8a, 5p \u00b7 NWS: gusts 3p",
+    "score": 0.4,
+    "best": "",
+    "why": "gusts (28 mph) 9a-12p \u00b7 wind (15 mph) 8a, 3p-5p \u00b7 chilly 6p-9p \u00b7 NWS: gusts 3p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -392,13 +392,13 @@
      },
      "15": {
       "t": 51,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 54,
+      "v": 1,
+      "c": "wnd"
      },
      "17": {
       "t": 51,
@@ -442,12 +442,12 @@
    {
     "date": "2026-12-14",
     "d": "Mo",
-    "g": "D"
+    "g": "F"
    },
    {
     "date": "2026-12-15",
     "d": "Tu",
-    "g": "A"
+    "g": "D"
    },
    {
     "date": "2026-12-16",
@@ -457,17 +457,17 @@
    {
     "date": "2026-12-17",
     "d": "Th",
-    "g": "C"
+    "g": "D"
    },
    {
     "date": "2026-12-18",
     "d": "Fr",
-    "g": "B"
+    "g": "F"
    },
    {
     "date": "2026-12-19",
     "d": "Sa",
-    "g": "C"
+    "g": "F"
    },
    {
     "date": "2026-12-20",
