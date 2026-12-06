@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Rockwood Park",
- "updated": "2026-12-06T00:44:59",
+ "updated": "2026-12-06T01:00:34",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -63,21 +63,21 @@
    "grade": "C"
   },
   {
-   "day": "Fri",
-   "grade": "C"
+   "day": "Thu",
+   "grade": "D"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 58,
+   "temp": 57,
    "dew": 55,
    "wind": 1
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 10.6
+   "radar_24h_mm": 9.8
   },
   "days": [
    {
@@ -379,31 +379,31 @@
     "date": "2026-12-11",
     "label": "Fri",
     "sub": "12/11",
-    "grade": "C",
-    "score": 0.5,
+    "grade": "D",
+    "score": 0.3,
     "best": "",
-    "why": "gusts (25 mph) 12p \u00b7 cold 9p \u00b7 wind (17 mph) 8a-11a, 3p-5p",
+    "why": "gusts (28 mph) 8a-12p \u00b7 cold 9p \u00b7 chilly 3p, 6p-8p \u00b7 NWS: gusts 3p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
       "t": 40,
-      "v": 1,
-      "c": "wnd"
+      "v": 0,
+      "c": "gst"
      },
      "9": {
       "t": 44,
-      "v": 1,
-      "c": "wnd"
+      "v": 0,
+      "c": "gst"
      },
      "10": {
       "t": 48,
-      "v": 1,
-      "c": "wnd"
+      "v": 0,
+      "c": "gst"
      },
      "11": {
       "t": 51,
-      "v": 1,
-      "c": "wnd"
+      "v": 0,
+      "c": "gst"
      },
      "12": {
       "t": 52,
@@ -411,9 +411,9 @@
       "c": "gst"
      },
      "15": {
-      "t": 54,
+      "t": 49,
       "v": 1,
-      "c": "wnd"
+      "c": "chl"
      },
      "16": {
       "t": 53,
