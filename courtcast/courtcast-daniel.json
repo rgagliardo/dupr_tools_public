@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-06T06:34:04",
+ "updated": "2026-12-06T06:49:12",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -333,15 +333,15 @@
     "label": "Thu",
     "sub": "12/10",
     "grade": "C",
-    "score": 0.714,
+    "score": 0.629,
     "best": "4p-5p",
-    "why": "chilly 6p-9p \u00b7 drying 3p",
-    "wet_mm": 0.1,
+    "why": "wet court? 3p \u00b7 chilly 6p-9p",
+    "wet_mm": 0.4,
     "cells": {
      "15": {
       "t": 54,
-      "v": 1,
-      "c": "dry"
+      "v": 0,
+      "c": "wet"
      },
      "16": {
       "t": 53,
@@ -380,8 +380,8 @@
     "label": "Fri",
     "sub": "12/11",
     "grade": "D",
-    "score": 0.433,
-    "best": "3p",
+    "score": 0.467,
+    "best": "3p-4p",
     "why": "gusts (26 mph) 10a-12p \u00b7 cold 8a \u00b7 chilly 6p-9p \u00b7 NWS: cold 9p",
     "wet_mm": 0.0,
     "cells": {
@@ -411,14 +411,14 @@
       "c": "gst"
      },
      "15": {
-      "t": 50,
+      "t": 51,
       "v": 2,
       "c": ""
      },
      "16": {
-      "t": 52,
-      "v": 1,
-      "c": "wnd"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "17": {
       "t": 49,
@@ -467,7 +467,7 @@
    {
     "date": "2026-12-15",
     "d": "Tu",
-    "g": "A"
+    "g": "D"
    },
    {
     "date": "2026-12-16",
@@ -477,17 +477,17 @@
    {
     "date": "2026-12-17",
     "d": "Th",
-    "g": "D"
+    "g": "C"
    },
    {
     "date": "2026-12-18",
     "d": "Fr",
-    "g": "F"
+    "g": "B"
    },
    {
     "date": "2026-12-19",
     "d": "Sa",
-    "g": "D"
+    "g": "C"
    },
    {
     "date": "2026-12-20",
@@ -497,7 +497,7 @@
    {
     "date": "2026-12-21",
     "d": "Mo",
-    "g": "D"
+    "g": "F"
    }
   ]
  },
