@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.11",
  "spot": "Rockwood Park",
- "updated": "2026-12-05T21:58:39",
+ "updated": "2026-12-05T22:13:47",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,16 +40,12 @@
    "D": 0.25
   }
  },
- "playable_now": true,
- "kicker": "PLAY NOW",
- "headline": "until 10p",
+ "playable_now": false,
+ "kicker": "HOLD UP",
+ "headline": "Next window: Sun 8a",
  "wet_note": null,
- "reason": "back 8a",
+ "reason": "Sun grades A, best 8a-8p",
  "ranked": [
-  {
-   "day": "Today",
-   "grade": "A"
-  },
   {
    "day": "Sun",
    "grade": "A"
@@ -65,38 +61,25 @@
   {
    "day": "Tue",
    "grade": "C"
+  },
+  {
+   "day": "Thu",
+   "grade": "F"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 60,
-   "dew": 57,
+   "temp": 59,
+   "dew": 56,
    "wind": 1
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 8.8,
-   "radar_24h_mm": 11.5
+   "radar_24h_mm": 11.0
   },
   "days": [
-   {
-    "date": "2026-12-05",
-    "label": "Today",
-    "sub": "12/5",
-    "grade": "A",
-    "score": 1.0,
-    "best": "9p",
-    "why": "",
-    "wet_mm": 0.0,
-    "cells": {
-     "21": {
-      "t": 60,
-      "v": 2,
-      "c": ""
-     }
-    }
-   },
    {
     "date": "2026-12-06",
     "label": "Sun",
