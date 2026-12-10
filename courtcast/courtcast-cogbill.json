@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-10T17:06:02",
+ "updated": "2026-12-10T17:36:18",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": true,
- "kicker": "PLAY NOW",
- "headline": "until 6p",
+ "playable_now": false,
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: 6p today",
  "wet_note": null,
- "reason": "then chilly",
+ "reason": "chilly \u2014 clean window Fri 5p",
  "ranked": [
   {
    "day": "Sun",
@@ -57,11 +57,6 @@
    "bc": ""
   },
   {
-   "day": "Today",
-   "grade": "C",
-   "bc": ""
-  },
-  {
    "day": "Fri",
    "grade": "C",
    "bc": ""
@@ -70,6 +65,11 @@
    "day": "Sat",
    "grade": "C",
    "bc": "cold"
+  },
+  {
+   "day": "Today",
+   "grade": "D",
+   "bc": "rain"
   }
  ],
  "dashboard": {
@@ -89,17 +89,17 @@
     "date": "2026-12-10",
     "label": "Today",
     "sub": "12/10",
-    "grade": "C",
-    "bc": "",
-    "score": 0.68,
-    "best": "5p",
-    "why": "chilly 6p, 8p-9p \u00b7 rain 7p \u00b7 NWS: rain 8p-9p",
+    "grade": "D",
+    "bc": "rain",
+    "score": 0.48,
+    "best": "",
+    "why": "raining now 5p \u00b7 chilly 6p, 8p-9p \u00b7 rain 7p \u00b7 NWS: rain 8p-9p",
     "wet_mm": 0.0,
     "cells": {
      "17": {
       "t": 50,
-      "v": 2,
-      "c": ""
+      "v": 0,
+      "c": "rnow"
      },
      "18": {
       "t": 47,
