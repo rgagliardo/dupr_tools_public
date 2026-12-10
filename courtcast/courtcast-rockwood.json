@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-10T18:36:52",
+ "updated": "2026-12-10T18:52:01",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -64,7 +64,7 @@
   {
    "day": "Fri",
    "grade": "C",
-   "bc": ""
+   "bc": "cold"
   },
   {
    "day": "Today",
@@ -76,13 +76,13 @@
   "source": "best",
   "now": {
    "temp": 47,
-   "dew": 45,
+   "dew": 43,
    "wind": 0
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 2.5
+   "radar_24h_mm": 2.9
   },
   "days": [
    {
@@ -93,8 +93,8 @@
     "bc": "rain",
     "score": 0.45,
     "best": "",
-    "why": "raining now 6p \u00b7 rain 7p-8p \u00b7 chilly 9p \u00b7 NWS: rain 8p-9p",
-    "wet_mm": 0.0,
+    "why": "raining now 6p \u00b7 rain 7p-9p",
+    "wet_mm": 0.2,
     "cells": {
      "18": {
       "t": 47,
@@ -112,9 +112,9 @@
       "c": "rain"
      },
      "21": {
-      "t": 44,
+      "t": 45,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      }
     }
    },
@@ -123,19 +123,19 @@
     "label": "Fri",
     "sub": "12/11",
     "grade": "C",
-    "bc": "",
-    "score": 0.633,
+    "bc": "cold",
+    "score": 0.583,
     "best": "5p",
-    "why": "chilly 8a-10a, 6p-9p \u00b7 wind (13 mph) 11a-12p, 3p-4p",
+    "why": "cold 8a \u00b7 chilly 9a-10a, 6p-9p \u00b7 wind (13 mph) 11a-12p, 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
-      "t": 42,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },

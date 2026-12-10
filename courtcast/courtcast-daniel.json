@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-10T18:36:52",
+ "updated": "2026-12-10T18:52:02",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -76,13 +76,13 @@
   "source": "best",
   "now": {
    "temp": 46,
-   "dew": 46,
+   "dew": 43,
    "wind": 0
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 2.5
+   "radar_24h_mm": 2.6
   },
   "days": [
    {
@@ -93,7 +93,7 @@
     "bc": "rain",
     "score": 0.45,
     "best": "",
-    "why": "raining now 6p \u00b7 rain 7p-8p \u00b7 chilly 9p \u00b7 NWS: rain 8p-9p",
+    "why": "raining now 6p \u00b7 rain 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "18": {
@@ -102,7 +102,7 @@
       "c": "rnow"
      },
      "19": {
-      "t": 45,
+      "t": 44,
       "v": 1,
       "c": "rain"
      },
@@ -114,7 +114,7 @@
      "21": {
       "t": 45,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      }
     }
    },
@@ -126,7 +126,7 @@
     "bc": "cold",
     "score": 0.583,
     "best": "4p",
-    "why": "cold 9p \u00b7 chilly 8a-10a, 5p-8p \u00b7 wind (13 mph) 11a-12p, 3p",
+    "why": "cold 9p \u00b7 chilly 8a-10a, 5p-8p \u00b7 wind (13 mph) 11a-12p, 3p \u00b7 NWS: cold 8a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -135,7 +135,7 @@
       "c": "chl"
      },
      "9": {
-      "t": 43,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
@@ -203,7 +203,7 @@
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 27,
+      "t": 28,
       "v": 0,
       "c": "cold"
      },
