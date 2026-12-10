@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-10T16:05:27",
+ "updated": "2026-12-10T17:06:02",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 53,
+   "temp": 51,
    "dew": 44,
-   "wind": 1
+   "wind": 0
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 2.7
+   "radar_24h_mm": 2.6
   },
   "days": [
    {
@@ -91,16 +91,11 @@
     "sub": "12/10",
     "grade": "C",
     "bc": "",
-    "score": 0.733,
-    "best": "4p-5p",
+    "score": 0.68,
+    "best": "5p",
     "why": "chilly 6p-7p, 9p \u00b7 rain 8p \u00b7 NWS: rain 9p",
     "wet_mm": 0.0,
     "cells": {
-     "16": {
-      "t": 53,
-      "v": 2,
-      "c": ""
-     },
      "17": {
       "t": 51,
       "v": 2,
@@ -122,7 +117,7 @@
       "c": "rain"
      },
      "21": {
-      "t": 45,
+      "t": 44,
       "v": 1,
       "c": "chl"
      }
