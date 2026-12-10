@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-10T06:44:23",
+ "updated": "2026-12-10T07:14:40",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next window: 3p today",
- "wet_note": "court wet? \u2014 0.4mm, drying ~9a",
+ "wet_note": "court wet? \u2014 0.5mm, drying ~9a",
  "reason": "today grades B, best 3p-5p",
  "ranked": [
   {
@@ -80,9 +80,9 @@
    "wind": 1
   },
   "court": {
-   "wet_mm": 0.4,
+   "wet_mm": 0.5,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 2.3
+   "radar_24h_mm": 2.4
   },
   "days": [
    {
@@ -93,7 +93,7 @@
     "bc": "",
     "score": 0.771,
     "best": "3p-5p",
-    "why": "chilly 6p-7p \u00b7 rain 8p-9p \u00b7 NWS: rain 7p-9p",
+    "why": "chilly 6p-9p \u00b7 NWS: rain 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -124,12 +124,12 @@
      "20": {
       "t": 45,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "21": {
       "t": 45,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      }
     }
    },
@@ -528,14 +528,14 @@
    {
     "date": "2026-12-21",
     "d": "Mo",
-    "g": "F",
-    "bc": "gst"
+    "g": "C",
+    "bc": "cold"
    },
    {
     "date": "2026-12-22",
     "d": "Tu",
-    "g": "F",
-    "bc": "gst"
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2026-12-23",
