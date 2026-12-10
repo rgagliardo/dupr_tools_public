@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-10T17:51:28",
+ "updated": "2026-12-10T18:06:37",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 6p today",
+ "headline": "Next OK window: 7p today",
  "wet_note": null,
- "reason": "chilly \u2014 clean window Fri 5p",
+ "reason": "rain \u2014 clean window Fri 5p",
  "ranked": [
   {
    "day": "Sun",
@@ -57,12 +57,12 @@
    "bc": ""
   },
   {
-   "day": "Fri",
+   "day": "Sat",
    "grade": "C",
-   "bc": ""
+   "bc": "cold"
   },
   {
-   "day": "Sat",
+   "day": "Fri",
    "grade": "C",
    "bc": "cold"
   },
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 50,
-   "dew": 46,
-   "wind": 1
+   "temp": 47,
+   "dew": 43,
+   "wind": 0
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 2.3
+   "radar_24h_mm": 2.4
   },
   "days": [
    {
@@ -91,20 +91,15 @@
     "sub": "12/10",
     "grade": "D",
     "bc": "rain",
-    "score": 0.48,
+    "score": 0.45,
     "best": "",
-    "why": "raining now 5p \u00b7 chilly 6p, 8p-9p \u00b7 rain 7p \u00b7 NWS: rain 8p-9p",
+    "why": "raining now 6p \u00b7 rain 7p-9p",
     "wet_mm": 0.0,
     "cells": {
-     "17": {
-      "t": 50,
-      "v": 0,
-      "c": "rnow"
-     },
      "18": {
       "t": 47,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "rnow"
      },
      "19": {
       "t": 45,
@@ -112,14 +107,14 @@
       "c": "rain"
      },
      "20": {
-      "t": 46,
+      "t": 45,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "21": {
-      "t": 44,
+      "t": 45,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      }
     }
    },
@@ -128,19 +123,19 @@
     "label": "Fri",
     "sub": "12/11",
     "grade": "C",
-    "bc": "",
-    "score": 0.633,
+    "bc": "cold",
+    "score": 0.583,
     "best": "5p",
-    "why": "chilly 8a-10a, 6p-9p \u00b7 wind (13 mph) 11a-12p, 3p-4p",
+    "why": "cold 8a \u00b7 chilly 9a-10a, 6p-9p \u00b7 wind (13 mph) 11a-12p, 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
-      "t": 43,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
@@ -208,7 +203,7 @@
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 27,
+      "t": 28,
       "v": 0,
       "c": "cold"
      },
