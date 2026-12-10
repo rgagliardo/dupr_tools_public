@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-10T14:04:22",
+ "updated": "2026-12-10T15:04:51",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next window: 3p today",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 6p",
  "wet_note": null,
- "reason": "today grades B, best 3p-5p",
+ "reason": "then chilly",
  "ranked": [
   {
    "day": "Sun",
@@ -75,8 +75,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 51,
-   "dew": 45,
+   "temp": 52,
+   "dew": 46,
    "wind": 2
   },
   "court": {
@@ -122,12 +122,12 @@
       "c": "rain"
      },
      "20": {
-      "t": 46,
+      "t": 47,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 45,
+      "t": 46,
       "v": 1,
       "c": "rain"
      }
@@ -212,9 +212,9 @@
     "sub": "12/12",
     "grade": "C",
     "bc": "cold",
-    "score": 0.671,
+    "score": 0.629,
     "best": "1p-4p",
-    "why": "cold 8a \u00b7 chilly 9a-12p, 5p-9p \u00b7 NWS: cold 9a, 7p-9p",
+    "why": "cold 8a-9a \u00b7 chilly 10a-12p, 5p-9p \u00b7 NWS: cold 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -223,9 +223,9 @@
       "c": "cold"
      },
      "9": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 38,
+      "v": 0,
+      "c": "cold"
      },
      "10": {
       "t": 42,
