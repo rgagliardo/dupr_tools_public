@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-10T19:07:11",
+ "updated": "2026-12-10T19:22:20",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,19 +41,14 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (chilly)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: 8p today",
  "wet_note": null,
- "reason": "clean window Sat 2p",
+ "reason": "chilly \u2014 clean window Sat 2p",
  "ranked": [
   {
    "day": "Sun",
    "grade": "A",
-   "bc": ""
-  },
-  {
-   "day": "Today",
-   "grade": "C",
    "bc": ""
   },
   {
@@ -70,6 +65,11 @@
    "day": "Fri",
    "grade": "C",
    "bc": "cold"
+  },
+  {
+   "day": "Today",
+   "grade": "D",
+   "bc": "rain"
   }
  ],
  "dashboard": {
@@ -89,17 +89,17 @@
     "date": "2026-12-10",
     "label": "Today",
     "sub": "12/10",
-    "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "grade": "D",
+    "bc": "rain",
+    "score": 0.4,
     "best": "",
-    "why": "chilly 7p-8p \u00b7 rain 9p",
+    "why": "raining now 7p \u00b7 chilly 8p \u00b7 rain 9p",
     "wet_mm": 0.0,
     "cells": {
      "19": {
       "t": 45,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "rnow"
      },
      "20": {
       "t": 45,
