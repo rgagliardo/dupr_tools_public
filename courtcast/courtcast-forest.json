@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-10T18:52:05",
+ "updated": "2026-12-10T19:07:13",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 7p today",
- "wet_note": null,
- "reason": "drying \u2014 clean window Fri 5p",
+ "headline": "Next OK window: 8p today",
+ "wet_note": "court wet? \u2014 0.1mm, drying ~8p",
+ "reason": "rain \u2014 clean window Fri 5p",
  "ranked": [
   {
    "day": "Sun",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 47,
-   "dew": 42,
+   "temp": 45,
+   "dew": 43,
    "wind": 0
   },
   "court": {
-   "wet_mm": 0.0,
+   "wet_mm": 0.1,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 3.7
+   "radar_24h_mm": 3.8
   },
   "days": [
    {
@@ -91,20 +91,15 @@
     "sub": "12/10",
     "grade": "D",
     "bc": "rain",
-    "score": 0.45,
+    "score": 0.4,
     "best": "",
-    "why": "raining now 6p \u00b7 rain 8p-9p \u00b7 drying 7p",
+    "why": "raining now 7p \u00b7 rain 8p-9p",
     "wet_mm": 0.1,
     "cells": {
-     "18": {
-      "t": 47,
-      "v": 0,
-      "c": "rnow"
-     },
      "19": {
       "t": 45,
-      "v": 1,
-      "c": "dry"
+      "v": 0,
+      "c": "rnow"
      },
      "20": {
       "t": 45,
