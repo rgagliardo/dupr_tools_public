@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-10T21:08:29",
+ "updated": "2026-12-10T21:23:40",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (rain)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: Fri 8a",
  "wet_note": null,
- "reason": "clean window Fri 3p",
+ "reason": "chilly \u2014 clean window Fri 3p \u00b7 today: raining now",
  "ranked": [
   {
    "day": "Sun",
@@ -67,9 +67,9 @@
    "bc": "cold"
   },
   {
-   "day": "Today",
-   "grade": "C",
-   "bc": ""
+   "day": "Mon",
+   "grade": "F",
+   "bc": "rain"
   }
  ],
  "dashboard": {
@@ -89,17 +89,17 @@
     "date": "2026-12-10",
     "label": "Today",
     "sub": "12/10",
-    "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "grade": "F",
+    "bc": "rain",
+    "score": 0.0,
     "best": "",
-    "why": "rain 9p",
+    "why": "raining now 9p",
     "wet_mm": 0.0,
     "cells": {
      "21": {
       "t": 45,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "rnow"
      }
     }
    },
