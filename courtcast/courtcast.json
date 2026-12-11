@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-11T13:48:45",
+ "updated": "2026-12-11T14:03:57",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -48,8 +48,8 @@
  "ranked": [
   {
    "day": "Sun",
-   "grade": "B",
-   "bc": "cold"
+   "grade": "A",
+   "bc": ""
   },
   {
    "day": "Tue",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 53,
-   "dew": 34,
-   "wind": 14
+   "temp": 52,
+   "dew": 33,
+   "wind": 13
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 1.6,
-   "radar_24h_mm": 2.8
+   "radar_24h_mm": 2.9
   },
   "days": [
    {
@@ -220,11 +220,11 @@
     "date": "2026-12-13",
     "label": "Sun",
     "sub": "12/13",
-    "grade": "B",
-    "bc": "cold",
-    "score": 0.871,
+    "grade": "A",
+    "bc": "",
+    "score": 0.914,
     "best": "11a-9p",
-    "why": "cold 9a \u00b7 chilly 8a, 10a \u00b7 NWS: cold 8a",
+    "why": "chilly 8a-10a \u00b7 NWS: cold 8a-9a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -233,9 +233,9 @@
       "c": "chl"
      },
      "9": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 45,
+      "v": 1,
+      "c": "chl"
      },
      "10": {
       "t": 45,
@@ -378,20 +378,20 @@
     "sub": "12/15",
     "grade": "C",
     "bc": "",
-    "score": 0.714,
-    "best": "3p-4p",
-    "why": "chilly 7p-9p \u00b7 rain 5p-6p",
+    "score": 0.6,
+    "best": "",
+    "why": "rain 3p-6p \u00b7 chilly 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 52,
-      "v": 2,
-      "c": ""
+      "t": 57,
+      "v": 1,
+      "c": "rain"
      },
      "16": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 56,
+      "v": 1,
+      "c": "rain"
      },
      "17": {
       "t": 53,
@@ -473,8 +473,8 @@
    {
     "date": "2026-12-17",
     "d": "Th",
-    "g": "D",
-    "bc": "cold"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2026-12-18",
@@ -498,13 +498,13 @@
     "date": "2026-12-21",
     "d": "Mo",
     "g": "D",
-    "bc": "gst"
+    "bc": "rain"
    },
    {
     "date": "2026-12-22",
     "d": "Tu",
-    "g": "F",
-    "bc": "gst"
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2026-12-23",
@@ -521,14 +521,14 @@
    {
     "date": "2026-12-25",
     "d": "Fr",
-    "g": "C",
-    "bc": "cold"
+    "g": "F",
+    "bc": "gst"
    },
    {
     "date": "2026-12-26",
     "d": "Sa",
-    "g": "C",
-    "bc": "rain"
+    "g": "F",
+    "bc": "gst"
    }
   ]
  },
