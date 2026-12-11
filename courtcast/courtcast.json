@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-11T06:59:02",
+ "updated": "2026-12-11T07:14:10",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 8a today",
- "wet_note": "court wet? \u2014 0.2mm, drying ~7a",
+ "wet_note": null,
  "reason": "chilly \u2014 clean window Sat 1p",
  "ranked": [
   {
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 38,
-   "dew": 37,
-   "wind": 6
+   "temp": 37,
+   "dew": 35,
+   "wind": 7
   },
   "court": {
-   "wet_mm": 0.2,
+   "wet_mm": 0.0,
    "obs_18h_mm": 1.6,
-   "radar_24h_mm": 3.1
+   "radar_24h_mm": 2.8
   },
   "days": [
    {
@@ -498,8 +498,8 @@
    {
     "date": "2026-12-17",
     "d": "Th",
-    "g": "B",
-    "bc": ""
+    "g": "C",
+    "bc": "gst"
    },
    {
     "date": "2026-12-18",
@@ -523,7 +523,7 @@
     "date": "2026-12-21",
     "d": "Mo",
     "g": "D",
-    "bc": "rain"
+    "bc": "gst"
    },
    {
     "date": "2026-12-22",
@@ -546,8 +546,8 @@
    {
     "date": "2026-12-25",
     "d": "Fr",
-    "g": "D",
-    "bc": "gst"
+    "g": "C",
+    "bc": "cold"
    },
    {
     "date": "2026-12-26",
