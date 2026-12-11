@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-10T19:37:28",
+ "updated": "2026-12-10T20:07:48",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -93,14 +93,9 @@
     "bc": "",
     "score": 0.6,
     "best": "",
-    "why": "chilly 7p-8p \u00b7 rain 9p",
+    "why": "chilly 8p \u00b7 rain 9p",
     "wet_mm": 0.0,
     "cells": {
-     "19": {
-      "t": 45,
-      "v": 1,
-      "c": "chl"
-     },
      "20": {
       "t": 45,
       "v": 1,
@@ -358,9 +353,9 @@
     "sub": "12/14",
     "grade": "F",
     "bc": "rain",
-    "score": 0.0,
+    "score": 0.1,
     "best": "",
-    "why": "rain 8a-12p, 3p-9p",
+    "why": "rain 8a-12p, 3p-7p \u00b7 rain 8p-9p \u00b7 NWS: rain 8p-9p",
     "wet_mm": 1.0,
     "cells": {
      "8": {
@@ -414,13 +409,13 @@
       "c": "rain"
      },
      "20": {
-      "t": 61,
-      "v": 0,
+      "t": 57,
+      "v": 1,
       "c": "rain"
      },
      "21": {
-      "t": 61,
-      "v": 0,
+      "t": 57,
+      "v": 1,
       "c": "rain"
      }
     }
@@ -514,8 +509,8 @@
    {
     "date": "2026-12-22",
     "d": "Tu",
-    "g": "B",
-    "bc": ""
+    "g": "C",
+    "bc": "gst"
    },
    {
     "date": "2026-12-23",
@@ -532,8 +527,8 @@
    {
     "date": "2026-12-25",
     "d": "Fr",
-    "g": "A",
-    "bc": ""
+    "g": "B",
+    "bc": "gst"
    }
   ]
  },

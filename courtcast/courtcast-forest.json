@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-10T19:52:41",
+ "updated": "2026-12-10T20:07:49",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,8 +42,8 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 8p today",
- "wet_note": "court wet? \u2014 0.1mm, drying ~8p",
+ "headline": "Next OK window: 9p today",
+ "wet_note": null,
  "reason": "rain \u2014 clean window Fri 5p",
  "ranked": [
   {
@@ -80,9 +80,9 @@
    "wind": 0
   },
   "court": {
-   "wet_mm": 0.1,
+   "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 4.3
+   "radar_24h_mm": 4.4
   },
   "days": [
    {
@@ -91,20 +91,15 @@
     "sub": "12/10",
     "grade": "D",
     "bc": "rain",
-    "score": 0.4,
+    "score": 0.3,
     "best": "",
-    "why": "raining now 7p \u00b7 rain 8p-9p",
-    "wet_mm": 0.1,
+    "why": "raining now 8p \u00b7 rain 9p",
+    "wet_mm": 0.0,
     "cells": {
-     "19": {
+     "20": {
       "t": 45,
       "v": 0,
       "c": "rnow"
-     },
-     "20": {
-      "t": 45,
-      "v": 1,
-      "c": "rain"
      },
      "21": {
       "t": 45,
@@ -358,9 +353,9 @@
     "sub": "12/14",
     "grade": "F",
     "bc": "rain",
-    "score": 0.0,
+    "score": 0.05,
     "best": "",
-    "why": "rain 8a-12p, 3p-9p",
+    "why": "rain 8a-12p, 3p-7p \u00b7 rain 8p \u00b7 NWS: rain 8p",
     "wet_mm": 1.0,
     "cells": {
      "8": {
@@ -414,8 +409,8 @@
       "c": "rain"
      },
      "20": {
-      "t": 63,
-      "v": 0,
+      "t": 58,
+      "v": 1,
       "c": "rain"
      },
      "21": {
@@ -514,8 +509,8 @@
    {
     "date": "2026-12-22",
     "d": "Tu",
-    "g": "A",
-    "bc": ""
+    "g": "C",
+    "bc": "gst"
    },
    {
     "date": "2026-12-23",
@@ -532,8 +527,8 @@
    {
     "date": "2026-12-25",
     "d": "Fr",
-    "g": "A",
-    "bc": ""
+    "g": "B",
+    "bc": "gst"
    }
   ]
  },
