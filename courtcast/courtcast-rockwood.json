@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-11T06:13:37",
+ "updated": "2026-12-11T06:28:45",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -48,16 +48,16 @@
  "ranked": [
   {
    "day": "Sun",
-   "grade": "A",
-   "bc": ""
+   "grade": "B",
+   "bc": "cold"
   },
   {
-   "day": "Today",
+   "day": "Tue",
    "grade": "C",
    "bc": ""
   },
   {
-   "day": "Tue",
+   "day": "Today",
    "grade": "C",
    "bc": ""
   },
@@ -245,17 +245,17 @@
     "date": "2026-12-13",
     "label": "Sun",
     "sub": "12/13",
-    "grade": "A",
-    "bc": "",
-    "score": 0.914,
+    "grade": "B",
+    "bc": "cold",
+    "score": 0.871,
     "best": "11a-9p",
-    "why": "chilly 8a-10a \u00b7 NWS: cold 8a",
+    "why": "cold 8a \u00b7 chilly 9a-10a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 37,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
       "t": 42,
@@ -403,20 +403,20 @@
     "sub": "12/15",
     "grade": "C",
     "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "rain 3p-6p \u00b7 chilly 7p-9p",
+    "score": 0.714,
+    "best": "3p-4p",
+    "why": "chilly 7p-9p \u00b7 rain 5p-6p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 59,
-      "v": 1,
-      "c": "rain"
+      "t": 53,
+      "v": 2,
+      "c": ""
      },
      "16": {
-      "t": 57,
-      "v": 1,
-      "c": "rain"
+      "t": 51,
+      "v": 2,
+      "c": ""
      },
      "17": {
       "t": 54,
@@ -498,8 +498,8 @@
    {
     "date": "2026-12-17",
     "d": "Th",
-    "g": "C",
-    "bc": ""
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2026-12-18",
@@ -516,14 +516,14 @@
    {
     "date": "2026-12-20",
     "d": "Su",
-    "g": "C",
+    "g": "D",
     "bc": "cold"
    },
    {
     "date": "2026-12-21",
     "d": "Mo",
-    "g": "C",
-    "bc": "cold"
+    "g": "D",
+    "bc": "rain"
    },
    {
     "date": "2026-12-22",
@@ -534,20 +534,20 @@
    {
     "date": "2026-12-23",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2026-12-24",
     "d": "Th",
-    "g": "C",
-    "bc": ""
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2026-12-25",
     "d": "Fr",
-    "g": "B",
-    "bc": ""
+    "g": "C",
+    "bc": "cold"
    },
    {
     "date": "2026-12-26",
