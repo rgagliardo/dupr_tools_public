@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-10T22:24:12",
+ "updated": "2026-12-10T23:09:35",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 9a",
- "wet_note": null,
- "reason": "chilly \u2014 clean window Fri 12p",
+ "wet_note": "court wet? \u2014 0.1mm, drying Fri",
+ "reason": "chilly \u2014 clean window Fri 5p",
  "ranked": [
   {
    "day": "Sun",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 45,
+   "temp": 44,
    "dew": 43,
-   "wind": 1
+   "wind": 2
   },
   "court": {
-   "wet_mm": 0.0,
+   "wet_mm": 0.1,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 3.9
+   "radar_24h_mm": 3.6
   },
   "days": [
    {
@@ -91,9 +91,9 @@
     "sub": "12/11",
     "grade": "C",
     "bc": "cold",
-    "score": 0.617,
-    "best": "12p",
-    "why": "cold 8a \u00b7 chilly 9a-10a, 6p-9p \u00b7 wind (13 mph) 11a, 3p-4p",
+    "score": 0.583,
+    "best": "5p",
+    "why": "cold 8a \u00b7 chilly 9a-10a, 6p-9p \u00b7 wind (13 mph) 11a-12p, 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -117,9 +117,9 @@
       "c": "wnd"
      },
      "12": {
-      "t": 51,
-      "v": 2,
-      "c": ""
+      "t": 52,
+      "v": 1,
+      "c": "wnd"
      },
      "15": {
       "t": 53,

@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-10T22:39:22",
+ "updated": "2026-12-10T23:09:37",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 8a",
- "wet_note": null,
- "reason": "chilly \u2014 clean window Fri 3p",
+ "wet_note": "court wet? \u2014 0.1mm, drying Fri",
+ "reason": "chilly \u2014 clean window Fri 5p",
  "ranked": [
   {
    "day": "Sun",
@@ -57,14 +57,14 @@
    "bc": ""
   },
   {
-   "day": "Fri",
-   "grade": "C",
-   "bc": ""
-  },
-  {
    "day": "Sat",
    "grade": "C",
    "bc": "cold"
+  },
+  {
+   "day": "Fri",
+   "grade": "C",
+   "bc": ""
   },
   {
    "day": "Mon",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 45,
+   "temp": 44,
    "dew": 43,
    "wind": 1
   },
   "court": {
-   "wet_mm": 0.0,
+   "wet_mm": 0.1,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 5.0
+   "radar_24h_mm": 4.7
   },
   "days": [
    {
@@ -91,9 +91,9 @@
     "sub": "12/11",
     "grade": "C",
     "bc": "",
-    "score": 0.667,
-    "best": "3p",
-    "why": "chilly 8a-10a, 6p-9p \u00b7 wind (13 mph) 11a-12p, 4p",
+    "score": 0.633,
+    "best": "5p",
+    "why": "chilly 8a-10a, 6p-9p \u00b7 wind (13 mph) 11a-12p, 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -122,9 +122,9 @@
       "c": "wnd"
      },
      "15": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 54,
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
       "t": 53,
