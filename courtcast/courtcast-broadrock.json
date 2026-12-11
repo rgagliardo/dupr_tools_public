@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-10T23:09:36",
+ "updated": "2026-12-10T23:55:01",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 8a",
- "wet_note": "court wet? \u2014 0.2mm, drying Fri",
- "reason": "chilly \u2014 clean window Fri 5p",
+ "wet_note": "court wet? \u2014 0.4mm, drying Fri",
+ "reason": "chilly \u2014 clean window Fri 12p",
  "ranked": [
   {
    "day": "Sun",
@@ -57,14 +57,14 @@
    "bc": ""
   },
   {
-   "day": "Sat",
-   "grade": "C",
-   "bc": "cold"
-  },
-  {
    "day": "Fri",
    "grade": "C",
    "bc": ""
+  },
+  {
+   "day": "Sat",
+   "grade": "C",
+   "bc": "cold"
   },
   {
    "day": "Mon",
@@ -80,7 +80,7 @@
    "wind": 2
   },
   "court": {
-   "wet_mm": 0.2,
+   "wet_mm": 0.4,
    "obs_18h_mm": 0,
    "radar_24h_mm": 3.9
   },
@@ -91,9 +91,9 @@
     "sub": "12/11",
     "grade": "C",
     "bc": "",
-    "score": 0.633,
-    "best": "5p",
-    "why": "chilly 8a-9a, 6p-9p \u00b7 wind (13 mph) 10a-12p, 3p-4p",
+    "score": 0.667,
+    "best": "12p",
+    "why": "chilly 8a-9a, 6p-9p \u00b7 wind (13 mph) 10a-11a, 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -117,9 +117,9 @@
       "c": "wnd"
      },
      "12": {
-      "t": 52,
-      "v": 1,
-      "c": "wnd"
+      "t": 51,
+      "v": 2,
+      "c": ""
      },
      "15": {
       "t": 54,
