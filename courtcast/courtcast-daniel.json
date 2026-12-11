@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-10T21:53:55",
+ "updated": "2026-12-10T22:09:04",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 8a",
- "wet_note": null,
- "reason": "chilly \u2014 clean window Fri 3p \u00b7 today: raining now",
+ "wet_note": "court wet? \u2014 0.1mm, drying ~11p",
+ "reason": "chilly \u2014 clean window Fri 3p",
  "ranked": [
   {
    "day": "Sun",
@@ -75,34 +75,16 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 45,
-   "dew": 43,
-   "wind": 0
+   "temp": 44,
+   "dew": 40,
+   "wind": 5
   },
   "court": {
-   "wet_mm": 0.0,
+   "wet_mm": 0.1,
    "obs_18h_mm": 0,
    "radar_24h_mm": 3.9
   },
   "days": [
-   {
-    "date": "2026-12-10",
-    "label": "Today",
-    "sub": "12/10",
-    "grade": "F",
-    "bc": "rain",
-    "score": 0.0,
-    "best": "",
-    "why": "raining now 9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "21": {
-      "t": 45,
-      "v": 0,
-      "c": "rnow"
-     }
-    }
-   },
    {
     "date": "2026-12-11",
     "label": "Fri",

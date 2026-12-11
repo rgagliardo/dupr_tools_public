@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-10T21:53:56",
+ "updated": "2026-12-10T22:09:05",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 8a",
- "wet_note": null,
- "reason": "chilly \u2014 clean window Fri 5p \u00b7 today: raining now",
+ "wet_note": "court wet? \u2014 0.1mm, drying ~11p",
+ "reason": "chilly \u2014 clean window Fri 5p",
  "ranked": [
   {
    "day": "Sun",
@@ -80,29 +80,11 @@
    "wind": 1
   },
   "court": {
-   "wet_mm": 0.0,
+   "wet_mm": 0.1,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 3.8
+   "radar_24h_mm": 3.9
   },
   "days": [
-   {
-    "date": "2026-12-10",
-    "label": "Today",
-    "sub": "12/10",
-    "grade": "F",
-    "bc": "rain",
-    "score": 0.0,
-    "best": "",
-    "why": "raining now 9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "21": {
-      "t": 45,
-      "v": 0,
-      "c": "rnow"
-     }
-    }
-   },
    {
     "date": "2026-12-11",
     "label": "Fri",

@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-10T21:53:55",
+ "updated": "2026-12-10T22:09:03",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,7 +44,7 @@
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 9a",
  "wet_note": null,
- "reason": "chilly \u2014 clean window Fri 12p \u00b7 today: raining now",
+ "reason": "chilly \u2014 clean window Fri 12p",
  "ranked": [
   {
    "day": "Sun",
@@ -77,32 +77,14 @@
   "now": {
    "temp": 45,
    "dew": 43,
-   "wind": 0
+   "wind": 1
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 3.7
+   "radar_24h_mm": 3.8
   },
   "days": [
-   {
-    "date": "2026-12-10",
-    "label": "Today",
-    "sub": "12/10",
-    "grade": "F",
-    "bc": "rain",
-    "score": 0.0,
-    "best": "",
-    "why": "raining now 9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "21": {
-      "t": 45,
-      "v": 0,
-      "c": "rnow"
-     }
-    }
-   },
    {
     "date": "2026-12-11",
     "label": "Fri",
