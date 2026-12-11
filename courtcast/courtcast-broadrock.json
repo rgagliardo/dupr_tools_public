@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-11T00:40:26",
+ "updated": "2026-12-11T00:55:36",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,11 +44,11 @@
  "kicker": "HOLD UP",
  "headline": "Next OK window: 8a today",
  "wet_note": "court wet? \u2014 0.2mm, drying ~1a",
- "reason": "chilly \u2014 clean window 12p today",
+ "reason": "chilly \u2014 clean window 5p today",
  "ranked": [
   {
    "day": "Sun",
-   "grade": "A",
+   "grade": "B",
    "bc": ""
   },
   {
@@ -57,14 +57,14 @@
    "bc": ""
   },
   {
-   "day": "Today",
-   "grade": "C",
-   "bc": ""
-  },
-  {
    "day": "Sat",
    "grade": "C",
    "bc": "cold"
+  },
+  {
+   "day": "Today",
+   "grade": "C",
+   "bc": ""
   },
   {
    "day": "Wed",
@@ -76,8 +76,8 @@
   "source": "best",
   "now": {
    "temp": 44,
-   "dew": 42,
-   "wind": 5
+   "dew": 41,
+   "wind": 6
   },
   "court": {
    "wet_mm": 0.2,
@@ -91,9 +91,9 @@
     "sub": "12/11",
     "grade": "C",
     "bc": "",
-    "score": 0.667,
-    "best": "12p",
-    "why": "chilly 8a-9a, 6p-9p \u00b7 wind (13 mph) 10a-11a, 3p-4p",
+    "score": 0.633,
+    "best": "5p",
+    "why": "chilly 8a-9a, 6p-9p \u00b7 wind (13 mph) 10a-12p, 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -117,9 +117,9 @@
       "c": "wnd"
      },
      "12": {
-      "t": 51,
-      "v": 2,
-      "c": ""
+      "t": 52,
+      "v": 1,
+      "c": "wnd"
      },
      "15": {
       "t": 54,
@@ -245,11 +245,11 @@
     "date": "2026-12-13",
     "label": "Sun",
     "sub": "12/13",
-    "grade": "A",
+    "grade": "B",
     "bc": "",
-    "score": 0.914,
-    "best": "11a-9p",
-    "why": "chilly 8a-10a \u00b7 NWS: cold 8a",
+    "score": 0.886,
+    "best": "11a-8p",
+    "why": "chilly 8a-10a, 9p \u00b7 NWS: cold 8a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -318,9 +318,9 @@
       "c": ""
      },
      "21": {
-      "t": 52,
-      "v": 2,
-      "c": ""
+      "t": 49,
+      "v": 1,
+      "c": "chl"
      }
     }
    },
@@ -330,9 +330,9 @@
     "sub": "12/14",
     "grade": "F",
     "bc": "rain",
-    "score": 0.05,
+    "score": 0.0,
     "best": "",
-    "why": "rain 8a-12p, 3p-7p \u00b7 rain 8p \u00b7 NWS: rain 8p",
+    "why": "rain 8a-12p, 3p-9p",
     "wet_mm": 1.0,
     "cells": {
      "8": {
@@ -387,7 +387,7 @@
      },
      "20": {
       "t": 61,
-      "v": 1,
+      "v": 0,
       "c": "rain"
      },
      "21": {
@@ -499,7 +499,7 @@
     "date": "2026-12-17",
     "d": "Th",
     "g": "C",
-    "bc": ""
+    "bc": "gst"
    },
    {
     "date": "2026-12-18",
@@ -529,7 +529,7 @@
     "date": "2026-12-22",
     "d": "Tu",
     "g": "F",
-    "bc": "rain"
+    "bc": "gst"
    },
    {
     "date": "2026-12-23",
@@ -546,14 +546,14 @@
    {
     "date": "2026-12-25",
     "d": "Fr",
-    "g": "B",
-    "bc": "gst"
+    "g": "A",
+    "bc": ""
    },
    {
     "date": "2026-12-26",
     "d": "Sa",
-    "g": "D",
-    "bc": "gst"
+    "g": "C",
+    "bc": "rain"
    }
   ]
  },
