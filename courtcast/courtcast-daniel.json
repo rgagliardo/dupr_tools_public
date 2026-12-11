@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-11T14:45:57",
+ "updated": "2026-12-11T15:01:33",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,15 +41,15 @@
   }
  },
  "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next OK window: 3p today",
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 9p (wind (14 mph))",
  "wet_note": null,
- "reason": "wind (14 mph) \u2014 clean window 4p today",
+ "reason": "clean window Sat 2p",
  "ranked": [
   {
    "day": "Sun",
-   "grade": "A",
-   "bc": ""
+   "grade": "B",
+   "bc": "cold"
   },
   {
    "day": "Tue",
@@ -77,11 +77,11 @@
   "now": {
    "temp": 52,
    "dew": 34,
-   "wind": 16
+   "wind": 14
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 1,
+   "obs_18h_mm": 1.2,
    "radar_24h_mm": 2.5
   },
   "days": [
@@ -91,9 +91,9 @@
     "sub": "12/11",
     "grade": "C",
     "bc": "cold",
-    "score": 0.571,
-    "best": "4p",
-    "why": "cold 9p \u00b7 chilly 5p-8p \u00b7 wind (14 mph) 3p",
+    "score": 0.514,
+    "best": "",
+    "why": "cold 9p \u00b7 chilly 5p-8p \u00b7 wind (14 mph) 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -102,9 +102,9 @@
       "c": "wnd"
      },
      "16": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 49,
+      "v": 1,
+      "c": "wnd"
      },
      "17": {
       "t": 47,
@@ -139,9 +139,9 @@
     "sub": "12/12",
     "grade": "D",
     "bc": "cold",
-    "score": 0.457,
-    "best": "3p",
-    "why": "cold 8a-9a, 8p-9p \u00b7 chilly 10a-2p, 4p-7p \u00b7 NWS: cold 7p",
+    "score": 0.486,
+    "best": "2p-3p",
+    "why": "cold 8a-9a, 8p-9p \u00b7 chilly 10a-1p, 4p-7p \u00b7 NWS: cold 7p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -175,9 +175,9 @@
       "c": "chl"
      },
      "14": {
-      "t": 49,
-      "v": 1,
-      "c": "chl"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "15": {
       "t": 50,
@@ -220,17 +220,17 @@
     "date": "2026-12-13",
     "label": "Sun",
     "sub": "12/13",
-    "grade": "A",
-    "bc": "",
-    "score": 0.914,
+    "grade": "B",
+    "bc": "cold",
+    "score": 0.871,
     "best": "11a-9p",
-    "why": "chilly 8a-10a \u00b7 NWS: cold 8a",
+    "why": "cold 8a \u00b7 chilly 9a-10a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 42,
-      "v": 1,
-      "c": "chl"
+      "t": 33,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
       "t": 40,
@@ -243,7 +243,7 @@
       "c": "chl"
      },
      "11": {
-      "t": 53,
+      "t": 52,
       "v": 2,
       "c": ""
      },

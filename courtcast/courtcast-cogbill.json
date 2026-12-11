@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-11T14:46:00",
+ "updated": "2026-12-11T15:01:51",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,15 +41,15 @@
   }
  },
  "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next OK window: 3p today",
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 10p (wind (14 mph))",
  "wet_note": null,
- "reason": "wind (14 mph) \u2014 clean window Sat 2p",
+ "reason": "clean window Sat 2p",
  "ranked": [
   {
    "day": "Sun",
-   "grade": "A",
-   "bc": ""
+   "grade": "B",
+   "bc": "cold"
   },
   {
    "day": "Today",
@@ -75,13 +75,13 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 52,
+   "temp": 51,
    "dew": 34,
-   "wind": 16
+   "wind": 14
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 1,
+   "obs_18h_mm": 1.2,
    "radar_24h_mm": 2.5
   },
   "days": [
@@ -220,17 +220,17 @@
     "date": "2026-12-13",
     "label": "Sun",
     "sub": "12/13",
-    "grade": "A",
-    "bc": "",
-    "score": 0.914,
+    "grade": "B",
+    "bc": "cold",
+    "score": 0.871,
     "best": "11a-9p",
-    "why": "chilly 8a-10a \u00b7 NWS: cold 8a",
+    "why": "cold 8a \u00b7 chilly 9a-10a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 42,
-      "v": 1,
-      "c": "chl"
+      "t": 33,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
       "t": 40,
@@ -243,7 +243,7 @@
       "c": "chl"
      },
      "11": {
-      "t": 53,
+      "t": 52,
       "v": 2,
       "c": ""
      },
