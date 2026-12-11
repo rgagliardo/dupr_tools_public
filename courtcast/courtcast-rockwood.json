@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-11T00:10:10",
+ "updated": "2026-12-11T00:40:25",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -48,8 +48,8 @@
  "ranked": [
   {
    "day": "Sun",
-   "grade": "B",
-   "bc": "cold"
+   "grade": "A",
+   "bc": ""
   },
   {
    "day": "Tue",
@@ -235,7 +235,7 @@
       "c": "chl"
      },
      "21": {
-      "t": 40,
+      "t": 41,
       "v": 1,
       "c": "chl"
      }
@@ -245,17 +245,17 @@
     "date": "2026-12-13",
     "label": "Sun",
     "sub": "12/13",
-    "grade": "B",
-    "bc": "cold",
-    "score": 0.871,
+    "grade": "A",
+    "bc": "",
+    "score": 0.914,
     "best": "11a-9p",
-    "why": "cold 8a \u00b7 chilly 9a-10a",
+    "why": "chilly 8a-10a \u00b7 NWS: cold 8a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 35,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      },
      "9": {
       "t": 40,
@@ -333,7 +333,7 @@
     "score": 0.05,
     "best": "",
     "why": "rain 8a-12p, 3p-7p \u00b7 rain 8p \u00b7 NWS: rain 8p",
-    "wet_mm": 1.1,
+    "wet_mm": 1.0,
     "cells": {
      "8": {
       "t": 56,
@@ -386,7 +386,7 @@
       "c": "rain"
      },
      "20": {
-      "t": 58,
+      "t": 60,
       "v": 1,
       "c": "rain"
      },
@@ -516,7 +516,7 @@
    {
     "date": "2026-12-20",
     "d": "Su",
-    "g": "D",
+    "g": "C",
     "bc": "cold"
    },
    {
@@ -528,8 +528,8 @@
    {
     "date": "2026-12-22",
     "d": "Tu",
-    "g": "C",
-    "bc": "gst"
+    "g": "F",
+    "bc": "rain"
    },
    {
     "date": "2026-12-23",
