@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-10T23:55:01",
+ "updated": "2026-12-11T00:10:10",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Fri 8a",
- "wet_note": "court wet? \u2014 0.4mm, drying Fri",
- "reason": "chilly \u2014 clean window Fri 12p",
+ "headline": "Next OK window: 8a today",
+ "wet_note": "court wet? \u2014 0.1mm, drying ~1a",
+ "reason": "chilly \u2014 clean window 12p today",
  "ranked": [
   {
    "day": "Sun",
@@ -57,7 +57,7 @@
    "bc": ""
   },
   {
-   "day": "Fri",
+   "day": "Today",
    "grade": "C",
    "bc": "cold"
   },
@@ -67,9 +67,9 @@
    "bc": "cold"
   },
   {
-   "day": "Mon",
-   "grade": "F",
-   "bc": "rain"
+   "day": "Wed",
+   "grade": "D",
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -80,14 +80,14 @@
    "wind": 2
   },
   "court": {
-   "wet_mm": 0.4,
+   "wet_mm": 0.1,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 4.0
+   "radar_24h_mm": 3.6
   },
   "days": [
    {
     "date": "2026-12-11",
-    "label": "Fri",
+    "label": "Today",
     "sub": "12/11",
     "grade": "C",
     "bc": "cold",
@@ -444,15 +444,57 @@
       "c": "chl"
      }
     }
+   },
+   {
+    "date": "2026-12-16",
+    "label": "Wed",
+    "sub": "12/16",
+    "grade": "D",
+    "bc": "cold",
+    "score": 0.4,
+    "best": "3p",
+    "why": "cold 7p-9p \u00b7 chilly 4p-6p",
+    "wet_mm": 0.0,
+    "cells": {
+     "15": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "16": {
+      "t": 49,
+      "v": 1,
+      "c": "chl"
+     },
+     "17": {
+      "t": 46,
+      "v": 1,
+      "c": "chl"
+     },
+     "18": {
+      "t": 42,
+      "v": 1,
+      "c": "chl"
+     },
+     "19": {
+      "t": 39,
+      "v": 0,
+      "c": "cold"
+     },
+     "20": {
+      "t": 37,
+      "v": 0,
+      "c": "cold"
+     },
+     "21": {
+      "t": 36,
+      "v": 0,
+      "c": "cold"
+     }
+    }
    }
   ],
   "outlook": [
-   {
-    "date": "2026-12-16",
-    "d": "We",
-    "g": "D",
-    "bc": "cold"
-   },
    {
     "date": "2026-12-17",
     "d": "Th",
@@ -505,6 +547,12 @@
     "date": "2026-12-25",
     "d": "Fr",
     "g": "B",
+    "bc": "gst"
+   },
+   {
+    "date": "2026-12-26",
+    "d": "Sa",
+    "g": "D",
     "bc": "gst"
    }
   ]
