@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-11T02:56:49",
+ "updated": "2026-12-11T03:11:58",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 8a today",
- "wet_note": "court wet? \u2014 0.7mm, drying ~5a",
+ "wet_note": "court wet? \u2014 0.6mm, drying ~5a",
  "reason": "chilly \u2014 clean window Sat 1p",
  "ranked": [
   {
@@ -57,14 +57,14 @@
    "bc": ""
   },
   {
-   "day": "Sat",
-   "grade": "C",
-   "bc": "cold"
-  },
-  {
    "day": "Today",
    "grade": "C",
    "bc": ""
+  },
+  {
+   "day": "Sat",
+   "grade": "C",
+   "bc": "cold"
   },
   {
    "day": "Wed",
@@ -76,11 +76,11 @@
   "source": "best",
   "now": {
    "temp": 42,
-   "dew": 41,
+   "dew": 40,
    "wind": 5
   },
   "court": {
-   "wet_mm": 0.7,
+   "wet_mm": 0.6,
    "obs_18h_mm": 1,
    "radar_24h_mm": 3.6
   },
@@ -164,9 +164,9 @@
     "sub": "12/12",
     "grade": "C",
     "bc": "cold",
-    "score": 0.629,
+    "score": 0.586,
     "best": "1p-4p",
-    "why": "cold 8a-9a \u00b7 chilly 10a-12p, 5p-9p \u00b7 NWS: cold 9p",
+    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-12p, 5p-8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -235,9 +235,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 44,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
