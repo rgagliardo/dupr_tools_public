@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-11T23:53:50",
+ "updated": "2026-12-12T00:08:57",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Sat 10a",
+ "headline": "Next OK window: 10a today",
  "wet_note": null,
- "reason": "chilly \u2014 clean window Sat 12p",
+ "reason": "chilly \u2014 clean window 12p today",
  "ranked": [
   {
    "day": "Sun",
@@ -52,7 +52,7 @@
    "bc": "cold"
   },
   {
-   "day": "Sat",
+   "day": "Today",
    "grade": "C",
    "bc": "cold"
   },
@@ -62,22 +62,22 @@
    "bc": "rain"
   },
   {
-   "day": "Wed",
-   "grade": "D",
+   "day": "Thu",
+   "grade": "C",
    "bc": "cold"
   },
   {
-   "day": "Mon",
-   "grade": "F",
-   "bc": "rain"
+   "day": "Wed",
+   "grade": "D",
+   "bc": "cold"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 38,
-   "dew": 26,
-   "wind": 7
+   "temp": 37,
+   "dew": 27,
+   "wind": 6
   },
   "court": {
    "wet_mm": 0.0,
@@ -87,7 +87,7 @@
   "days": [
    {
     "date": "2026-12-12",
-    "label": "Sat",
+    "label": "Today",
     "sub": "12/12",
     "grade": "C",
     "bc": "cold",
@@ -419,15 +419,57 @@
       "c": "cold"
      }
     }
+   },
+   {
+    "date": "2026-12-17",
+    "label": "Thu",
+    "sub": "12/17",
+    "grade": "C",
+    "bc": "cold",
+    "score": 0.543,
+    "best": "3p-4p",
+    "why": "cold 8p-9p \u00b7 chilly 5p-7p",
+    "wet_mm": 0.0,
+    "cells": {
+     "15": {
+      "t": 51,
+      "v": 2,
+      "c": ""
+     },
+     "16": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "17": {
+      "t": 48,
+      "v": 1,
+      "c": "chl"
+     },
+     "18": {
+      "t": 44,
+      "v": 1,
+      "c": "chl"
+     },
+     "19": {
+      "t": 41,
+      "v": 1,
+      "c": "chl"
+     },
+     "20": {
+      "t": 39,
+      "v": 0,
+      "c": "cold"
+     },
+     "21": {
+      "t": 38,
+      "v": 0,
+      "c": "cold"
+     }
+    }
    }
   ],
   "outlook": [
-   {
-    "date": "2026-12-17",
-    "d": "Th",
-    "g": "C",
-    "bc": "cold"
-   },
    {
     "date": "2026-12-18",
     "d": "Fr",
@@ -481,6 +523,12 @@
     "d": "Sa",
     "g": "F",
     "bc": "gst"
+   },
+   {
+    "date": "2026-12-27",
+    "d": "Su",
+    "g": "C",
+    "bc": "cold"
    }
   ]
  },
