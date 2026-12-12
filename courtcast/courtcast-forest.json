@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-12T03:10:58",
+ "updated": "2026-12-12T03:56:22",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -47,11 +47,6 @@
  "reason": "chilly \u2014 clean window 12p today",
  "ranked": [
   {
-   "day": "Tue",
-   "grade": "B",
-   "bc": ""
-  },
-  {
    "day": "Sun",
    "grade": "B",
    "bc": "cold"
@@ -60,6 +55,11 @@
    "day": "Today",
    "grade": "C",
    "bc": "cold"
+  },
+  {
+   "day": "Tue",
+   "grade": "C",
+   "bc": ""
   },
   {
    "day": "Wed",
@@ -328,11 +328,11 @@
     "date": "2026-12-15",
     "label": "Tue",
     "sub": "12/15",
-    "grade": "B",
+    "grade": "C",
     "bc": "",
-    "score": 0.886,
-    "best": "4p-8p",
-    "why": "rain 3p \u00b7 chilly 9p",
+    "score": 0.6,
+    "best": "",
+    "why": "rain 3p-6p \u00b7 chilly 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -341,29 +341,29 @@
       "c": "rain"
      },
      "16": {
-      "t": 63,
-      "v": 2,
-      "c": ""
+      "t": 61,
+      "v": 1,
+      "c": "rain"
      },
      "17": {
-      "t": 60,
-      "v": 2,
-      "c": ""
+      "t": 56,
+      "v": 1,
+      "c": "rain"
      },
      "18": {
-      "t": 57,
-      "v": 2,
-      "c": ""
+      "t": 50,
+      "v": 1,
+      "c": "rain"
      },
      "19": {
-      "t": 55,
-      "v": 2,
-      "c": ""
+      "t": 47,
+      "v": 1,
+      "c": "chl"
      },
      "20": {
-      "t": 52,
-      "v": 2,
-      "c": ""
+      "t": 44,
+      "v": 1,
+      "c": "chl"
      },
      "21": {
       "t": 43,
