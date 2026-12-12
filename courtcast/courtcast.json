@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-11T17:04:41",
+ "updated": "2026-12-11T19:05:41",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,7 +42,7 @@
  },
  "playable_now": false,
  "kicker": "OK NOW",
- "headline": "not clean \u2014 until 9p (chilly)",
+ "headline": "not clean \u2014 until 10p (chilly)",
  "wet_note": null,
  "reason": "clean window Sat 1p",
  "ranked": [
@@ -57,14 +57,14 @@
    "bc": "cold"
   },
   {
-   "day": "Tue",
+   "day": "Today",
    "grade": "C",
    "bc": ""
   },
   {
-   "day": "Today",
-   "grade": "D",
-   "bc": "cold"
+   "day": "Tue",
+   "grade": "C",
+   "bc": "rain"
   },
   {
    "day": "Wed",
@@ -75,37 +75,27 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 47,
-   "dew": 32,
+   "temp": 42,
+   "dew": 29,
    "wind": 7
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 1.9,
-   "radar_24h_mm": 3.3
+   "obs_18h_mm": 0.6,
+   "radar_24h_mm": 2.8
   },
   "days": [
    {
     "date": "2026-12-11",
     "label": "Today",
     "sub": "12/11",
-    "grade": "D",
-    "bc": "cold",
-    "score": 0.48,
+    "grade": "C",
+    "bc": "",
+    "score": 0.6,
     "best": "",
-    "why": "cold 9p \u00b7 chilly 5p-8p",
+    "why": "chilly 7p-9p \u00b7 NWS: cold 9p",
     "wet_mm": 0.0,
     "cells": {
-     "17": {
-      "t": 47,
-      "v": 1,
-      "c": "chl"
-     },
-     "18": {
-      "t": 45,
-      "v": 1,
-      "c": "chl"
-     },
      "19": {
       "t": 42,
       "v": 1,
@@ -117,9 +107,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      }
     }
    },
@@ -135,7 +125,7 @@
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 33,
+      "t": 31,
       "v": 0,
       "c": "cold"
      },
@@ -367,11 +357,11 @@
     "label": "Tue",
     "sub": "12/15",
     "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "bc": "rain",
+    "score": 0.514,
     "best": "",
-    "why": "rain 3p-6p \u00b7 chilly 7p-9p",
-    "wet_mm": 0.0,
+    "why": "wet court? 9p \u00b7 rain 3p-8p",
+    "wet_mm": 0.8,
     "cells": {
      "15": {
       "t": 58,
@@ -396,17 +386,17 @@
      "19": {
       "t": 48,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "20": {
       "t": 45,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "21": {
       "t": 43,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "wet"
      }
     }
    },
@@ -481,8 +471,8 @@
    {
     "date": "2026-12-20",
     "d": "Su",
-    "g": "D",
-    "bc": "cold"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2026-12-21",
@@ -493,25 +483,25 @@
    {
     "date": "2026-12-22",
     "d": "Tu",
-    "g": "D",
+    "g": "C",
     "bc": "cold"
    },
    {
     "date": "2026-12-23",
     "d": "We",
-    "g": "D",
-    "bc": "cold"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2026-12-24",
     "d": "Th",
-    "g": "D",
-    "bc": "cold"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2026-12-25",
     "d": "Fr",
-    "g": "F",
+    "g": "D",
     "bc": "gst"
    },
    {
