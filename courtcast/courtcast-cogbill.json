@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-19T10:36:22",
+ "updated": "2026-12-19T10:51:29",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 6p (chilly)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: 11a today",
  "wet_note": null,
- "reason": "clean window Sun 2p",
+ "reason": "chilly \u2014 clean window Sun 2p",
  "ranked": [
   {
    "day": "Tue",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 42,
-   "dew": 25,
+   "temp": 41,
+   "dew": 29,
    "wind": 10
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 0
+   "radar_24h_mm": 0.1
   },
   "days": [
    {
@@ -91,15 +91,15 @@
     "sub": "12/19",
     "grade": "D",
     "bc": "cold",
-    "score": 0.4,
+    "score": 0.35,
     "best": "",
-    "why": "cold 6p-9p \u00b7 chilly 10a-5p \u00b7 NWS: cold 10a",
+    "why": "cold 6p-9p \u00b7 raining now 10a \u00b7 chilly 11a-5p \u00b7 NWS: cold 10a",
     "wet_mm": 0.0,
     "cells": {
      "10": {
-      "t": 42,
-      "v": 1,
-      "c": "chl"
+      "t": 41,
+      "v": 0,
+      "c": "rnow"
      },
      "11": {
       "t": 40,
