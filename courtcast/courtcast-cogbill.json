@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-20T01:09:30",
+ "updated": "2026-12-20T01:39:47",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -63,8 +63,8 @@
   },
   {
    "day": "Fri",
-   "grade": "C",
-   "bc": "cold"
+   "grade": "D",
+   "bc": "gst"
   },
   {
    "day": "Wed",
@@ -389,11 +389,11 @@
     "date": "2026-12-25",
     "label": "Fri",
     "sub": "12/25",
-    "grade": "C",
-    "bc": "cold",
-    "score": 0.55,
+    "grade": "D",
+    "bc": "gst",
+    "score": 0.35,
     "best": "",
-    "why": "cold 9p \u00b7 rain 8a-12p \u00b7 chilly 5p-8p \u00b7 NWS: cold 7p-8p",
+    "why": "gusts (28 mph) 10a-12p, 3p \u00b7 cold 9p \u00b7 chilly 5p-8p \u00b7 NWS: cold 7p-8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -408,23 +408,23 @@
      },
      "10": {
       "t": 44,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "gst"
      },
      "11": {
       "t": 45,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "gst"
      },
      "12": {
       "t": 46,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "gst"
      },
      "15": {
       "t": 47,
-      "v": 1,
-      "c": "wnd"
+      "v": 0,
+      "c": "gst"
      },
      "16": {
       "t": 46,
