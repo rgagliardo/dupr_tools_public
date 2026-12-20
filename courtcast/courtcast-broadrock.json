@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-20T13:48:43",
+ "updated": "2026-12-20T14:04:12",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (chilly)",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 5p",
  "wet_note": null,
- "reason": "clean window 2p today",
+ "reason": "then chilly",
  "ranked": [
   {
    "day": "Tue",
@@ -58,7 +58,7 @@
   },
   {
    "day": "Today",
-   "grade": "C",
+   "grade": "B",
    "bc": ""
   },
   {
@@ -75,7 +75,7 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 49,
+   "temp": 50,
    "dew": 26,
    "wind": 9
   },
@@ -89,18 +89,13 @@
     "date": "2026-12-20",
     "label": "Today",
     "sub": "12/20",
-    "grade": "C",
+    "grade": "B",
     "bc": "",
-    "score": 0.733,
+    "score": 0.75,
     "best": "2p-4p",
-    "why": "chilly 1p, 5p-9p",
+    "why": "chilly 5p-9p",
     "wet_mm": 0.0,
     "cells": {
-     "13": {
-      "t": 49,
-      "v": 1,
-      "c": "chl"
-     },
      "14": {
       "t": 50,
       "v": 2,
