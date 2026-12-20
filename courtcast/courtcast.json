@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-20T18:06:58",
+ "updated": "2026-12-20T18:37:18",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,15 +44,15 @@
  "kicker": "OK NOW",
  "headline": "not clean \u2014 until 10p (chilly)",
  "wet_note": null,
- "reason": "clean window Mon 10a",
+ "reason": "clean window Mon 11a",
  "ranked": [
   {
-   "day": "Mon",
+   "day": "Tue",
    "grade": "B",
    "bc": ""
   },
   {
-   "day": "Tue",
+   "day": "Mon",
    "grade": "B",
    "bc": ""
   },
@@ -124,9 +124,9 @@
     "sub": "12/21",
     "grade": "B",
     "bc": "",
-    "score": 0.833,
+    "score": 0.8,
     "best": "3p-6p",
-    "why": "chilly 8a-9a, 7p-9p",
+    "why": "chilly 8a-10a, 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -140,9 +140,9 @@
       "c": "chl"
      },
      "10": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 48,
+      "v": 1,
+      "c": "chl"
      },
      "11": {
       "t": 52,
@@ -248,7 +248,7 @@
     "score": 0.0,
     "best": "",
     "why": "rain 3p-9p",
-    "wet_mm": 0.9,
+    "wet_mm": 0.0,
     "cells": {
      "15": {
       "t": 66,
@@ -293,15 +293,15 @@
     "sub": "12/24",
     "grade": "D",
     "bc": "rain",
-    "score": 0.429,
+    "score": 0.343,
     "best": "",
-    "why": "rain 8p-9p \u00b7 rain 3p-7p \u00b7 NWS: rain 7p",
-    "wet_mm": 0.0,
+    "why": "rain 8p-9p \u00b7 wet court? 3p \u00b7 rain 4p-7p \u00b7 NWS: rain 7p",
+    "wet_mm": 0.4,
     "cells": {
      "15": {
       "t": 65,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "16": {
       "t": 63,
@@ -319,7 +319,7 @@
       "c": "rain"
      },
      "19": {
-      "t": 57,
+      "t": 63,
       "v": 1,
       "c": "rain"
      },
@@ -419,56 +419,56 @@
    {
     "date": "2026-12-27",
     "d": "Su",
-    "g": "F",
+    "g": "D",
     "bc": "gst"
    },
    {
     "date": "2026-12-28",
     "d": "Mo",
-    "g": "F",
-    "bc": "cold"
+    "g": "D",
+    "bc": "gst"
    },
    {
     "date": "2026-12-29",
     "d": "Tu",
-    "g": "F",
-    "bc": "cold"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2026-12-30",
     "d": "We",
-    "g": "D",
-    "bc": "cold"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2026-12-31",
     "d": "Th",
-    "g": "D",
-    "bc": "cold"
+    "g": "F",
+    "bc": "rain"
    },
    {
     "date": "2027-01-01",
     "d": "Fr",
-    "g": "D",
-    "bc": "cold"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-02",
     "d": "Sa",
-    "g": "C",
-    "bc": "cold"
+    "g": "B",
+    "bc": "rain"
    },
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "C",
-    "bc": "cold"
+    "g": "A",
+    "bc": ""
    },
    {
     "date": "2027-01-04",
     "d": "Mo",
     "g": "B",
-    "bc": "cold"
+    "bc": ""
    }
   ]
  },
