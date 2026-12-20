@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-20T13:33:34",
+ "updated": "2026-12-20T13:48:45",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -68,7 +68,7 @@
   },
   {
    "day": "Fri",
-   "grade": "F",
+   "grade": "D",
    "bc": "gst"
   }
  ],
@@ -364,11 +364,11 @@
     "date": "2026-12-25",
     "label": "Fri",
     "sub": "12/25",
-    "grade": "F",
+    "grade": "D",
     "bc": "gst",
-    "score": 0.2,
+    "score": 0.25,
     "best": "",
-    "why": "gusts (29 mph) 9a-12p, 3p \u00b7 cold 8a, 8p-9p \u00b7 wind (14 mph) 4p-5p",
+    "why": "gusts (29 mph) 9a-12p \u00b7 cold 8a, 8p-9p \u00b7 wind (15 mph) 3p-5p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -398,8 +398,8 @@
      },
      "15": {
       "t": 48,
-      "v": 0,
-      "c": "gst"
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
       "t": 47,
@@ -492,7 +492,7 @@
    {
     "date": "2027-01-04",
     "d": "Mo",
-    "g": "C",
+    "g": "B",
     "bc": ""
    }
   ]
