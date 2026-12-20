@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-19T20:42:00",
+ "updated": "2026-12-19T21:12:13",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -54,7 +54,7 @@
   {
    "day": "Mon",
    "grade": "B",
-   "bc": ""
+   "bc": "cold"
   },
   {
    "day": "Sun",
@@ -75,7 +75,7 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 36,
+   "temp": 34,
    "dew": 23,
    "wind": 2
   },
@@ -93,14 +93,9 @@
     "bc": "cold",
     "score": 0.0,
     "best": "",
-    "why": "cold 8p-9p",
+    "why": "cold 9p",
     "wet_mm": 0.0,
     "cells": {
-     "20": {
-      "t": 36,
-      "v": 0,
-      "c": "cold"
-     },
      "21": {
       "t": 34,
       "v": 0,
@@ -196,16 +191,16 @@
     "label": "Mon",
     "sub": "12/21",
     "grade": "B",
-    "bc": "",
-    "score": 0.867,
-    "best": "3p-7p",
-    "why": "chilly 8a-9a, 8p-9p \u00b7 NWS: cold 8a",
+    "bc": "cold",
+    "score": 0.783,
+    "best": "3p-6p",
+    "why": "cold 8a \u00b7 chilly 9a, 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 38,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
       "t": 43,
@@ -213,7 +208,7 @@
       "c": "chl"
      },
      "10": {
-      "t": 53,
+      "t": 52,
       "v": 2,
       "c": ""
      },
@@ -248,9 +243,9 @@
       "c": ""
      },
      "19": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 45,
+      "v": 1,
+      "c": "chl"
      },
      "20": {
       "t": 43,
