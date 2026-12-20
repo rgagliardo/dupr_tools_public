@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-20T12:32:20",
+ "updated": "2026-12-20T12:47:46",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -64,11 +64,11 @@
   {
    "day": "Thu",
    "grade": "C",
-   "bc": "rain"
+   "bc": ""
   },
   {
    "day": "Fri",
-   "grade": "D",
+   "grade": "F",
    "bc": "gst"
   }
  ],
@@ -322,10 +322,10 @@
     "label": "Thu",
     "sub": "12/24",
     "grade": "C",
-    "bc": "rain",
-    "score": 0.514,
+    "bc": "",
+    "score": 0.6,
     "best": "",
-    "why": "rain 7p \u00b7 rain 3p-6p, 8p-9p \u00b7 NWS: rain 8p-9p",
+    "why": "rain 3p-9p \u00b7 NWS: rain 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -349,8 +349,8 @@
       "c": "rain"
      },
      "19": {
-      "t": 55,
-      "v": 0,
+      "t": 57,
+      "v": 1,
       "c": "rain"
      },
      "20": {
@@ -369,11 +369,11 @@
     "date": "2026-12-25",
     "label": "Fri",
     "sub": "12/25",
-    "grade": "D",
+    "grade": "F",
     "bc": "gst",
-    "score": 0.25,
+    "score": 0.2,
     "best": "",
-    "why": "gusts (30 mph) 9a-12p \u00b7 cold 8a, 8p-9p \u00b7 wind (14 mph) 3p-5p \u00b7 NWS: gusts 3p",
+    "why": "gusts (30 mph) 9a-12p, 3p \u00b7 cold 8a, 8p-9p \u00b7 wind (14 mph) 4p-5p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -402,9 +402,9 @@
       "c": "gst"
      },
      "15": {
-      "t": 45,
-      "v": 1,
-      "c": "wnd"
+      "t": 47,
+      "v": 0,
+      "c": "gst"
      },
      "16": {
       "t": 46,
@@ -456,7 +456,7 @@
     "date": "2026-12-28",
     "d": "Mo",
     "g": "F",
-    "bc": "gst"
+    "bc": "cold"
    },
    {
     "date": "2026-12-29",
@@ -497,8 +497,8 @@
    {
     "date": "2027-01-04",
     "d": "Mo",
-    "g": "F",
-    "bc": "gst"
+    "g": "C",
+    "bc": "cold"
    }
   ]
  },

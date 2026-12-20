@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-20T12:32:34",
+ "updated": "2026-12-20T12:47:46",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -68,7 +68,7 @@
   },
   {
    "day": "Fri",
-   "grade": "D",
+   "grade": "F",
    "bc": "cold"
   }
  ],
@@ -369,11 +369,11 @@
     "date": "2026-12-25",
     "label": "Fri",
     "sub": "12/25",
-    "grade": "D",
+    "grade": "F",
     "bc": "cold",
-    "score": 0.25,
+    "score": 0.2,
     "best": "",
-    "why": "cold 8a-9a, 8p-9p \u00b7 gusts (28 mph) 10a-12p \u00b7 wind (15 mph) 3p-5p \u00b7 NWS: cold 7p",
+    "why": "cold 8a-9a, 7p-9p \u00b7 gusts (28 mph) 10a-12p \u00b7 wind (15 mph) 3p-5p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -422,9 +422,9 @@
       "c": "chl"
      },
      "19": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "20": {
       "t": 38,
@@ -450,13 +450,13 @@
     "date": "2026-12-27",
     "d": "Su",
     "g": "F",
-    "bc": "gst"
+    "bc": "rain"
    },
    {
     "date": "2026-12-28",
     "d": "Mo",
     "g": "F",
-    "bc": "gst"
+    "bc": "cold"
    },
    {
     "date": "2026-12-29",
@@ -498,7 +498,7 @@
     "date": "2027-01-04",
     "d": "Mo",
     "g": "C",
-    "bc": "gst"
+    "bc": ""
    }
   ]
  },
