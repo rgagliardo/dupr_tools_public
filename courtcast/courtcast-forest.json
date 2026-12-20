@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-20T10:14:24",
+ "updated": "2026-12-20T11:14:52",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next OK window: 11a today",
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 10p (chilly)",
  "wet_note": null,
- "reason": "chilly \u2014 clean window 2p today",
+ "reason": "clean window 2p today",
  "ranked": [
   {
    "day": "Tue",
@@ -64,7 +64,7 @@
   {
    "day": "Today",
    "grade": "C",
-   "bc": "cold"
+   "bc": ""
   },
   {
    "day": "Fri",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 38,
+   "temp": 42,
    "dew": 23,
-   "wind": 7
+   "wind": 8
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 0.5
+   "radar_24h_mm": 0.4
   },
   "days": [
    {
@@ -90,17 +90,12 @@
     "label": "Today",
     "sub": "12/20",
     "grade": "C",
-    "bc": "cold",
-    "score": 0.65,
+    "bc": "",
+    "score": 0.709,
     "best": "2p-4p",
-    "why": "cold 10a \u00b7 chilly 11a-1p, 5p-9p",
+    "why": "chilly 11a-1p, 5p-9p",
     "wet_mm": 0.0,
     "cells": {
-     "10": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
-     },
      "11": {
       "t": 42,
       "v": 1,
