@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-20T06:27:21",
+ "updated": "2026-12-20T06:57:37",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -69,7 +69,7 @@
   {
    "day": "Fri",
    "grade": "D",
-   "bc": "gst"
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -390,10 +390,10 @@
     "label": "Fri",
     "sub": "12/25",
     "grade": "D",
-    "bc": "gst",
+    "bc": "cold",
     "score": 0.25,
     "best": "",
-    "why": "gusts (29 mph) 10a-12p, 3p \u00b7 cold 8a-9a, 9p \u00b7 chilly 6p-8p \u00b7 NWS: cold 7p-8p",
+    "why": "cold 8a-9a, 8p-9p \u00b7 gusts (29 mph) 10a-12p \u00b7 chilly 3p, 6p-7p \u00b7 NWS: gusts 3p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -422,9 +422,9 @@
       "c": "gst"
      },
      "15": {
-      "t": 47,
-      "v": 0,
-      "c": "gst"
+      "t": 46,
+      "v": 1,
+      "c": "chl"
      },
      "16": {
       "t": 46,
@@ -447,9 +447,9 @@
       "c": "chl"
      },
      "20": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 38,
+      "v": 0,
+      "c": "cold"
      },
      "21": {
       "t": 37,
@@ -470,19 +470,19 @@
     "date": "2026-12-27",
     "d": "Su",
     "g": "F",
-    "bc": "cold"
+    "bc": "gst"
    },
    {
     "date": "2026-12-28",
     "d": "Mo",
-    "g": "D",
-    "bc": "cold"
+    "g": "F",
+    "bc": "gst"
    },
    {
     "date": "2026-12-29",
     "d": "Tu",
-    "g": "D",
-    "bc": "gst"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2026-12-30",
@@ -493,14 +493,14 @@
    {
     "date": "2026-12-31",
     "d": "Th",
-    "g": "F",
-    "bc": "gst"
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2027-01-01",
     "d": "Fr",
     "g": "D",
-    "bc": "gst"
+    "bc": "cold"
    },
    {
     "date": "2027-01-02",
@@ -517,8 +517,8 @@
    {
     "date": "2027-01-04",
     "d": "Mo",
-    "g": "B",
-    "bc": "cold"
+    "g": "C",
+    "bc": "gst"
    }
   ]
  },
