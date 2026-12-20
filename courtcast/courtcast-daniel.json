@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-19T23:53:54",
+ "updated": "2026-12-20T00:09:00",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Sun 11a",
+ "headline": "Next OK window: 11a today",
  "wet_note": null,
- "reason": "chilly \u2014 clean window Sun 2p",
+ "reason": "chilly \u2014 clean window 2p today",
  "ranked": [
   {
    "day": "Tue",
@@ -57,18 +57,18 @@
    "bc": "cold"
   },
   {
-   "day": "Sun",
+   "day": "Today",
+   "grade": "C",
+   "bc": "cold"
+  },
+  {
+   "day": "Fri",
    "grade": "C",
    "bc": "cold"
   },
   {
    "day": "Thu",
    "grade": "D",
-   "bc": "rain"
-  },
-  {
-   "day": "Wed",
-   "grade": "F",
    "bc": "rain"
   }
  ],
@@ -77,7 +77,7 @@
   "now": {
    "temp": 28,
    "dew": 23,
-   "wind": 2
+   "wind": 1
   },
   "court": {
    "wet_mm": 0.0,
@@ -87,7 +87,7 @@
   "days": [
    {
     "date": "2026-12-20",
-    "label": "Sun",
+    "label": "Today",
     "sub": "12/20",
     "grade": "C",
     "bc": "cold",
@@ -384,15 +384,82 @@
       "c": "rain"
      }
     }
+   },
+   {
+    "date": "2026-12-25",
+    "label": "Fri",
+    "sub": "12/25",
+    "grade": "C",
+    "bc": "cold",
+    "score": 0.5,
+    "best": "",
+    "why": "cold 8p-9p \u00b7 rain 8a-12p \u00b7 chilly 4p-7p \u00b7 NWS: cold 7p",
+    "wet_mm": 0.0,
+    "cells": {
+     "8": {
+      "t": 42,
+      "v": 1,
+      "c": "rain"
+     },
+     "9": {
+      "t": 43,
+      "v": 1,
+      "c": "rain"
+     },
+     "10": {
+      "t": 44,
+      "v": 1,
+      "c": "rain"
+     },
+     "11": {
+      "t": 45,
+      "v": 1,
+      "c": "rain"
+     },
+     "12": {
+      "t": 46,
+      "v": 1,
+      "c": "rain"
+     },
+     "15": {
+      "t": 47,
+      "v": 1,
+      "c": "wnd"
+     },
+     "16": {
+      "t": 46,
+      "v": 1,
+      "c": "chl"
+     },
+     "17": {
+      "t": 44,
+      "v": 1,
+      "c": "chl"
+     },
+     "18": {
+      "t": 42,
+      "v": 1,
+      "c": "chl"
+     },
+     "19": {
+      "t": 42,
+      "v": 1,
+      "c": "chl"
+     },
+     "20": {
+      "t": 37,
+      "v": 0,
+      "c": "cold"
+     },
+     "21": {
+      "t": 35,
+      "v": 0,
+      "c": "cold"
+     }
+    }
    }
   ],
   "outlook": [
-   {
-    "date": "2026-12-25",
-    "d": "Fr",
-    "g": "C",
-    "bc": "cold"
-   },
    {
     "date": "2026-12-26",
     "d": "Sa",
@@ -445,6 +512,12 @@
     "date": "2027-01-03",
     "d": "Su",
     "g": "B",
+    "bc": ""
+   },
+   {
+    "date": "2027-01-04",
+    "d": "Mo",
+    "g": "A",
     "bc": ""
    }
   ]
