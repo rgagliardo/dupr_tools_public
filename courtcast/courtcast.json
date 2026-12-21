@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-20T21:39:40",
+ "updated": "2026-12-20T22:09:55",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (chilly)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: Mon 9a",
  "wet_note": null,
- "reason": "clean window Mon 10a",
+ "reason": "chilly \u2014 clean window Mon 10a",
  "ranked": [
   {
    "day": "Tue",
@@ -57,11 +57,6 @@
    "bc": "cold"
   },
   {
-   "day": "Today",
-   "grade": "C",
-   "bc": ""
-  },
-  {
    "day": "Thu",
    "grade": "D",
    "bc": "rain"
@@ -70,14 +65,19 @@
    "day": "Fri",
    "grade": "F",
    "bc": "gst"
+  },
+  {
+   "day": "Wed",
+   "grade": "F",
+   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 40,
-   "dew": 28,
-   "wind": 7
+   "temp": 41,
+   "dew": 29,
+   "wind": 8
   },
   "court": {
    "wet_mm": 0.0,
@@ -85,24 +85,6 @@
    "radar_24h_mm": 0
   },
   "days": [
-   {
-    "date": "2026-12-20",
-    "label": "Today",
-    "sub": "12/20",
-    "grade": "C",
-    "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "chilly 9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "21": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
-     }
-    }
-   },
    {
     "date": "2026-12-21",
     "label": "Mon",
