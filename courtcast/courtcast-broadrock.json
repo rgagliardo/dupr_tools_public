@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-21T06:29:34",
+ "updated": "2026-12-21T06:44:41",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -67,7 +67,7 @@
    "bc": "cold"
   },
   {
-   "day": "Thu",
+   "day": "Wed",
    "grade": "F",
    "bc": "rain"
   }
@@ -107,7 +107,7 @@
       "c": "chl"
      },
      "10": {
-      "t": 52,
+      "t": 51,
       "v": 2,
       "c": ""
      },
@@ -260,15 +260,15 @@
     "sub": "12/24",
     "grade": "F",
     "bc": "rain",
-    "score": 0.086,
+    "score": 0.0,
     "best": "",
-    "why": "wet court? 4p-6p \u00b7 rain 7p-9p \u00b7 rain 3p",
+    "why": "wet court? 3p-6p \u00b7 rain 7p-9p",
     "wet_mm": 1.1,
     "cells": {
      "15": {
       "t": 67,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "16": {
       "t": 66,
@@ -381,9 +381,9 @@
     "sub": "12/26",
     "grade": "C",
     "bc": "cold",
-    "score": 0.629,
-    "best": "1p-4p",
-    "why": "cold 8a-9a \u00b7 chilly 10a-12p, 5p-9p \u00b7 NWS: cold 9p",
+    "score": 0.7,
+    "best": "12p-4p",
+    "why": "cold 8a \u00b7 chilly 9a-11a, 5p-9p \u00b7 NWS: cold 9a, 9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -392,9 +392,9 @@
       "c": "cold"
      },
      "9": {
-      "t": 36,
-      "v": 0,
-      "c": "cold"
+      "t": 41,
+      "v": 1,
+      "c": "chl"
      },
      "10": {
       "t": 41,
@@ -407,9 +407,9 @@
       "c": "chl"
      },
      "12": {
-      "t": 48,
-      "v": 1,
-      "c": "chl"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "13": {
       "t": 50,
@@ -469,7 +469,7 @@
    {
     "date": "2026-12-28",
     "d": "Mo",
-    "g": "D",
+    "g": "C",
     "bc": "gst"
    },
    {
@@ -481,14 +481,14 @@
    {
     "date": "2026-12-30",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2026-12-31",
     "d": "Th",
-    "g": "D",
-    "bc": "rain"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-01",
@@ -499,7 +499,7 @@
    {
     "date": "2027-01-02",
     "d": "Sa",
-    "g": "C",
+    "g": "D",
     "bc": "gst"
    },
    {
@@ -511,14 +511,14 @@
    {
     "date": "2027-01-04",
     "d": "Mo",
-    "g": "F",
-    "bc": "cold"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-05",
     "d": "Tu",
-    "g": "C",
-    "bc": "cold"
+    "g": "B",
+    "bc": ""
    }
   ]
  },
