@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T09:47:18",
-  "next_scan_at": "2026-12-21T10:17:18",
+  "generated_at": "2026-12-21T09:54:48",
+  "next_scan_at": "2026-12-21T10:24:48",
   "stats": {
     "total": 1340,
-    "full_count": 158
+    "full_count": 157
   },
   "sessions": [
     {
@@ -16,8 +16,8 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 48,
-      "count": 45,
-      "pct": 94,
+      "count": 46,
+      "pct": 96,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -68,7 +68,8 @@
         "Sam M.",
         "Brendon C.",
         "Jessica B.",
-        "Adam S."
+        "Adam S.",
+        "Pete H."
       ],
       "min_dupr": null,
       "gate_type": null,
@@ -134,7 +135,7 @@
           "departed_at": "2026-12-20T14:00:26"
         }
       ],
-      "last_snap_ts": "2026-12-21T09:47:06",
+      "last_snap_ts": "2026-12-21T09:54:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -183,7 +184,8 @@
         null,
         "2dnTdTmDGxQCNMdDFtKrzJKHy5k1",
         "ghVZYbeJsDUaERhKMvcWPxM4aJp2",
-        null
+        null,
+        "EFxuuoSW0SapX84hg7kvLzb3gaz1"
       ],
       "ratings_by_uid": {
         "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1": "4",
@@ -211,15 +213,16 @@
         "Zujh5Ni5kdbxruSpVOVdIAC5mF33": "3.87",
         "vlBHUN89tcdnAUmDwDFXT7LILuR2": "3.41",
         "MoESwfswXzVJbMYky0LhMzEFm0u1": "3.24",
-        "ghVZYbeJsDUaERhKMvcWPxM4aJp2": "3.86"
+        "ghVZYbeJsDUaERhKMvcWPxM4aJp2": "3.86",
+        "EFxuuoSW0SapX84hg7kvLzb3gaz1": "3.91"
       },
       "skill": {
-        "med": "3.930",
-        "med_val": 3.93,
+        "med": "3.920",
+        "med_val": 3.92,
         "lo": "2.460",
         "hi": "4.590",
-        "rated": 27,
-        "total": 45,
+        "rated": 28,
+        "total": 46,
         "tier": "SKILLED"
       }
     },
@@ -233,9 +236,9 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 12,
-      "pct": 100,
-      "is_full": true,
+      "count": 11,
+      "pct": 92,
+      "is_full": false,
       "is_takeover": false,
       "watched": false,
       "was_ever_full": true,
@@ -245,7 +248,6 @@
         "Chris B.",
         "Lee W.",
         "CHARLIE S.",
-        "Steve Y.",
         "David M.",
         "Brooke H.",
         "Errin M.",
@@ -256,6 +258,11 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [
+        {
+          "name": "Steve Yim",
+          "uid": "ZZUxCExkD1YcBv382D2ZkdGrxCN2",
+          "departed_at": "2026-12-21T09:54:39"
+        },
         {
           "name": "Andrew Wu",
           "uid": "rHIkSVkC31h9jld7YAkr7RxRhDU2",
@@ -272,7 +279,7 @@
           "departed_at": "2026-12-20T21:22:46"
         }
       ],
-      "last_snap_ts": "2026-12-21T09:47:06",
+      "last_snap_ts": "2026-12-21T09:54:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -296,7 +303,6 @@
         "axl4jDS4z5e6JTlh4VjtmlHw0BJ2",
         "tmcMNkRVx8QAHWnoCeDm1gvcB7X2",
         "3Y9umdk4pBdu6Nv2ztVXawb1Mp12",
-        "ZZUxCExkD1YcBv382D2ZkdGrxCN2",
         null,
         "gC81u0FQaYgkObdzXAbrrDPKXVn2",
         "7W0wDATzm2YiJzZgWSnPLkROMIr2",
@@ -308,18 +314,17 @@
         "axl4jDS4z5e6JTlh4VjtmlHw0BJ2": "3.58",
         "tmcMNkRVx8QAHWnoCeDm1gvcB7X2": "4.09",
         "3Y9umdk4pBdu6Nv2ztVXawb1Mp12": "3.9",
-        "ZZUxCExkD1YcBv382D2ZkdGrxCN2": "3.96",
         "gC81u0FQaYgkObdzXAbrrDPKXVn2": "3.99",
         "7W0wDATzm2YiJzZgWSnPLkROMIr2": "4.02",
         "ZvlekAOpcXf0S3CEset6KzpeEt13": "3.74"
       },
       "skill": {
-        "med": "3.986",
-        "med_val": 3.986,
+        "med": "3.998",
+        "med_val": 3.998,
         "lo": "3.580",
         "hi": "4.100",
-        "rated": 9,
-        "total": 11,
+        "rated": 8,
+        "total": 10,
         "tier": "SKILLED"
       }
     },
@@ -344,7 +349,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:07",
+      "last_snap_ts": "2026-12-21T09:54:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -373,7 +378,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:07",
+      "last_snap_ts": "2026-12-21T09:54:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -402,7 +407,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:07",
+      "last_snap_ts": "2026-12-21T09:54:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -461,7 +466,7 @@
           "departed_at": "2026-12-20T21:46:06"
         }
       ],
-      "last_snap_ts": "2026-12-21T09:47:08",
+      "last_snap_ts": "2026-12-21T09:54:40",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -572,7 +577,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:08",
+      "last_snap_ts": "2026-12-21T09:54:41",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -641,7 +646,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:08",
+      "last_snap_ts": "2026-12-21T09:54:41",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -750,7 +755,7 @@
           "departed_at": "2026-12-20T12:57:52"
         }
       ],
-      "last_snap_ts": "2026-12-21T09:47:09",
+      "last_snap_ts": "2026-12-21T09:54:41",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -868,7 +873,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:09",
+      "last_snap_ts": "2026-12-21T09:54:41",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -929,7 +934,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:09",
+      "last_snap_ts": "2026-12-21T09:54:41",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -958,7 +963,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:10",
+      "last_snap_ts": "2026-12-21T09:54:42",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -976,8 +981,8 @@
       "end_display": "8:00 PM",
       "status": "upcoming",
       "capacity": 24,
-      "count": 14,
-      "pct": 58,
+      "count": 15,
+      "pct": 62,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -997,12 +1002,12 @@
         "Bikram S.",
         "James S.",
         "Jessica B.",
-        "+1 player"
+        "+2 players"
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:10",
+      "last_snap_ts": "2026-12-21T09:54:42",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1011,6 +1016,13 @@
           "name": null,
           "full_name": null,
           "rating": "3.69",
+          "joined": null
+        },
+        {
+          "uid": null,
+          "name": null,
+          "full_name": null,
+          "rating": "3.94",
           "joined": null
         }
       ],
@@ -1039,8 +1051,8 @@
         "ghVZYbeJsDUaERhKMvcWPxM4aJp2": "3.86"
       },
       "skill": {
-        "med": "3.615",
-        "med_val": 3.615,
+        "med": "3.700",
+        "med_val": 3.7,
         "lo": "3.100",
         "hi": "4.180",
         "rated": 8,
@@ -1074,7 +1086,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:10",
+      "last_snap_ts": "2026-12-21T09:54:42",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1136,7 +1148,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:11",
+      "last_snap_ts": "2026-12-21T09:54:42",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1193,7 +1205,7 @@
           "departed_at": "2026-12-20T12:57:55"
         }
       ],
-      "last_snap_ts": "2026-12-21T09:47:13",
+      "last_snap_ts": "2026-12-21T09:54:44",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1311,7 +1323,7 @@
           "departed_at": "2026-12-20T21:53:55"
         }
       ],
-      "last_snap_ts": "2026-12-21T09:47:13",
+      "last_snap_ts": "2026-12-21T09:54:44",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1424,7 +1436,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:14",
+      "last_snap_ts": "2026-12-21T09:54:44",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1453,7 +1465,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:14",
+      "last_snap_ts": "2026-12-21T09:54:45",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1482,7 +1494,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:14",
+      "last_snap_ts": "2026-12-21T09:54:45",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1500,8 +1512,8 @@
       "end_display": "8:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 10,
-      "pct": 83,
+      "count": 11,
+      "pct": 92,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -1517,12 +1529,13 @@
         "Pete W.",
         "Robert G.",
         "Bart Z.",
-        "Rick S."
+        "Rick S.",
+        "Avin E."
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:14",
+      "last_snap_ts": "2026-12-21T09:54:45",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1536,7 +1549,8 @@
         "nCEHRPI4RLgsh4qg7fPDvUlz0rk2",
         "TbToCiVsjCeyw05bh3Q8DR4xvM53",
         "1CwyNQkJ18dw5Pqt7EIUolLW0dz1",
-        "Ulc4dVuSucN5vdsVdoQV7Djh16G3"
+        "Ulc4dVuSucN5vdsVdoQV7Djh16G3",
+        null
       ],
       "ratings_by_uid": {
         "LaYUmCKnTiWYAIA8qpCpaRsHCha2": "3.1",
@@ -1549,12 +1563,12 @@
         "Ulc4dVuSucN5vdsVdoQV7Djh16G3": "3.25"
       },
       "skill": {
-        "med": "3.344",
-        "med_val": 3.3449999999999998,
+        "med": "3.440",
+        "med_val": 3.44,
         "lo": "2.460",
         "hi": "3.990",
-        "rated": 8,
-        "total": 10,
+        "rated": 9,
+        "total": 11,
         "tier": "RISING"
       }
     },
@@ -1585,7 +1599,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:15",
+      "last_snap_ts": "2026-12-21T09:54:45",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1644,7 +1658,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:15",
+      "last_snap_ts": "2026-12-21T09:54:46",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1680,7 +1694,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:15",
+      "last_snap_ts": "2026-12-21T09:54:46",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1720,7 +1734,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:11",
+      "last_snap_ts": "2026-12-21T09:54:43",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1761,7 +1775,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:11",
+      "last_snap_ts": "2026-12-21T09:54:43",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1792,7 +1806,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:12",
+      "last_snap_ts": "2026-12-21T09:54:43",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1829,7 +1843,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:12",
+      "last_snap_ts": "2026-12-21T09:54:43",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1860,7 +1874,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:12",
+      "last_snap_ts": "2026-12-21T09:54:44",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1897,7 +1911,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:13",
+      "last_snap_ts": "2026-12-21T09:54:44",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1931,7 +1945,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-21T09:47:06",
+      "last_snap_ts": "2026-12-21T09:54:39",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -91002,6 +91016,43 @@
   ],
   "activity": [
     {
+      "ts": "2026-12-21T09:54:42",
+      "type": "join",
+      "name": "\ud83d\udc64 Guest Player",
+      "title": "4.0 Open Play",
+      "start": "TUE DEC 22  6:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a27081-7965-733e-928c-122590cd0e27",
+      "guest": true
+    },
+    {
+      "ts": "2026-12-21T09:54:39",
+      "type": "join",
+      "name": "Pete Harwood",
+      "title": "4.0 Open Play",
+      "start": "MON DEC 21  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a251a7-19ea-7eef-bb19-edc8e99232f9",
+      "uid": "EFxuuoSW0SapX84hg7kvLzb3gaz1",
+      "rating": "3.91"
+    },
+    {
+      "ts": "2026-12-21T09:54:39",
+      "type": "freed",
+      "name": "11/12",
+      "title": "DUPR 4.0 Open Play",
+      "start": "MON DEC 21  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a25180-f0ca-7eef-bae2-9fc2c0750307"
+    },
+    {
+      "ts": "2026-12-21T09:54:39",
+      "type": "cancel",
+      "name": "Steve Yim",
+      "title": "DUPR 4.0 Open Play",
+      "start": "MON DEC 21  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a25180-f0ca-7eef-bae2-9fc2c0750307",
+      "uid": "ZZUxCExkD1YcBv382D2ZkdGrxCN2",
+      "rating": "3.96"
+    },
+    {
       "ts": "2026-12-21T09:47:06",
       "type": "cancel",
       "name": "Abbie Kinnebrew",
@@ -110023,16 +110074,6 @@
       "url": "https://ppbrva.podplay.app/community/events/01a1f58b-a89b-7ee4-8791-0fc63efa3352",
       "uid": "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
       "rating": "2.87"
-    },
-    {
-      "ts": "2026-11-21T09:49:31",
-      "type": "join",
-      "name": "CHARLIE SHIFLETT",
-      "title": "DUPR 4.0 Open Play",
-      "start": "TUE NOV 24  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a169ff-cdd3-7009-9fe1-f4fe4772a8ef",
-      "uid": "3Y9umdk4pBdu6Nv2ztVXawb1Mp12",
-      "rating": "3.9"
     }
   ],
   "thieves": [
@@ -111595,16 +111636,16 @@
       "cancels": 57
     },
     {
+      "name": "Steve Yim",
+      "uid": "ZZUxCExkD1YcBv382D2ZkdGrxCN2",
+      "joins": 21,
+      "cancels": 28
+    },
+    {
       "name": "Steve Mercatante",
       "uid": "DTaGNXn1c6Ru8B40WSRyH0oKrht1",
       "joins": 3,
       "cancels": 28
-    },
-    {
-      "name": "Steve Yim",
-      "uid": "ZZUxCExkD1YcBv382D2ZkdGrxCN2",
-      "joins": 21,
-      "cancels": 27
     },
     {
       "name": "Mike Noble",
@@ -111633,7 +111674,7 @@
     {
       "name": "Pete Harwood",
       "uid": "EFxuuoSW0SapX84hg7kvLzb3gaz1",
-      "joins": 8,
+      "joins": 9,
       "cancels": 20
     },
     {
@@ -118710,9 +118751,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a25180-f0ca-7eef-bae2-9fc2c0750307",
           "status": "upcoming",
           "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
         },
         {
           "cloaked": false,
@@ -119463,9 +119504,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a251a7-19ea-7eef-bb19-edc8e99232f9",
           "status": "upcoming",
           "capacity": 48,
-          "count": 45,
+          "count": 46,
           "is_full": false,
-          "spots_left": 3
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -119729,9 +119770,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a251a7-19ea-7eef-bb19-edc8e99232f9",
           "status": "upcoming",
           "capacity": 48,
-          "count": 45,
+          "count": 46,
           "is_full": false,
-          "spots_left": 3
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -120507,9 +120548,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a251a7-19ea-7eef-bb19-edc8e99232f9",
           "status": "upcoming",
           "capacity": 48,
-          "count": 45,
+          "count": 46,
           "is_full": false,
-          "spots_left": 3
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -120778,9 +120819,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a251a7-19ea-7eef-bb19-edc8e99232f9",
           "status": "upcoming",
           "capacity": 48,
-          "count": 45,
+          "count": 46,
           "is_full": false,
-          "spots_left": 3
+          "spots_left": 2
         },
         {
           "cloaked": false,
@@ -135186,9 +135227,9 @@
         }
       ],
       "count": 4,
-      "registered": 45,
+      "registered": 46,
       "capacity": 48,
-      "spots_left": 3,
+      "spots_left": 2,
       "is_full": false,
       "registrants": [
         "Leigh Ann S.",
@@ -135235,7 +135276,8 @@
         "Sam M.",
         "Brendon C.",
         "Jessica B.",
-        "Adam S."
+        "Adam S.",
+        "Pete H."
       ],
       "registrant_ids": [
         null,
@@ -135282,7 +135324,8 @@
         null,
         "2dnTdTmDGxQCNMdDFtKrzJKHy5k1",
         "ghVZYbeJsDUaERhKMvcWPxM4aJp2",
-        null
+        null,
+        "EFxuuoSW0SapX84hg7kvLzb3gaz1"
       ],
       "ratings_by_uid": {
         "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1": "4",
@@ -135310,7 +135353,8 @@
         "Zujh5Ni5kdbxruSpVOVdIAC5mF33": "3.87",
         "vlBHUN89tcdnAUmDwDFXT7LILuR2": "3.41",
         "MoESwfswXzVJbMYky0LhMzEFm0u1": "3.24",
-        "ghVZYbeJsDUaERhKMvcWPxM4aJp2": "3.86"
+        "ghVZYbeJsDUaERhKMvcWPxM4aJp2": "3.86",
+        "EFxuuoSW0SapX84hg7kvLzb3gaz1": "3.91"
       },
       "cloaked_members": [],
       "departed": [
@@ -135376,12 +135420,12 @@
         }
       ],
       "skill": {
-        "med": "3.930",
-        "med_val": 3.93,
+        "med": "3.920",
+        "med_val": 3.92,
         "lo": "2.460",
         "hi": "4.590",
-        "rated": 27,
-        "total": 45,
+        "rated": 28,
+        "total": 46,
         "tier": "SKILLED"
       }
     },
@@ -165797,7 +165841,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a25180-f0ca-7eef-bae2-9fc2c0750307",
       "status": "upcoming",
       "cloaked_count": 2,
-      "total_count": 12,
+      "total_count": 11,
       "capacity": 12,
       "members": [
         {
@@ -165810,6 +165854,31 @@
           "name": "Guest",
           "uid": null,
           "rating": null,
+          "joined_display": ""
+        }
+      ]
+    },
+    {
+      "title": "4.0 Open Play",
+      "start": "TUE DEC 22  6:00 PM",
+      "end": "8:00 PM",
+      "start_iso": "2026-12-22T18:00:00",
+      "url": "https://ppbrva.podplay.app/community/events/01a27081-7965-733e-928c-122590cd0e27",
+      "status": "upcoming",
+      "cloaked_count": 2,
+      "total_count": 15,
+      "capacity": 24,
+      "members": [
+        {
+          "name": "Guest",
+          "uid": null,
+          "rating": "3.69",
+          "joined_display": ""
+        },
+        {
+          "name": "Guest",
+          "uid": null,
+          "rating": "3.94",
           "joined_display": ""
         }
       ]
@@ -165873,25 +165942,6 @@
           "name": "Guest",
           "uid": null,
           "rating": null,
-          "joined_display": ""
-        }
-      ]
-    },
-    {
-      "title": "4.0 Open Play",
-      "start": "TUE DEC 22  6:00 PM",
-      "end": "8:00 PM",
-      "start_iso": "2026-12-22T18:00:00",
-      "url": "https://ppbrva.podplay.app/community/events/01a27081-7965-733e-928c-122590cd0e27",
-      "status": "upcoming",
-      "cloaked_count": 1,
-      "total_count": 14,
-      "capacity": 24,
-      "members": [
-        {
-          "name": "Guest",
-          "uid": null,
-          "rating": "3.69",
           "joined_display": ""
         }
       ]
