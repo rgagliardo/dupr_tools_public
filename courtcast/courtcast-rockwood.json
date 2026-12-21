@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-20T23:40:47",
+ "updated": "2026-12-21T00:11:02",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Mon 9a",
+ "headline": "Next OK window: 9a today",
  "wet_note": null,
- "reason": "chilly \u2014 clean window Mon 10a",
+ "reason": "chilly \u2014 clean window 10a today",
  "ranked": [
   {
    "day": "Tue",
@@ -52,8 +52,13 @@
    "bc": ""
   },
   {
-   "day": "Mon",
+   "day": "Today",
    "grade": "B",
+   "bc": "cold"
+  },
+  {
+   "day": "Sat",
+   "grade": "C",
    "bc": "cold"
   },
   {
@@ -65,19 +70,14 @@
    "day": "Fri",
    "grade": "F",
    "bc": "gst"
-  },
-  {
-   "day": "Wed",
-   "grade": "F",
-   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 40,
-   "dew": 24,
-   "wind": 9
+   "temp": 41,
+   "dew": 23,
+   "wind": 10
   },
   "court": {
    "wet_mm": 0.0,
@@ -87,7 +87,7 @@
   "days": [
    {
     "date": "2026-12-21",
-    "label": "Mon",
+    "label": "Today",
     "sub": "12/21",
     "grade": "B",
     "bc": "cold",
@@ -374,15 +374,92 @@
       "c": "cold"
      }
     }
+   },
+   {
+    "date": "2026-12-26",
+    "label": "Sat",
+    "sub": "12/26",
+    "grade": "C",
+    "bc": "cold",
+    "score": 0.686,
+    "best": "12p-5p",
+    "why": "cold 8a-9a \u00b7 chilly 10a-11a, 6p-9p",
+    "wet_mm": 0.0,
+    "cells": {
+     "8": {
+      "t": 34,
+      "v": 0,
+      "c": "cold"
+     },
+     "9": {
+      "t": 39,
+      "v": 0,
+      "c": "cold"
+     },
+     "10": {
+      "t": 44,
+      "v": 1,
+      "c": "chl"
+     },
+     "11": {
+      "t": 47,
+      "v": 1,
+      "c": "chl"
+     },
+     "12": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "13": {
+      "t": 52,
+      "v": 2,
+      "c": ""
+     },
+     "14": {
+      "t": 53,
+      "v": 2,
+      "c": ""
+     },
+     "15": {
+      "t": 53,
+      "v": 2,
+      "c": ""
+     },
+     "16": {
+      "t": 52,
+      "v": 2,
+      "c": ""
+     },
+     "17": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "18": {
+      "t": 48,
+      "v": 1,
+      "c": "chl"
+     },
+     "19": {
+      "t": 45,
+      "v": 1,
+      "c": "chl"
+     },
+     "20": {
+      "t": 43,
+      "v": 1,
+      "c": "chl"
+     },
+     "21": {
+      "t": 41,
+      "v": 1,
+      "c": "chl"
+     }
+    }
    }
   ],
   "outlook": [
-   {
-    "date": "2026-12-26",
-    "d": "Sa",
-    "g": "C",
-    "bc": "cold"
-   },
    {
     "date": "2026-12-27",
     "d": "Su",
@@ -435,6 +512,12 @@
     "date": "2027-01-04",
     "d": "Mo",
     "g": "B",
+    "bc": ""
+   },
+   {
+    "date": "2027-01-05",
+    "d": "Tu",
+    "g": "A",
     "bc": ""
    }
   ]
