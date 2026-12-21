@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-21T12:57:15",
+ "updated": "2026-12-21T13:21:55",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": true,
- "kicker": "PLAY NOW",
- "headline": "until 1p",
+ "playable_now": false,
+ "kicker": "HOLD UP",
+ "headline": "Next window: 3p today",
  "wet_note": null,
- "reason": "back 3p",
+ "reason": "today grades B, best 3p-6p",
  "ranked": [
   {
    "day": "Today",
@@ -75,8 +75,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 56,
-   "dew": 34,
+   "temp": 59,
+   "dew": 35,
    "wind": 10
   },
   "court": {
@@ -91,16 +91,11 @@
     "sub": "12/21",
     "grade": "B",
     "bc": "",
-    "score": 0.85,
+    "score": 0.829,
     "best": "3p-6p",
     "why": "chilly 7p-9p",
     "wet_mm": 0.0,
     "cells": {
-     "12": {
-      "t": 56,
-      "v": 2,
-      "c": ""
-     },
      "15": {
       "t": 58,
       "v": 2,
