@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-21T17:29:09",
+ "updated": "2026-12-21T18:31:09",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -53,7 +53,7 @@
   },
   {
    "day": "Today",
-   "grade": "B",
+   "grade": "C",
    "bc": ""
   },
   {
@@ -75,8 +75,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 54,
-   "dew": 38,
+   "temp": 50,
+   "dew": 39,
    "wind": 3
   },
   "court": {
@@ -89,18 +89,13 @@
     "date": "2026-12-21",
     "label": "Today",
     "sub": "12/21",
-    "grade": "B",
+    "grade": "C",
     "bc": "",
-    "score": 0.76,
-    "best": "5p-6p",
+    "score": 0.7,
+    "best": "6p",
     "why": "chilly 7p-9p",
     "wet_mm": 0.0,
     "cells": {
-     "17": {
-      "t": 54,
-      "v": 2,
-      "c": ""
-     },
      "18": {
       "t": 50,
       "v": 2,
@@ -180,7 +175,7 @@
     "score": 0.0,
     "best": "",
     "why": "rain 3p-9p",
-    "wet_mm": 0.3,
+    "wet_mm": 0.8,
     "cells": {
      "15": {
       "t": 65,
@@ -228,7 +223,7 @@
     "score": 0.0,
     "best": "",
     "why": "rain 3p-9p",
-    "wet_mm": 1.1,
+    "wet_mm": 1.3,
     "cells": {
      "15": {
       "t": 65,
@@ -441,18 +436,18 @@
     "date": "2026-12-29",
     "d": "Tu",
     "g": "C",
-    "bc": "cold"
+    "bc": ""
    },
    {
     "date": "2026-12-30",
     "d": "We",
-    "g": "F",
+    "g": "D",
     "bc": "cold"
    },
    {
     "date": "2026-12-31",
     "d": "Th",
-    "g": "F",
+    "g": "D",
     "bc": "cold"
    },
    {
@@ -464,26 +459,26 @@
    {
     "date": "2027-01-02",
     "d": "Sa",
-    "g": "D",
+    "g": "F",
     "bc": "cold"
    },
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "C",
-    "bc": "gst"
+    "g": "F",
+    "bc": "cold"
    },
    {
     "date": "2027-01-04",
     "d": "Mo",
-    "g": "A",
-    "bc": ""
+    "g": "F",
+    "bc": "cold"
    },
    {
     "date": "2027-01-05",
     "d": "Tu",
-    "g": "A",
-    "bc": ""
+    "g": "F",
+    "bc": "cold"
    }
   ]
  },
