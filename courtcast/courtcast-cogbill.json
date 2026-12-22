@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-21T23:13:27",
+ "updated": "2026-12-22T00:13:21",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,12 +42,17 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next window: Tue 3p",
+ "headline": "Next window: 3p today",
  "wet_note": null,
- "reason": "Tue grades B, best 3p-6p",
+ "reason": "today grades B, best 3p-6p",
  "ranked": [
   {
-   "day": "Tue",
+   "day": "Today",
+   "grade": "B",
+   "bc": ""
+  },
+  {
+   "day": "Sun",
    "grade": "B",
    "bc": ""
   },
@@ -65,19 +70,14 @@
    "day": "Wed",
    "grade": "F",
    "bc": "rain"
-  },
-  {
-   "day": "Thu",
-   "grade": "F",
-   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
    "temp": 41,
-   "dew": 38,
-   "wind": 2
+   "dew": 37,
+   "wind": 1
   },
   "court": {
    "wet_mm": 0.0,
@@ -87,7 +87,7 @@
   "days": [
    {
     "date": "2026-12-22",
-    "label": "Tue",
+    "label": "Today",
     "sub": "12/22",
     "grade": "B",
     "bc": "",
@@ -384,15 +384,92 @@
       "c": "chl"
      }
     }
+   },
+   {
+    "date": "2026-12-27",
+    "label": "Sun",
+    "sub": "12/27",
+    "grade": "B",
+    "bc": "",
+    "score": 0.829,
+    "best": "11a-6p",
+    "why": "chilly 8a-10a \u00b7 rain 7p-9p \u00b7 NWS: cold 8a",
+    "wet_mm": 0.0,
+    "cells": {
+     "8": {
+      "t": 42,
+      "v": 1,
+      "c": "chl"
+     },
+     "9": {
+      "t": 42,
+      "v": 1,
+      "c": "chl"
+     },
+     "10": {
+      "t": 45,
+      "v": 1,
+      "c": "chl"
+     },
+     "11": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "12": {
+      "t": 54,
+      "v": 2,
+      "c": ""
+     },
+     "13": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "14": {
+      "t": 51,
+      "v": 2,
+      "c": ""
+     },
+     "15": {
+      "t": 51,
+      "v": 2,
+      "c": ""
+     },
+     "16": {
+      "t": 51,
+      "v": 2,
+      "c": ""
+     },
+     "17": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "18": {
+      "t": 51,
+      "v": 2,
+      "c": ""
+     },
+     "19": {
+      "t": 46,
+      "v": 1,
+      "c": "rain"
+     },
+     "20": {
+      "t": 44,
+      "v": 1,
+      "c": "rain"
+     },
+     "21": {
+      "t": 43,
+      "v": 1,
+      "c": "rain"
+     }
+    }
    }
   ],
   "outlook": [
-   {
-    "date": "2026-12-27",
-    "d": "Su",
-    "g": "B",
-    "bc": ""
-   },
    {
     "date": "2026-12-28",
     "d": "Mo",
@@ -446,6 +523,12 @@
     "d": "Tu",
     "g": "D",
     "bc": "cold"
+   },
+   {
+    "date": "2027-01-06",
+    "d": "We",
+    "g": "A",
+    "bc": ""
    }
   ]
  },
