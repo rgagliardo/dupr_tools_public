@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-23T06:18:36",
+ "updated": "2026-12-23T06:33:44",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -52,14 +52,14 @@
    "bc": "cold"
   },
   {
-   "day": "Sun",
-   "grade": "D",
-   "bc": "rain"
-  },
-  {
    "day": "Mon",
    "grade": "D",
    "bc": "gst"
+  },
+  {
+   "day": "Sun",
+   "grade": "D",
+   "bc": "rain"
   },
   {
    "day": "Fri",
@@ -343,10 +343,10 @@
     "sub": "12/27",
     "grade": "D",
     "bc": "rain",
-    "score": 0.329,
-    "best": "12p",
-    "why": "wet court? 3p-6p \u00b7 rain 7p-9p \u00b7 chilly 8a-11a \u00b7 NWS: cold 8a-9a",
-    "wet_mm": 1.1,
+    "score": 0.343,
+    "best": "",
+    "why": "wet court? 1p-2p, 6p \u00b7 rain 7p-9p \u00b7 rain 11a-12p, 3p-5p \u00b7 NWS: cold 8a-9a",
+    "wet_mm": 1.2,
     "cells": {
      "8": {
       "t": 40,
@@ -354,7 +354,7 @@
       "c": "chl"
      },
      "9": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -366,37 +366,37 @@
      "11": {
       "t": 45,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "12": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 48,
+      "v": 1,
+      "c": "rain"
      },
      "13": {
       "t": 50,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "14": {
       "t": 51,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "15": {
       "t": 52,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "16": {
       "t": 51,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "17": {
       "t": 50,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "18": {
       "t": 48,
@@ -426,9 +426,9 @@
     "sub": "12/28",
     "grade": "D",
     "bc": "gst",
-    "score": 0.3,
+    "score": 0.35,
     "best": "",
-    "why": "gusts (32 mph) 8a-12p \u00b7 cold 9p \u00b7 chilly 3p-4p, 7p-8p \u00b7 NWS: gusts 3p-4p",
+    "why": "gusts (32 mph) 8a-12p \u00b7 chilly 3p-4p, 7p-9p \u00b7 wind (15 mph) 5p-6p \u00b7 NWS: gusts 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -457,12 +457,12 @@
       "c": "gst"
      },
      "15": {
-      "t": 47,
+      "t": 48,
       "v": 1,
       "c": "chl"
      },
      "16": {
-      "t": 47,
+      "t": 48,
       "v": 1,
       "c": "chl"
      },
@@ -487,9 +487,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
+      "t": 41,
+      "v": 1,
+      "c": "chl"
      }
     }
    }
@@ -510,13 +510,13 @@
    {
     "date": "2026-12-31",
     "d": "Th",
-    "g": "F",
+    "g": "D",
     "bc": "cold"
    },
    {
     "date": "2027-01-01",
     "d": "Fr",
-    "g": "F",
+    "g": "D",
     "bc": "cold"
    },
    {
@@ -528,7 +528,7 @@
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "D",
+    "g": "C",
     "bc": "cold"
    },
    {
