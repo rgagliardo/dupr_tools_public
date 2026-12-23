@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-23T09:37:18",
+ "updated": "2026-12-23T09:52:30",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,7 +44,7 @@
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
  "wet_note": null,
- "reason": "rain \u2014 clean window Sat 1p",
+ "reason": "rain \u2014 clean window 4p today",
  "ranked": [
   {
    "day": "Sat",
@@ -52,14 +52,14 @@
    "bc": "cold"
   },
   {
-   "day": "Mon",
-   "grade": "D",
-   "bc": "gst"
-  },
-  {
    "day": "Today",
    "grade": "D",
    "bc": "rain"
+  },
+  {
+   "day": "Mon",
+   "grade": "D",
+   "bc": "gst"
   },
   {
    "day": "Sun",
@@ -91,9 +91,9 @@
     "sub": "12/23",
     "grade": "D",
     "bc": "rain",
-    "score": 0.257,
-    "best": "",
-    "why": "rain 6p-9p \u00b7 rain 3p-5p \u00b7 NWS: rain 4p-5p",
+    "score": 0.371,
+    "best": "4p-5p",
+    "why": "rain 6p-9p \u00b7 rain 3p \u00b7 NWS: rain 4p-5p",
     "wet_mm": 0.8,
     "cells": {
      "15": {
@@ -103,13 +103,13 @@
      },
      "16": {
       "t": 65,
-      "v": 1,
-      "c": "rain"
+      "v": 2,
+      "c": ""
      },
      "17": {
       "t": 64,
-      "v": 1,
-      "c": "rain"
+      "v": 2,
+      "c": ""
      },
      "18": {
       "t": 64,
@@ -498,7 +498,7 @@
    {
     "date": "2026-12-29",
     "d": "Tu",
-    "g": "D",
+    "g": "C",
     "bc": "cold"
    },
    {
