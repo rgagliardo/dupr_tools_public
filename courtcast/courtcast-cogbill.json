@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-22T21:10:50",
+ "updated": "2026-12-22T22:11:45",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,20 +41,15 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (chilly)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: Fri 3p",
  "wet_note": null,
- "reason": "clean window Sat 12p",
+ "reason": "wind (14 mph) \u2014 clean window Sat 12p",
  "ranked": [
   {
    "day": "Sat",
    "grade": "C",
    "bc": "cold"
-  },
-  {
-   "day": "Today",
-   "grade": "C",
-   "bc": ""
   },
   {
    "day": "Sun",
@@ -70,14 +65,19 @@
    "day": "Wed",
    "grade": "F",
    "bc": "rain"
+  },
+  {
+   "day": "Thu",
+   "grade": "F",
+   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 46,
-   "dew": 41,
-   "wind": 3
+   "temp": 45,
+   "dew": 42,
+   "wind": 2
   },
   "court": {
    "wet_mm": 0.0,
@@ -85,24 +85,6 @@
    "radar_24h_mm": 0
   },
   "days": [
-   {
-    "date": "2026-12-22",
-    "label": "Today",
-    "sub": "12/22",
-    "grade": "C",
-    "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "chilly 9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "21": {
-      "t": 46,
-      "v": 1,
-      "c": "chl"
-     }
-    }
-   },
    {
     "date": "2026-12-23",
     "label": "Wed",
