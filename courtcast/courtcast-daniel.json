@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-22T19:38:43",
+ "updated": "2026-12-22T19:54:03",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,21 +40,21 @@
    "D": 0.25
   }
  },
- "playable_now": true,
- "kicker": "PLAY NOW",
- "headline": "until 8p",
+ "playable_now": false,
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 10p (chilly)",
  "wet_note": null,
- "reason": "then chilly",
+ "reason": "clean window Sat 1p",
  "ranked": [
-  {
-   "day": "Today",
-   "grade": "C",
-   "bc": ""
-  },
   {
    "day": "Sat",
    "grade": "C",
    "bc": "cold"
+  },
+  {
+   "day": "Today",
+   "grade": "C",
+   "bc": ""
   },
   {
    "day": "Sun",
@@ -75,8 +75,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 50,
-   "dew": 45,
+   "temp": 48,
+   "dew": 40,
    "wind": 3
   },
   "court": {
@@ -91,23 +91,23 @@
     "sub": "12/22",
     "grade": "C",
     "bc": "",
-    "score": 0.733,
-    "best": "7p",
-    "why": "chilly 8p-9p",
+    "score": 0.6,
+    "best": "",
+    "why": "chilly 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "19": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 48,
+      "v": 1,
+      "c": "chl"
      },
      "20": {
-      "t": 49,
+      "t": 47,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 48,
+      "t": 46,
       "v": 1,
       "c": "chl"
      }
@@ -125,7 +125,7 @@
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 68,
+      "t": 66,
       "v": 0,
       "c": "rain"
      },
@@ -135,7 +135,7 @@
       "c": "rain"
      },
      "17": {
-      "t": 66,
+      "t": 65,
       "v": 0,
       "c": "rain"
      },
@@ -215,9 +215,9 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.15,
+    "score": 0.2,
     "best": "",
-    "why": "cold 8a, 6p-9p \u00b7 gusts (26 mph) 9a-12p \u00b7 wind (13 mph) 3p-4p",
+    "why": "cold 8a, 6p \u00b7 gusts (26 mph) 9a-12p \u00b7 wind (13 mph) 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -266,17 +266,17 @@
       "c": "cold"
      },
      "19": {
-      "t": 36,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      },
      "20": {
-      "t": 35,
+      "t": 38,
       "v": 0,
       "c": "cold"
      },
      "21": {
-      "t": 34,
+      "t": 36,
       "v": 0,
       "c": "cold"
      }
@@ -294,22 +294,22 @@
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 32,
+      "t": 34,
       "v": 0,
       "c": "cold"
      },
      "9": {
-      "t": 36,
+      "t": 37,
       "v": 0,
       "c": "cold"
      },
      "10": {
-      "t": 40,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
      "11": {
-      "t": 44,
+      "t": 45,
       "v": 1,
       "c": "chl"
      },
@@ -319,7 +319,7 @@
       "c": "chl"
      },
      "13": {
-      "t": 50,
+      "t": 51,
       "v": 2,
       "c": ""
      },
@@ -334,27 +334,27 @@
       "c": ""
      },
      "16": {
-      "t": 50,
+      "t": 51,
       "v": 2,
       "c": ""
      },
      "17": {
-      "t": 48,
+      "t": 49,
       "v": 1,
       "c": "chl"
      },
      "18": {
-      "t": 45,
+      "t": 47,
       "v": 1,
       "c": "chl"
      },
      "19": {
-      "t": 42,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -402,42 +402,42 @@
       "c": ""
      },
      "13": {
-      "t": 51,
+      "t": 50,
       "v": 1,
       "c": "rain"
      },
      "14": {
-      "t": 52,
+      "t": 51,
       "v": 1,
       "c": "rain"
      },
      "15": {
-      "t": 52,
+      "t": 51,
       "v": 0,
       "c": "wet"
      },
      "16": {
-      "t": 50,
+      "t": 51,
       "v": 0,
       "c": "wet"
      },
      "17": {
-      "t": 49,
+      "t": 50,
       "v": 0,
       "c": "wet"
      },
      "18": {
-      "t": 46,
+      "t": 48,
       "v": 0,
       "c": "wet"
      },
      "19": {
-      "t": 44,
+      "t": 46,
       "v": 0,
       "c": "wet"
      },
      "20": {
-      "t": 43,
+      "t": 44,
       "v": 0,
       "c": "wet"
      },
