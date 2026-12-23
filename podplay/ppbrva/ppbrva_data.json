@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T09:53:24",
-  "next_scan_at": "2026-12-23T10:23:24",
+  "generated_at": "2026-12-23T10:01:22",
+  "next_scan_at": "2026-12-23T10:31:22",
   "stats": {
     "total": 1348,
-    "full_count": 157
+    "full_count": 156
   },
   "sessions": [
     {
@@ -14,7 +14,7 @@
       "end_iso": "2026-12-23T12:00:00",
       "start_display": "WED DEC 23  10:00 AM",
       "end_display": "12:00 PM",
-      "status": "upcoming",
+      "status": "live",
       "capacity": 12,
       "count": 12,
       "pct": 100,
@@ -49,7 +49,7 @@
           "departed_at": "2026-12-23T08:20:20"
         }
       ],
-      "last_snap_ts": "2026-12-23T09:53:15",
+      "last_snap_ts": "2026-12-23T10:00:49",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -113,11 +113,11 @@
       "end_iso": "2026-12-23T12:00:00",
       "start_display": "WED DEC 23  10:00 AM",
       "end_display": "12:00 PM",
-      "status": "upcoming",
+      "status": "live",
       "capacity": 36,
-      "count": 36,
-      "pct": 100,
-      "is_full": true,
+      "count": 35,
+      "pct": 97,
+      "is_full": false,
       "is_takeover": false,
       "watched": false,
       "was_ever_full": true,
@@ -156,7 +156,7 @@
         "Boodie M.",
         "Adonis T.",
         "Janet G.",
-        "+3 players"
+        "+2 players"
       ],
       "min_dupr": null,
       "gate_type": null,
@@ -217,8 +217,15 @@
           "departed_at": "2026-12-22T16:35:57"
         }
       ],
-      "last_snap_ts": "2026-12-23T09:53:16",
-      "thieves": [],
+      "last_snap_ts": "2026-12-23T10:00:49",
+      "thieves": [
+        {
+          "name": "Unsolved Case (cloaked player)",
+          "last_seen_full_ts": "2026-12-23T09:07:16",
+          "first_absent_ts": "2026-12-23T10:00:49",
+          "detection_gap_min": 54
+        }
+      ],
       "big_dogs": [],
       "cloaked_members": [
         {
@@ -226,13 +233,6 @@
           "name": null,
           "full_name": null,
           "rating": "3.55",
-          "joined": null
-        },
-        {
-          "uid": null,
-          "name": null,
-          "full_name": null,
-          "rating": null,
           "joined": null
         },
         {
@@ -335,7 +335,7 @@
           "departed_at": "2026-12-22T10:35:50"
         }
       ],
-      "last_snap_ts": "2026-12-23T09:53:16",
+      "last_snap_ts": "2026-12-23T10:00:50",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -364,7 +364,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:17",
+      "last_snap_ts": "2026-12-23T10:00:50",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -419,7 +419,7 @@
           "departed_at": "2026-12-22T17:15:00"
         }
       ],
-      "last_snap_ts": "2026-12-23T09:53:17",
+      "last_snap_ts": "2026-12-23T10:00:51",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -515,7 +515,7 @@
           "departed_at": "2026-12-23T09:38:06"
         }
       ],
-      "last_snap_ts": "2026-12-23T09:53:17",
+      "last_snap_ts": "2026-12-23T10:00:52",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -590,7 +590,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:18",
+      "last_snap_ts": "2026-12-23T10:00:52",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -664,7 +664,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:18",
+      "last_snap_ts": "2026-12-23T10:00:52",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -718,7 +718,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:14",
+      "last_snap_ts": "2026-12-23T10:00:48",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -771,7 +771,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:18",
+      "last_snap_ts": "2026-12-23T10:00:53",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -835,7 +835,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:14",
+      "last_snap_ts": "2026-12-23T10:00:48",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -872,7 +872,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:19",
+      "last_snap_ts": "2026-12-23T10:00:53",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -903,7 +903,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:15",
+      "last_snap_ts": "2026-12-23T10:00:49",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -942,7 +942,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:15",
+      "last_snap_ts": "2026-12-23T10:00:49",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -975,7 +975,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:19",
+      "last_snap_ts": "2026-12-23T10:00:53",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1004,7 +1004,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:19",
+      "last_snap_ts": "2026-12-23T10:00:53",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1040,7 +1040,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:20",
+      "last_snap_ts": "2026-12-23T10:00:54",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1095,7 +1095,7 @@
           "departed_at": "2026-12-23T09:07:19"
         }
       ],
-      "last_snap_ts": "2026-12-23T09:53:20",
+      "last_snap_ts": "2026-12-23T10:00:54",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1128,7 +1128,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:20",
+      "last_snap_ts": "2026-12-23T10:00:54",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1179,7 +1179,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:22",
+      "last_snap_ts": "2026-12-23T10:00:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1228,7 +1228,7 @@
           "departed_at": "2026-12-22T13:31:27"
         }
       ],
-      "last_snap_ts": "2026-12-23T09:53:22",
+      "last_snap_ts": "2026-12-23T10:00:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1291,7 +1291,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:22",
+      "last_snap_ts": "2026-12-23T10:00:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1320,7 +1320,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:23",
+      "last_snap_ts": "2026-12-23T10:00:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1356,7 +1356,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-23T09:53:14",
+      "last_snap_ts": "2026-12-23T10:00:48",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -91583,6 +91583,23 @@
   ],
   "activity": [
     {
+      "ts": "2026-12-23T10:00:49",
+      "type": "freed",
+      "name": "35/36",
+      "title": "4.0 Open Play",
+      "start": "WED DEC 23  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a27532-d3de-711e-b240-1572a884d8e2"
+    },
+    {
+      "ts": "2026-12-23T10:00:49",
+      "type": "cancel",
+      "name": "\ud83d\udc64 Guest Player",
+      "title": "4.0 Open Play",
+      "start": "WED DEC 23  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a27532-d3de-711e-b240-1572a884d8e2",
+      "guest": true
+    },
+    {
       "ts": "2026-12-23T09:53:17",
       "type": "join",
       "name": "Krishna Gopi",
@@ -110567,6 +110584,15 @@
   ],
   "thieves": [
     {
+      "name": "Unsolved Case (cloaked player)",
+      "last_seen_full_ts": "2026-12-23T09:07:16",
+      "first_absent_ts": "2026-12-23T10:00:49",
+      "detection_gap_min": 54,
+      "session_title": "4.0 Open Play",
+      "session_start": "WED DEC 23  10:00 AM",
+      "session_url": "https://ppbrva.podplay.app/community/events/01a27532-d3de-711e-b240-1572a884d8e2"
+    },
+    {
       "name": "Elton Wade",
       "last_seen_full_ts": "2026-04-02T18:29:50",
       "first_absent_ts": "2026-04-03T20:01:38",
@@ -119266,7 +119292,7 @@
           "end": "12:00 PM",
           "start_iso": "2026-12-23T10:00:00",
           "url": "https://ppbrva.podplay.app/community/events/01a275c1-57c5-711e-b2da-293f092d9669",
-          "status": "upcoming",
+          "status": "live",
           "capacity": 12,
           "count": 12,
           "is_full": true,
@@ -166569,7 +166595,7 @@
       "end": "12:00 PM",
       "start_iso": "2026-12-23T10:00:00",
       "url": "https://ppbrva.podplay.app/community/events/01a275c1-57c5-711e-b2da-293f092d9669",
-      "status": "upcoming",
+      "status": "live",
       "cloaked_count": 3,
       "total_count": 12,
       "capacity": 12,
@@ -166590,37 +166616,6 @@
           "name": "Guest",
           "uid": null,
           "rating": "4.67",
-          "joined_display": ""
-        }
-      ]
-    },
-    {
-      "title": "4.0 Open Play",
-      "start": "WED DEC 23  10:00 AM",
-      "end": "12:00 PM",
-      "start_iso": "2026-12-23T10:00:00",
-      "url": "https://ppbrva.podplay.app/community/events/01a27532-d3de-711e-b240-1572a884d8e2",
-      "status": "upcoming",
-      "cloaked_count": 3,
-      "total_count": 36,
-      "capacity": 36,
-      "members": [
-        {
-          "name": "Guest",
-          "uid": null,
-          "rating": "3.55",
-          "joined_display": ""
-        },
-        {
-          "name": "Guest",
-          "uid": null,
-          "rating": null,
-          "joined_display": ""
-        },
-        {
-          "name": "Guest",
-          "uid": null,
-          "rating": "3.94",
           "joined_display": ""
         }
       ]
@@ -166683,6 +166678,31 @@
           "name": "Guest",
           "uid": null,
           "rating": null,
+          "joined_display": ""
+        }
+      ]
+    },
+    {
+      "title": "4.0 Open Play",
+      "start": "WED DEC 23  10:00 AM",
+      "end": "12:00 PM",
+      "start_iso": "2026-12-23T10:00:00",
+      "url": "https://ppbrva.podplay.app/community/events/01a27532-d3de-711e-b240-1572a884d8e2",
+      "status": "live",
+      "cloaked_count": 2,
+      "total_count": 35,
+      "capacity": 36,
+      "members": [
+        {
+          "name": "Guest",
+          "uid": null,
+          "rating": "3.55",
+          "joined_display": ""
+        },
+        {
+          "name": "Guest",
+          "uid": null,
+          "rating": "3.94",
           "joined_display": ""
         }
       ]
