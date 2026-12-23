@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-23T14:53:56",
+ "updated": "2026-12-23T18:41:41",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 3p today",
- "wet_note": null,
- "reason": "rain \u2014 clean window Sat 3p",
+ "headline": "Next OK window: Thu 3p",
+ "wet_note": "court wet? \u2014 0.4mm, drying Thu",
+ "reason": "rain \u2014 clean window Sat 3p \u00b7 today: raining now, then rain",
  "ranked": [
   {
    "day": "Sat",
@@ -57,6 +57,11 @@
    "bc": "gst"
   },
   {
+   "day": "Thu",
+   "grade": "F",
+   "bc": "rain"
+  },
+  {
    "day": "Sun",
    "grade": "F",
    "bc": "rain"
@@ -65,24 +70,19 @@
    "day": "Fri",
    "grade": "F",
    "bc": "cold"
-  },
-  {
-   "day": "Today",
-   "grade": "F",
-   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 67,
-   "dew": 62,
+   "temp": 63,
+   "dew": 61,
    "wind": 14
   },
   "court": {
-   "wet_mm": 0.0,
-   "obs_18h_mm": 0,
-   "radar_24h_mm": 0.9
+   "wet_mm": 0.4,
+   "obs_18h_mm": 2.2,
+   "radar_24h_mm": 4.4
   },
   "days": [
    {
@@ -91,30 +91,15 @@
     "sub": "12/23",
     "grade": "F",
     "bc": "rain",
-    "score": 0.086,
+    "score": 0.0,
     "best": "",
-    "why": "rain 4p-9p \u00b7 rain 3p",
+    "why": "rain 7p-9p \u00b7 raining now 6p",
     "wet_mm": 0.8,
     "cells": {
-     "15": {
-      "t": 66,
-      "v": 1,
-      "c": "rain"
-     },
-     "16": {
-      "t": 67,
-      "v": 0,
-      "c": "rain"
-     },
-     "17": {
-      "t": 65,
-      "v": 0,
-      "c": "rain"
-     },
      "18": {
       "t": 63,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "19": {
       "t": 61,
@@ -139,19 +124,19 @@
     "sub": "12/24",
     "grade": "F",
     "bc": "rain",
-    "score": 0.086,
+    "score": 0.171,
     "best": "",
-    "why": "rain 4p-9p \u00b7 rain 3p \u00b7 NWS: rain 3p",
+    "why": "rain 5p-9p \u00b7 rain 3p-4p \u00b7 NWS: rain 3p-4p",
     "wet_mm": 1.0,
     "cells": {
      "15": {
-      "t": 68,
+      "t": 65,
       "v": 1,
       "c": "rain"
      },
      "16": {
-      "t": 63,
-      "v": 0,
+      "t": 65,
+      "v": 1,
       "c": "rain"
      },
      "17": {
@@ -260,9 +245,9 @@
     "sub": "12/26",
     "grade": "C",
     "bc": "cold",
-    "score": 0.543,
+    "score": 0.5,
     "best": "3p",
-    "why": "cold 8a-9a \u00b7 chilly 10a-2p, 4p-9p \u00b7 NWS: cold 10a, 7p-9p",
+    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-2p, 4p-8p \u00b7 NWS: cold 10a, 7p-8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -331,9 +316,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 37,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -345,7 +330,7 @@
     "bc": "rain",
     "score": 0.171,
     "best": "",
-    "why": "wet court? 2p-6p \u00b7 rain 7p-9p \u00b7 cold 8a-9a",
+    "why": "wet court? 1p-6p \u00b7 rain 7p-9p \u00b7 cold 8a \u00b7 NWS: cold 9a",
     "wet_mm": 1.2,
     "cells": {
      "8": {
@@ -354,9 +339,9 @@
       "c": "cold"
      },
      "9": {
-      "t": 37,
-      "v": 0,
-      "c": "cold"
+      "t": 41,
+      "v": 1,
+      "c": "chl"
      },
      "10": {
       "t": 41,
@@ -366,17 +351,17 @@
      "11": {
       "t": 44,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "12": {
       "t": 47,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "13": {
       "t": 49,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "wet"
      },
      "14": {
       "t": 50,
@@ -426,9 +411,9 @@
     "sub": "12/28",
     "grade": "D",
     "bc": "gst",
-    "score": 0.35,
+    "score": 0.3,
     "best": "",
-    "why": "gusts (30 mph) 8a-12p \u00b7 chilly 6p-9p \u00b7 wind (16 mph) 3p-5p \u00b7 NWS: cold 8p-9p",
+    "why": "gusts (30 mph) 8a-12p \u00b7 cold 9p \u00b7 wind (16 mph) 3p-5p \u00b7 NWS: cold 8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -482,14 +467,14 @@
       "c": "chl"
      },
      "20": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 38,
+      "v": 0,
+      "c": "cold"
      }
     }
    }
@@ -522,7 +507,7 @@
    {
     "date": "2027-01-02",
     "d": "Sa",
-    "g": "D",
+    "g": "C",
     "bc": "cold"
    },
    {
@@ -552,8 +537,8 @@
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "C",
-    "bc": ""
+    "g": "F",
+    "bc": "rain"
    }
   ]
  },
