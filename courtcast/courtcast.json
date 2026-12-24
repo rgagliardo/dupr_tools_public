@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-24T14:44:00",
+ "updated": "2026-12-24T14:59:13",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,7 +42,7 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 4p today",
+ "headline": "Next OK window: 5p today",
  "wet_note": "court wet? \u2014 0.2mm, drying ~4p",
  "reason": "rain \u2014 clean window Sat 2p",
  "ranked": [
@@ -57,11 +57,6 @@
    "bc": "cold"
   },
   {
-   "day": "Today",
-   "grade": "F",
-   "bc": "rain"
-  },
-  {
    "day": "Fri",
    "grade": "F",
    "bc": "cold"
@@ -70,18 +65,23 @@
    "day": "Sun",
    "grade": "F",
    "bc": "rain"
+  },
+  {
+   "day": "Today",
+   "grade": "F",
+   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 67,
-   "dew": 64,
-   "wind": 10
+   "temp": 66,
+   "dew": 62,
+   "wind": 9
   },
   "court": {
    "wet_mm": 0.2,
-   "obs_18h_mm": 4.7,
+   "obs_18h_mm": 4.5,
    "radar_24h_mm": 30.7
   },
   "days": [
@@ -91,9 +91,9 @@
     "sub": "12/24",
     "grade": "F",
     "bc": "rain",
-    "score": 0.171,
+    "score": 0.086,
     "best": "",
-    "why": "rain 3p, 6p-9p \u00b7 rain 4p-5p \u00b7 NWS: rain 4p-5p",
+    "why": "rain 3p-4p, 6p-9p \u00b7 rain 5p \u00b7 NWS: rain 5p",
     "wet_mm": 1.0,
     "cells": {
      "15": {
@@ -102,8 +102,8 @@
       "c": "rain"
      },
      "16": {
-      "t": 64,
-      "v": 1,
+      "t": 63,
+      "v": 0,
       "c": "rain"
      },
      "17": {
@@ -212,9 +212,9 @@
     "sub": "12/26",
     "grade": "D",
     "bc": "cold",
-    "score": 0.486,
+    "score": 0.443,
     "best": "2p-3p",
-    "why": "cold 8a-9a, 8p-9p \u00b7 chilly 10a-1p, 4p-7p \u00b7 NWS: cold 10a",
+    "why": "cold 8a-10a, 8p-9p \u00b7 chilly 11a-1p, 4p-7p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -228,9 +228,9 @@
       "c": "cold"
      },
      "10": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "11": {
       "t": 43,

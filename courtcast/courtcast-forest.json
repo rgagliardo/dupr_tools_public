@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-24T14:44:06",
+ "updated": "2026-12-24T14:59:26",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next window: 4p today",
+ "headline": "Next OK window: 5p today",
  "wet_note": "court wet? \u2014 0.8mm, drying ~4p",
- "reason": "today grades F, best 4p",
+ "reason": "rain \u2014 clean window Sat 2p",
  "ranked": [
   {
    "day": "Sat",
@@ -57,17 +57,17 @@
    "bc": "cold"
   },
   {
-   "day": "Today",
-   "grade": "F",
-   "bc": "rain"
-  },
-  {
    "day": "Fri",
    "grade": "F",
    "bc": "cold"
   },
   {
    "day": "Sun",
+   "grade": "F",
+   "bc": "rain"
+  },
+  {
+   "day": "Today",
    "grade": "F",
    "bc": "rain"
   }
@@ -81,8 +81,8 @@
   },
   "court": {
    "wet_mm": 0.8,
-   "obs_18h_mm": 8.6,
-   "radar_24h_mm": 26.5
+   "obs_18h_mm": 8.4,
+   "radar_24h_mm": 26.6
   },
   "days": [
    {
@@ -91,10 +91,10 @@
     "sub": "12/24",
     "grade": "F",
     "bc": "rain",
-    "score": 0.229,
-    "best": "4p",
-    "why": "rain 3p, 6p-9p \u00b7 rain 5p \u00b7 NWS: rain 4p-5p",
-    "wet_mm": 1.1,
+    "score": 0.086,
+    "best": "",
+    "why": "rain 3p-4p, 6p-9p \u00b7 rain 5p \u00b7 NWS: rain 5p",
+    "wet_mm": 1.0,
     "cells": {
      "15": {
       "t": 67,
@@ -103,11 +103,11 @@
      },
      "16": {
       "t": 65,
-      "v": 2,
-      "c": ""
+      "v": 0,
+      "c": "rain"
      },
      "17": {
-      "t": 64,
+      "t": 62,
       "v": 1,
       "c": "rain"
      },
