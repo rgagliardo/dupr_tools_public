@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-24T11:11:28",
+ "updated": "2026-12-24T11:26:38",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,7 +44,7 @@
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
  "wet_note": "court wet? \u2014 0.9mm, drying ~1p",
- "reason": "rain \u2014 clean window 4p today",
+ "reason": "rain \u2014 clean window Mon 4p",
  "ranked": [
   {
    "day": "Sat",
@@ -58,7 +58,7 @@
   },
   {
    "day": "Today",
-   "grade": "F",
+   "grade": "D",
    "bc": "rain"
   },
   {
@@ -81,7 +81,7 @@
   },
   "court": {
    "wet_mm": 0.9,
-   "obs_18h_mm": 7.3,
+   "obs_18h_mm": 7.6,
    "radar_24h_mm": 28.1
   },
   "days": [
@@ -89,11 +89,11 @@
     "date": "2026-12-24",
     "label": "Today",
     "sub": "12/24",
-    "grade": "F",
+    "grade": "D",
     "bc": "rain",
-    "score": 0.229,
-    "best": "4p",
-    "why": "rain 5p-9p \u00b7 rain 3p \u00b7 NWS: rain 4p",
+    "score": 0.257,
+    "best": "",
+    "why": "rain 6p-9p \u00b7 rain 3p-5p \u00b7 NWS: rain 4p-5p",
     "wet_mm": 1.0,
     "cells": {
      "15": {
@@ -103,12 +103,12 @@
      },
      "16": {
       "t": 63,
-      "v": 2,
-      "c": ""
+      "v": 1,
+      "c": "rain"
      },
      "17": {
       "t": 63,
-      "v": 0,
+      "v": 1,
       "c": "rain"
      },
      "18": {
