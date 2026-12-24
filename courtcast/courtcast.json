@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-24T12:27:25",
+ "updated": "2026-12-24T12:42:34",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
- "wet_note": "court wet? \u2014 0.7mm, drying ~1p",
+ "wet_note": "court wet? \u2014 0.7mm, drying ~2p",
  "reason": "rain \u2014 clean window Mon 4p",
  "ranked": [
   {
@@ -57,19 +57,19 @@
    "bc": "cold"
   },
   {
+   "day": "Sun",
+   "grade": "D",
+   "bc": "rain"
+  },
+  {
    "day": "Today",
-   "grade": "F",
+   "grade": "D",
    "bc": "rain"
   },
   {
    "day": "Fri",
    "grade": "F",
    "bc": "cold"
-  },
-  {
-   "day": "Sun",
-   "grade": "F",
-   "bc": "rain"
   }
  ],
  "dashboard": {
@@ -82,19 +82,19 @@
   "court": {
    "wet_mm": 0.7,
    "obs_18h_mm": 6.6,
-   "radar_24h_mm": 28.3
+   "radar_24h_mm": 28.6
   },
   "days": [
    {
     "date": "2026-12-24",
     "label": "Today",
     "sub": "12/24",
-    "grade": "F",
+    "grade": "D",
     "bc": "rain",
-    "score": 0.171,
+    "score": 0.257,
     "best": "",
-    "why": "rain 4p, 6p-9p \u00b7 rain 3p, 5p \u00b7 NWS: rain 5p",
-    "wet_mm": 1.2,
+    "why": "rain 6p-9p \u00b7 rain 3p-5p \u00b7 NWS: rain 4p-5p",
+    "wet_mm": 0.9,
     "cells": {
      "15": {
       "t": 66,
@@ -102,12 +102,12 @@
       "c": "rain"
      },
      "16": {
-      "t": 65,
-      "v": 0,
+      "t": 63,
+      "v": 1,
       "c": "rain"
      },
      "17": {
-      "t": 63,
+      "t": 62,
       "v": 1,
       "c": "rain"
      },
@@ -228,7 +228,7 @@
       "c": "cold"
      },
      "10": {
-      "t": 42,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
@@ -293,12 +293,12 @@
     "date": "2026-12-27",
     "label": "Sun",
     "sub": "12/27",
-    "grade": "F",
+    "grade": "D",
     "bc": "rain",
-    "score": 0.129,
+    "score": 0.386,
     "best": "",
-    "why": "wet court? 12p-5p \u00b7 rain 7p-9p \u00b7 cold 8a-9a",
-    "wet_mm": 1.1,
+    "why": "rain 7p-9p \u00b7 cold 8a-9a \u00b7 rain 10a, 1p-6p",
+    "wet_mm": 0.0,
     "cells": {
      "8": {
       "t": 34,
@@ -313,42 +313,42 @@
      "10": {
       "t": 40,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "11": {
       "t": 43,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "12": {
       "t": 45,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "chl"
      },
      "13": {
       "t": 48,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "14": {
       "t": 48,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "15": {
       "t": 48,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "16": {
       "t": 48,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "17": {
       "t": 46,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "18": {
       "t": 44,
@@ -451,10 +451,10 @@
     "sub": "12/29",
     "grade": "F",
     "bc": "rain",
-    "score": 0.0,
+    "score": 0.086,
     "best": "",
-    "why": "wet court? 3p-8p \u00b7 cold 9p",
-    "wet_mm": 1.2,
+    "why": "wet court? 3p-7p \u00b7 cold 9p \u00b7 chilly 8p",
+    "wet_mm": 1.4,
     "cells": {
      "15": {
       "t": 49,
@@ -483,8 +483,8 @@
      },
      "20": {
       "t": 40,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "chl"
      },
      "21": {
       "t": 37,
@@ -504,26 +504,26 @@
    {
     "date": "2026-12-31",
     "d": "Th",
-    "g": "D",
+    "g": "F",
     "bc": "cold"
    },
    {
     "date": "2027-01-01",
     "d": "Fr",
-    "g": "D",
+    "g": "F",
     "bc": "cold"
    },
    {
     "date": "2027-01-02",
     "d": "Sa",
-    "g": "C",
+    "g": "D",
     "bc": "cold"
    },
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "B",
-    "bc": ""
+    "g": "C",
+    "bc": "cold"
    },
    {
     "date": "2027-01-04",
@@ -552,8 +552,8 @@
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "C",
-    "bc": "gst"
+    "g": "F",
+    "bc": "rain"
    }
   ]
  },
