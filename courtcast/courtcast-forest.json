@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-24T17:49:39",
+ "updated": "2026-12-24T18:04:53",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 3p",
- "wet_note": "court wet? \u2014 1.0mm, drying Fri",
- "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: rain",
+ "wet_note": "court wet? \u2014 1.1mm, drying Fri",
+ "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: raining now, then rain",
  "ranked": [
   {
    "day": "Sat",
@@ -57,14 +57,14 @@
    "bc": "cold"
   },
   {
-   "day": "Fri",
-   "grade": "F",
-   "bc": "cold"
-  },
-  {
    "day": "Sun",
    "grade": "F",
    "bc": "rain"
+  },
+  {
+   "day": "Fri",
+   "grade": "F",
+   "bc": "cold"
   },
   {
    "day": "Tue",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 62,
-   "dew": 58,
+   "temp": 60,
+   "dew": 57,
    "wind": 8
   },
   "court": {
-   "wet_mm": 1.0,
-   "obs_18h_mm": 12.3,
-   "radar_24h_mm": 31.5
+   "wet_mm": 1.1,
+   "obs_18h_mm": 11.3,
+   "radar_24h_mm": 30.3
   },
   "days": [
    {
@@ -93,18 +93,13 @@
     "bc": "rain",
     "score": 0.0,
     "best": "",
-    "why": "rain 5p-9p",
+    "why": "rain 7p-9p \u00b7 raining now 6p",
     "wet_mm": 1.1,
     "cells": {
-     "17": {
-      "t": 62,
-      "v": 0,
-      "c": "rain"
-     },
      "18": {
-      "t": 59,
+      "t": 60,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "19": {
       "t": 58,
@@ -129,9 +124,9 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.2,
+    "score": 0.15,
     "best": "",
-    "why": "cold 8a-11a, 7p-9p \u00b7 gusts (26 mph) 12p \u00b7 wind (14 mph) 3p-5p",
+    "why": "cold 8a-11a, 6p-9p \u00b7 gusts (26 mph) 12p \u00b7 wind (14 mph) 3p-5p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -140,22 +135,22 @@
       "c": "cold"
      },
      "9": {
-      "t": 36,
-      "v": 0,
-      "c": "cold"
-     },
-     "10": {
       "t": 37,
       "v": 0,
       "c": "cold"
      },
-     "11": {
+     "10": {
       "t": 38,
       "v": 0,
       "c": "cold"
      },
-     "12": {
+     "11": {
       "t": 39,
+      "v": 0,
+      "c": "cold"
+     },
+     "12": {
+      "t": 40,
       "v": 0,
       "c": "gst"
      },
@@ -170,17 +165,17 @@
       "c": "wnd"
      },
      "17": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "wnd"
      },
      "18": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 38,
+      "v": 0,
+      "c": "cold"
      },
      "19": {
-      "t": 37,
+      "t": 36,
       "v": 0,
       "c": "cold"
      },
@@ -208,12 +203,12 @@
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 27,
+      "t": 29,
       "v": 0,
       "c": "cold"
      },
      "9": {
-      "t": 32,
+      "t": 35,
       "v": 0,
       "c": "cold"
      },
@@ -223,7 +218,7 @@
       "c": "chl"
      },
      "11": {
-      "t": 45,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },

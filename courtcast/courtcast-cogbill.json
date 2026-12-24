@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-24T17:49:38",
+ "updated": "2026-12-24T18:04:51",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 3p",
- "wet_note": "court wet? \u2014 1.0mm, drying Fri",
- "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: rain",
+ "wet_note": "court wet? \u2014 1.1mm, drying Fri",
+ "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: raining now, then rain",
  "ranked": [
   {
    "day": "Sat",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 61,
-   "dew": 59,
+   "temp": 60,
+   "dew": 57,
    "wind": 8
   },
   "court": {
-   "wet_mm": 1.0,
-   "obs_18h_mm": 12.3,
-   "radar_24h_mm": 40.0
+   "wet_mm": 1.1,
+   "obs_18h_mm": 11.3,
+   "radar_24h_mm": 38.7
   },
   "days": [
    {
@@ -93,18 +93,13 @@
     "bc": "rain",
     "score": 0.0,
     "best": "",
-    "why": "rain 5p-9p",
+    "why": "rain 7p-9p \u00b7 raining now 6p",
     "wet_mm": 1.1,
     "cells": {
-     "17": {
-      "t": 61,
-      "v": 0,
-      "c": "rain"
-     },
      "18": {
       "t": 60,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "19": {
       "t": 58,

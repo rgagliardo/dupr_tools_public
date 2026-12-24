@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-24T17:49:38",
+ "updated": "2026-12-24T18:04:50",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 3p",
- "wet_note": "court wet? \u2014 0.8mm, drying Fri",
- "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: rain",
+ "wet_note": "court wet? \u2014 1.1mm, drying Fri",
+ "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: raining now, then rain",
  "ranked": [
   {
    "day": "Sat",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 62,
-   "dew": 58,
+   "temp": 60,
+   "dew": 57,
    "wind": 8
   },
   "court": {
-   "wet_mm": 0.8,
-   "obs_18h_mm": 12.3,
-   "radar_24h_mm": 35.1
+   "wet_mm": 1.1,
+   "obs_18h_mm": 11.3,
+   "radar_24h_mm": 34.1
   },
   "days": [
    {
@@ -93,18 +93,13 @@
     "bc": "rain",
     "score": 0.0,
     "best": "",
-    "why": "rain 5p-9p",
+    "why": "rain 7p-9p \u00b7 raining now 6p",
     "wet_mm": 1.1,
     "cells": {
-     "17": {
-      "t": 62,
-      "v": 0,
-      "c": "rain"
-     },
      "18": {
-      "t": 58,
+      "t": 60,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "19": {
       "t": 58,
@@ -129,9 +124,9 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.15,
+    "score": 0.1,
     "best": "",
-    "why": "cold 8a-10a, 6p-9p \u00b7 gusts (26 mph) 11a-12p \u00b7 wind (14 mph) 3p-5p",
+    "why": "cold 8a-10a, 5p-9p \u00b7 gusts (26 mph) 11a-12p \u00b7 wind (14 mph) 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -145,17 +140,17 @@
       "c": "cold"
      },
      "10": {
-      "t": 37,
+      "t": 38,
       "v": 0,
       "c": "cold"
      },
      "11": {
-      "t": 38,
+      "t": 39,
       "v": 0,
       "c": "gst"
      },
      "12": {
-      "t": 39,
+      "t": 40,
       "v": 0,
       "c": "gst"
      },
@@ -165,32 +160,32 @@
       "c": "wnd"
      },
      "16": {
-      "t": 41,
-      "v": 1,
-      "c": "wnd"
-     },
-     "17": {
       "t": 40,
       "v": 1,
       "c": "wnd"
      },
-     "18": {
+     "17": {
       "t": 39,
       "v": 0,
       "c": "cold"
      },
-     "19": {
-      "t": 37,
+     "18": {
+      "t": 38,
       "v": 0,
       "c": "cold"
      },
-     "20": {
+     "19": {
       "t": 36,
       "v": 0,
       "c": "cold"
      },
-     "21": {
+     "20": {
       "t": 35,
+      "v": 0,
+      "c": "cold"
+     },
+     "21": {
+      "t": 34,
       "v": 0,
       "c": "cold"
      }
@@ -204,16 +199,16 @@
     "bc": "cold",
     "score": 0.529,
     "best": "2p-3p",
-    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-1p, 4p-8p \u00b7 NWS: cold 10a, 8p",
+    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-1p, 4p-8p \u00b7 NWS: cold 8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 28,
+      "t": 29,
       "v": 0,
       "c": "cold"
      },
      "9": {
-      "t": 33,
+      "t": 34,
       "v": 0,
       "c": "cold"
      },
