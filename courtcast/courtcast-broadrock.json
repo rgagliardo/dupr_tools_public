@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-23T19:57:48",
+ "updated": "2026-12-23T20:13:02",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Thu 3p",
- "wet_note": "court wet? \u2014 1.0mm, drying Thu",
+ "wet_note": "court wet? \u2014 0.5mm, drying Thu",
  "reason": "rain \u2014 clean window Sat 3p \u00b7 today: raining now, then rain",
  "ranked": [
   {
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 63,
-   "dew": 61,
+   "temp": 62,
+   "dew": 62,
    "wind": 15
   },
   "court": {
-   "wet_mm": 1.0,
+   "wet_mm": 0.5,
    "obs_18h_mm": 2.4,
-   "radar_24h_mm": 5.7
+   "radar_24h_mm": 6.3
   },
   "days": [
    {
@@ -93,18 +93,13 @@
     "bc": "rain",
     "score": 0.0,
     "best": "",
-    "why": "rain 8p-9p \u00b7 raining now 7p",
-    "wet_mm": 1.0,
+    "why": "raining now 8p \u00b7 rain 9p",
+    "wet_mm": 0.7,
     "cells": {
-     "19": {
-      "t": 63,
-      "v": 0,
-      "c": "rnow"
-     },
      "20": {
       "t": 62,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "21": {
       "t": 62,
@@ -406,9 +401,9 @@
     "sub": "12/28",
     "grade": "D",
     "bc": "gst",
-    "score": 0.3,
+    "score": 0.25,
     "best": "",
-    "why": "gusts (31 mph) 8a-12p \u00b7 cold 9p \u00b7 wind (17 mph) 3p-6p \u00b7 NWS: gusts 3p",
+    "why": "gusts (31 mph) 8a-12p, 3p \u00b7 cold 9p \u00b7 wind (17 mph) 4p-6p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -437,9 +432,9 @@
       "c": "gst"
      },
      "15": {
-      "t": 48,
-      "v": 1,
-      "c": "wnd"
+      "t": 50,
+      "v": 0,
+      "c": "gst"
      },
      "16": {
       "t": 49,
@@ -508,8 +503,8 @@
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "F",
-    "bc": "gst"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-04",
