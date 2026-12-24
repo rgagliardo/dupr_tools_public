@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-24T17:18:57",
+ "updated": "2026-12-24T17:34:13",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,7 +44,7 @@
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 3p",
  "wet_note": "court wet? \u2014 0.9mm, drying Fri",
- "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: raining now, then rain",
+ "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: rain",
  "ranked": [
   {
    "day": "Sat",
@@ -81,7 +81,7 @@
   },
   "court": {
    "wet_mm": 0.9,
-   "obs_18h_mm": 11.0,
+   "obs_18h_mm": 12.3,
    "radar_24h_mm": 35.8
   },
   "days": [
@@ -93,16 +93,16 @@
     "bc": "rain",
     "score": 0.0,
     "best": "",
-    "why": "rain 6p-9p \u00b7 raining now 5p",
+    "why": "rain 5p-9p",
     "wet_mm": 1.0,
     "cells": {
      "17": {
       "t": 61,
       "v": 0,
-      "c": "rnow"
+      "c": "rain"
      },
      "18": {
-      "t": 58,
+      "t": 60,
       "v": 0,
       "c": "rain"
      },
@@ -112,12 +112,12 @@
       "c": "rain"
      },
      "20": {
-      "t": 55,
+      "t": 56,
       "v": 0,
       "c": "rain"
      },
      "21": {
-      "t": 53,
+      "t": 54,
       "v": 0,
       "c": "rain"
      }
@@ -129,9 +129,9 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.2,
+    "score": 0.15,
     "best": "",
-    "why": "cold 8a-10a, 7p-9p \u00b7 gusts (26 mph) 11a-12p \u00b7 wind (14 mph) 3p-5p",
+    "why": "cold 8a-10a, 6p-9p \u00b7 gusts (26 mph) 11a-12p \u00b7 wind (14 mph) 3p-5p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -140,22 +140,22 @@
       "c": "cold"
      },
      "9": {
-      "t": 35,
-      "v": 0,
-      "c": "cold"
-     },
-     "10": {
       "t": 36,
       "v": 0,
       "c": "cold"
      },
-     "11": {
+     "10": {
       "t": 37,
+      "v": 0,
+      "c": "cold"
+     },
+     "11": {
+      "t": 38,
       "v": 0,
       "c": "gst"
      },
      "12": {
-      "t": 38,
+      "t": 39,
       "v": 0,
       "c": "gst"
      },
@@ -170,22 +170,22 @@
       "c": "wnd"
      },
      "17": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "wnd"
      },
      "18": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 38,
+      "v": 0,
+      "c": "cold"
      },
      "19": {
-      "t": 37,
+      "t": 36,
       "v": 0,
       "c": "cold"
      },
      "20": {
-      "t": 36,
+      "t": 35,
       "v": 0,
       "c": "cold"
      },
@@ -208,12 +208,12 @@
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 27,
+      "t": 28,
       "v": 0,
       "c": "cold"
      },
      "9": {
-      "t": 32,
+      "t": 34,
       "v": 0,
       "c": "cold"
      },
@@ -223,7 +223,7 @@
       "c": "chl"
      },
      "11": {
-      "t": 45,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
