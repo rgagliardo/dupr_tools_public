@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-23T21:46:37",
+ "updated": "2026-12-23T22:02:27",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Thu 4p",
- "wet_note": "court wet? \u2014 0.9mm, drying Thu",
- "reason": "rain \u2014 clean window Sat 2p \u00b7 today: raining now",
+ "wet_note": "court wet? \u2014 1.0mm, drying Thu",
+ "reason": "rain \u2014 clean window Sat 2p",
  "ranked": [
   {
    "day": "Sat",
@@ -76,33 +76,15 @@
   "source": "best",
   "now": {
    "temp": 63,
-   "dew": 60,
-   "wind": 15
+   "dew": 61,
+   "wind": 16
   },
   "court": {
-   "wet_mm": 0.9,
+   "wet_mm": 1.0,
    "obs_18h_mm": 4.1,
-   "radar_24h_mm": 8.0
+   "radar_24h_mm": 8.3
   },
   "days": [
-   {
-    "date": "2026-12-23",
-    "label": "Today",
-    "sub": "12/23",
-    "grade": "F",
-    "bc": "rain",
-    "score": 0.0,
-    "best": "",
-    "why": "raining now 9p",
-    "wet_mm": 0.9,
-    "cells": {
-     "21": {
-      "t": 63,
-      "v": 0,
-      "c": "rnow"
-     }
-    }
-   },
    {
     "date": "2026-12-24",
     "label": "Thu",
