@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-24T13:43:18",
+ "updated": "2026-12-24T13:58:29",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
- "wet_note": "court wet? \u2014 0.3mm, drying ~2p",
+ "wet_note": "court wet? \u2014 0.3mm, drying ~3p",
  "reason": "rain \u2014 clean window Sat 2p",
  "ranked": [
   {
@@ -81,8 +81,8 @@
   },
   "court": {
    "wet_mm": 0.3,
-   "obs_18h_mm": 6.2,
-   "radar_24h_mm": 29.1
+   "obs_18h_mm": 4.7,
+   "radar_24h_mm": 29.2
   },
   "days": [
    {
@@ -141,7 +141,7 @@
     "bc": "cold",
     "score": 0.15,
     "best": "",
-    "why": "cold 8a-9a, 6p-9p \u00b7 gusts (28 mph) 10a-12p \u00b7 wind (14 mph) 3p-5p",
+    "why": "cold 8a-12p, 6p-9p \u00b7 wind (14 mph) 3p-5p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -157,17 +157,17 @@
      "10": {
       "t": 36,
       "v": 0,
-      "c": "gst"
+      "c": "cold"
      },
      "11": {
       "t": 37,
       "v": 0,
-      "c": "gst"
+      "c": "cold"
      },
      "12": {
       "t": 38,
       "v": 0,
-      "c": "gst"
+      "c": "cold"
      },
      "15": {
       "t": 41,
@@ -380,13 +380,13 @@
     "bc": "cold",
     "score": 0.433,
     "best": "3p",
-    "why": "cold 9a, 8p-9p \u00b7 gusts (25 mph) 8a \u00b7 chilly 10a-12p, 4p-7p",
+    "why": "cold 8a-9a, 8p-9p \u00b7 chilly 10a-12p, 4p-7p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
       "t": 33,
       "v": 0,
-      "c": "gst"
+      "c": "cold"
      },
      "9": {
       "t": 37,
@@ -453,7 +453,7 @@
     "bc": "rain",
     "score": 0.086,
     "best": "",
-    "why": "wet court? 3p-7p \u00b7 cold 9p \u00b7 chilly 8p",
+    "why": "wet court? 3p-7p \u00b7 cold 9p \u00b7 drying 8p",
     "wet_mm": 1.4,
     "cells": {
      "15": {
@@ -484,7 +484,7 @@
      "20": {
       "t": 40,
       "v": 1,
-      "c": "chl"
+      "c": "dry"
      },
      "21": {
       "t": 37,
@@ -546,14 +546,14 @@
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "D",
+    "g": "F",
     "bc": "gst"
    },
    {
     "date": "2027-01-08",
     "d": "Fr",
     "g": "F",
-    "bc": "rain"
+    "bc": "gst"
    }
   ]
  },

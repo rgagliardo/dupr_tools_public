@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-24T13:43:22",
+ "updated": "2026-12-24T13:58:34",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -67,9 +67,9 @@
    "bc": "rain"
   },
   {
-   "day": "Tue",
+   "day": "Fri",
    "grade": "F",
-   "bc": "rain"
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -81,8 +81,8 @@
   },
   "court": {
    "wet_mm": 0.8,
-   "obs_18h_mm": 9.9,
-   "radar_24h_mm": 31.9
+   "obs_18h_mm": 8.5,
+   "radar_24h_mm": 32.2
   },
   "days": [
    {
@@ -139,9 +139,9 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.1,
+    "score": 0.15,
     "best": "",
-    "why": "cold 8a-9a, 6p-9p \u00b7 gusts (28 mph) 10a-12p, 3p \u00b7 wind (14 mph) 4p-5p",
+    "why": "cold 8a-10a, 6p-9p \u00b7 gusts (26 mph) 11a-12p \u00b7 wind (15 mph) 3p-5p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -157,7 +157,7 @@
      "10": {
       "t": 37,
       "v": 0,
-      "c": "gst"
+      "c": "cold"
      },
      "11": {
       "t": 38,
@@ -171,8 +171,8 @@
      },
      "15": {
       "t": 41,
-      "v": 0,
-      "c": "gst"
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
       "t": 41,
@@ -451,9 +451,9 @@
     "sub": "12/29",
     "grade": "F",
     "bc": "rain",
-    "score": 0.171,
+    "score": 0.086,
     "best": "",
-    "why": "wet court? 3p-6p \u00b7 cold 9p \u00b7 drying 7p",
+    "why": "wet court? 3p-7p \u00b7 cold 9p \u00b7 drying 8p",
     "wet_mm": 1.3,
     "cells": {
      "15": {
@@ -478,13 +478,13 @@
      },
      "19": {
       "t": 42,
-      "v": 1,
-      "c": "dry"
+      "v": 0,
+      "c": "wet"
      },
      "20": {
       "t": 40,
       "v": 1,
-      "c": "chl"
+      "c": "dry"
      },
      "21": {
       "t": 38,
@@ -528,7 +528,7 @@
    {
     "date": "2027-01-04",
     "d": "Mo",
-    "g": "B",
+    "g": "C",
     "bc": "gst"
    },
    {
@@ -546,14 +546,14 @@
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "D",
+    "g": "F",
     "bc": "gst"
    },
    {
     "date": "2027-01-08",
     "d": "Fr",
     "g": "F",
-    "bc": "rain"
+    "bc": "gst"
    }
   ]
  },
