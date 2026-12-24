@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-24T05:22:28",
+ "updated": "2026-12-24T05:37:40",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next window: 3p today",
- "wet_note": "court wet? \u2014 1.2mm, drying ~9a",
- "reason": "today grades F, best 3p",
+ "headline": "Next OK window: 4p today",
+ "wet_note": "court wet? \u2014 1.3mm, drying ~4p",
+ "reason": "rain \u2014 clean window Sat 1p",
  "ranked": [
   {
    "day": "Sat",
@@ -67,9 +67,9 @@
    "bc": "rain"
   },
   {
-   "day": "Today",
+   "day": "Fri",
    "grade": "F",
-   "bc": "rain"
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -80,9 +80,9 @@
    "wind": 12
   },
   "court": {
-   "wet_mm": 1.2,
-   "obs_18h_mm": 8.3,
-   "radar_24h_mm": 20.1
+   "wet_mm": 1.3,
+   "obs_18h_mm": 8.6,
+   "radar_24h_mm": 20.3
   },
   "days": [
    {
@@ -91,15 +91,15 @@
     "sub": "12/24",
     "grade": "F",
     "bc": "rain",
-    "score": 0.229,
-    "best": "3p",
-    "why": "rain 5p-9p \u00b7 rain 4p \u00b7 NWS: rain 4p",
+    "score": 0.086,
+    "best": "",
+    "why": "rain 5p-9p \u00b7 wet court? 3p \u00b7 rain 4p \u00b7 NWS: rain 4p",
     "wet_mm": 1.1,
     "cells": {
      "15": {
-      "t": 67,
-      "v": 2,
-      "c": ""
+      "t": 66,
+      "v": 0,
+      "c": "wet"
      },
      "16": {
       "t": 65,
