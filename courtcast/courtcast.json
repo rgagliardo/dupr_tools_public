@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-23T20:43:18",
+ "updated": "2026-12-23T21:00:01",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Thu 3p",
- "wet_note": "court wet? \u2014 0.8mm, drying ~11p",
- "reason": "rain \u2014 clean window Sat 3p \u00b7 today: raining now, then rain",
+ "headline": "Next OK window: Thu 4p",
+ "wet_note": "court wet? \u2014 0.4mm, drying ~11p",
+ "reason": "rain \u2014 clean window Sat 3p \u00b7 today: raining now",
  "ranked": [
   {
    "day": "Sat",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 61,
-   "dew": 61,
+   "temp": 62,
+   "dew": 62,
    "wind": 15
   },
   "court": {
-   "wet_mm": 0.8,
-   "obs_18h_mm": 2.5,
-   "radar_24h_mm": 13.8
+   "wet_mm": 0.4,
+   "obs_18h_mm": 3.8,
+   "radar_24h_mm": 14.2
   },
   "days": [
    {
@@ -93,18 +93,13 @@
     "bc": "rain",
     "score": 0.0,
     "best": "",
-    "why": "raining now 8p \u00b7 rain 9p",
-    "wet_mm": 0.8,
+    "why": "raining now 9p",
+    "wet_mm": 0.4,
     "cells": {
-     "20": {
-      "t": 61,
-      "v": 0,
-      "c": "rnow"
-     },
      "21": {
       "t": 62,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      }
     }
    },
@@ -116,17 +111,17 @@
     "bc": "rain",
     "score": 0.086,
     "best": "",
-    "why": "rain 4p-9p \u00b7 rain 3p \u00b7 NWS: rain 3p",
-    "wet_mm": 1.0,
+    "why": "rain 3p, 5p-9p \u00b7 rain 4p \u00b7 NWS: rain 4p",
+    "wet_mm": 0.9,
     "cells": {
      "15": {
-      "t": 64,
-      "v": 1,
+      "t": 66,
+      "v": 0,
       "c": "rain"
      },
      "16": {
-      "t": 64,
-      "v": 0,
+      "t": 67,
+      "v": 1,
       "c": "rain"
      },
      "17": {
@@ -403,7 +398,7 @@
     "bc": "gst",
     "score": 0.25,
     "best": "",
-    "why": "gusts (33 mph) 8a-12p, 3p \u00b7 cold 9p \u00b7 wind (16 mph) 4p-6p",
+    "why": "gusts (32 mph) 8a-12p, 3p \u00b7 cold 9p \u00b7 wind (15 mph) 4p-6p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
