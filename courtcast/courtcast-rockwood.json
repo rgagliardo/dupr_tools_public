@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-23T20:12:59",
+ "updated": "2026-12-23T20:28:11",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -82,7 +82,7 @@
   "court": {
    "wet_mm": 0.8,
    "obs_18h_mm": 2.4,
-   "radar_24h_mm": 8.4
+   "radar_24h_mm": 8.7
   },
   "days": [
    {
@@ -515,20 +515,20 @@
    {
     "date": "2027-01-05",
     "d": "Tu",
-    "g": "D",
-    "bc": "gst"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "D",
+    "bc": "gst"
    },
    {
     "date": "2027-01-07",
     "d": "Th",
     "g": "F",
-    "bc": "rain"
+    "bc": "gst"
    }
   ]
  },
