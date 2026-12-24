@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-24T17:34:25",
+ "updated": "2026-12-24T17:49:38",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: Fri 3p",
- "wet_note": "court wet? \u2014 0.9mm, drying Fri",
+ "wet_note": "court wet? \u2014 1.0mm, drying Fri",
  "reason": "wind (14 mph) \u2014 clean window Sat 2p \u00b7 today: rain",
  "ranked": [
   {
@@ -80,7 +80,7 @@
    "wind": 8
   },
   "court": {
-   "wet_mm": 0.9,
+   "wet_mm": 1.0,
    "obs_18h_mm": 12.3,
    "radar_24h_mm": 40.0
   },
@@ -94,7 +94,7 @@
     "score": 0.0,
     "best": "",
     "why": "rain 5p-9p",
-    "wet_mm": 1.0,
+    "wet_mm": 1.1,
     "cells": {
      "17": {
       "t": 61,
@@ -102,7 +102,7 @@
       "c": "rain"
      },
      "18": {
-      "t": 58,
+      "t": 60,
       "v": 0,
       "c": "rain"
      },
@@ -129,9 +129,9 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.15,
+    "score": 0.1,
     "best": "",
-    "why": "cold 8a-10a, 6p-9p \u00b7 gusts (26 mph) 11a-12p \u00b7 wind (14 mph) 3p-5p",
+    "why": "cold 8a-10a, 5p-9p \u00b7 gusts (26 mph) 11a-12p \u00b7 wind (14 mph) 3p-4p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -145,17 +145,17 @@
       "c": "cold"
      },
      "10": {
-      "t": 36,
+      "t": 37,
       "v": 0,
       "c": "cold"
      },
      "11": {
-      "t": 37,
+      "t": 38,
       "v": 0,
       "c": "gst"
      },
      "12": {
-      "t": 38,
+      "t": 39,
       "v": 0,
       "c": "gst"
      },
@@ -170,22 +170,22 @@
       "c": "wnd"
      },
      "17": {
-      "t": 40,
-      "v": 1,
-      "c": "wnd"
-     },
-     "18": {
       "t": 39,
       "v": 0,
       "c": "cold"
      },
+     "18": {
+      "t": 38,
+      "v": 0,
+      "c": "cold"
+     },
      "19": {
-      "t": 37,
+      "t": 36,
       "v": 0,
       "c": "cold"
      },
      "20": {
-      "t": 36,
+      "t": 35,
       "v": 0,
       "c": "cold"
      },
@@ -204,21 +204,21 @@
     "bc": "cold",
     "score": 0.529,
     "best": "2p-3p",
-    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-1p, 4p-8p \u00b7 NWS: cold 10a, 8p",
+    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-1p, 4p-8p \u00b7 NWS: cold 8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 27,
+      "t": 28,
       "v": 0,
       "c": "cold"
      },
      "9": {
-      "t": 32,
+      "t": 34,
       "v": 0,
       "c": "cold"
      },
      "10": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
