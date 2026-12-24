@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-24T14:13:42",
+ "updated": "2026-12-24T14:28:52",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 3p today",
- "wet_note": "court wet? \u2014 0.8mm, drying ~3p",
- "reason": "rain \u2014 clean window 4p today",
+ "headline": "Next window: 4p today",
+ "wet_note": "court wet? \u2014 0.8mm, drying ~4p",
+ "reason": "today grades F, best 4p",
  "ranked": [
   {
    "day": "Sat",
@@ -58,7 +58,7 @@
   },
   {
    "day": "Today",
-   "grade": "D",
+   "grade": "F",
    "bc": "rain"
   },
   {
@@ -82,23 +82,23 @@
   "court": {
    "wet_mm": 0.8,
    "obs_18h_mm": 8.4,
-   "radar_24h_mm": 28.5
+   "radar_24h_mm": 29.8
   },
   "days": [
    {
     "date": "2026-12-24",
     "label": "Today",
     "sub": "12/24",
-    "grade": "D",
+    "grade": "F",
     "bc": "rain",
-    "score": 0.314,
+    "score": 0.229,
     "best": "4p",
-    "why": "rain 6p-9p \u00b7 rain 3p, 5p \u00b7 NWS: rain 3p-5p",
+    "why": "rain 3p, 6p-9p \u00b7 rain 5p \u00b7 NWS: rain 4p-5p",
     "wet_mm": 1.0,
     "cells": {
      "15": {
-      "t": 65,
-      "v": 1,
+      "t": 66,
+      "v": 0,
       "c": "rain"
      },
      "16": {
