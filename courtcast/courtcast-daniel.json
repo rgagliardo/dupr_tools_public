@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-25T07:29:29",
+ "updated": "2026-12-25T07:44:49",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Sat 10a",
+ "headline": "Next OK window: 3p today",
  "wet_note": "court wet? \u2014 0.3mm, drying ~8a",
- "reason": "chilly \u2014 clean window Sat 2p \u00b7 today: cold",
+ "reason": "wind (14 mph) \u2014 clean window Sat 2p",
  "ranked": [
   {
    "day": "Mon",
@@ -91,9 +91,9 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.0,
+    "score": 0.05,
     "best": "",
-    "why": "cold 8a-12p, 3p-9p",
+    "why": "cold 8a-10a, 12p \u00b7 gusts (25 mph) 11a \u00b7 wind (14 mph) 3p \u00b7 NWS: cold 3p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -114,7 +114,7 @@
      "11": {
       "t": 38,
       "v": 0,
-      "c": "cold"
+      "c": "gst"
      },
      "12": {
       "t": 39,
@@ -122,9 +122,9 @@
       "c": "cold"
      },
      "15": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
       "t": 39,
