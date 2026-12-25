@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-25T06:28:43",
+ "updated": "2026-12-25T06:43:53",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,14 +43,9 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
- "wet_note": "court wet? \u2014 0.8mm, drying ~7a",
+ "wet_note": "court wet? \u2014 0.7mm, drying ~8a",
  "reason": "wind (13 mph) \u2014 clean window Mon 3p",
  "ranked": [
-  {
-   "day": "Tue",
-   "grade": "C",
-   "bc": ""
-  },
   {
    "day": "Mon",
    "grade": "C",
@@ -58,6 +53,11 @@
   },
   {
    "day": "Sat",
+   "grade": "D",
+   "bc": "cold"
+  },
+  {
+   "day": "Tue",
    "grade": "D",
    "bc": "cold"
   },
@@ -80,7 +80,7 @@
    "wind": 10
   },
   "court": {
-   "wet_mm": 0.8,
+   "wet_mm": 0.7,
    "obs_18h_mm": 8.3,
    "radar_24h_mm": 26.4
   },
@@ -341,7 +341,7 @@
       "c": "cold"
      },
      "9": {
-      "t": 40,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
@@ -401,11 +401,11 @@
     "date": "2026-12-29",
     "label": "Tue",
     "sub": "12/29",
-    "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "grade": "D",
+    "bc": "cold",
+    "score": 0.429,
     "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 8p-9p",
+    "why": "cold 8p-9p \u00b7 chilly 3p-7p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -434,14 +434,14 @@
       "c": "chl"
      },
      "20": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "21": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 36,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -516,7 +516,7 @@
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "D",
+    "g": "F",
     "bc": "cold"
    },
    {
@@ -534,13 +534,13 @@
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "B",
+    "g": "C",
     "bc": ""
    },
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "C",
+    "g": "B",
     "bc": ""
    },
    {
