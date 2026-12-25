@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-25T00:39:55",
+ "updated": "2026-12-25T00:55:06",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
- "wet_note": "court wet? \u2014 1.3mm, drying ~7a",
+ "wet_note": "court wet? \u2014 1.3mm, drying ~5a",
  "reason": "wind (13 mph) \u2014 clean window Sat 2p",
  "ranked": [
   {
@@ -81,8 +81,8 @@
   },
   "court": {
    "wet_mm": 1.3,
-   "obs_18h_mm": 10.6,
-   "radar_24h_mm": 36.7
+   "obs_18h_mm": 10.3,
+   "radar_24h_mm": 37.2
   },
   "days": [
    {
@@ -511,13 +511,13 @@
     "date": "2027-01-02",
     "d": "Sa",
     "g": "F",
-    "bc": "gst"
+    "bc": "cold"
    },
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "F",
-    "bc": "gst"
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2027-01-04",
@@ -546,14 +546,14 @@
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "D",
+    "g": "C",
     "bc": "gst"
    },
    {
     "date": "2027-01-09",
     "d": "Sa",
-    "g": "D",
-    "bc": "rain"
+    "g": "F",
+    "bc": "gst"
    }
   ]
  },
