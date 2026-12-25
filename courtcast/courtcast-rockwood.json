@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-25T00:24:47",
+ "updated": "2026-12-25T00:39:55",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
- "wet_note": "court wet? \u2014 1.2mm, drying ~7a",
+ "wet_note": "court wet? \u2014 1.3mm, drying ~7a",
  "reason": "wind (14 mph) \u2014 clean window Sat 2p",
  "ranked": [
   {
@@ -80,7 +80,7 @@
    "wind": 9
   },
   "court": {
-   "wet_mm": 1.2,
+   "wet_mm": 1.3,
    "obs_18h_mm": 10.6,
    "radar_24h_mm": 32.5
   },
@@ -249,8 +249,8 @@
     "bc": "rain",
     "score": 0.171,
     "best": "",
-    "why": "rain 2p-9p \u00b7 cold 8a-9a \u00b7 chilly 10a-11a \u00b7 NWS: rain 1p",
-    "wet_mm": 0.9,
+    "why": "rain 2p-9p \u00b7 cold 8a-9a \u00b7 chilly 10a-12p \u00b7 NWS: rain 1p",
+    "wet_mm": 1.3,
     "cells": {
      "8": {
       "t": 33,
@@ -275,10 +275,10 @@
      "12": {
       "t": 47,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "13": {
-      "t": 42,
+      "t": 45,
       "v": 1,
       "c": "rain"
      },
@@ -504,7 +504,7 @@
    {
     "date": "2027-01-01",
     "d": "Fr",
-    "g": "F",
+    "g": "D",
     "bc": "cold"
    },
    {
@@ -529,7 +529,7 @@
     "date": "2027-01-05",
     "d": "Tu",
     "g": "C",
-    "bc": ""
+    "bc": "rain"
    },
    {
     "date": "2027-01-06",
@@ -546,14 +546,14 @@
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "C",
+    "g": "D",
     "bc": "gst"
    },
    {
     "date": "2027-01-09",
     "d": "Sa",
-    "g": "B",
-    "bc": ""
+    "g": "D",
+    "bc": "rain"
    }
   ]
  },
