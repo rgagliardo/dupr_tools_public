@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-25T10:59:58",
+ "updated": "2026-12-25T11:41:28",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Sat 10a",
+ "headline": "Next OK window: 3p today",
  "wet_note": null,
- "reason": "chilly \u2014 clean window Mon 3p \u00b7 today: cold, then gusts (25 mph)",
+ "reason": "wind (14 mph) \u2014 clean window Mon 3p",
  "ranked": [
   {
    "day": "Mon",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 37,
-   "dew": 25,
-   "wind": 15
+   "temp": 38,
+   "dew": 22,
+   "wind": 16
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 3.8,
-   "radar_24h_mm": 21.6
+   "obs_18h_mm": 3.6,
+   "radar_24h_mm": 20.1
   },
   "days": [
    {
@@ -91,16 +91,11 @@
     "sub": "12/25",
     "grade": "F",
     "bc": "cold",
-    "score": 0.0,
+    "score": 0.067,
     "best": "",
-    "why": "cold 10a, 12p \u00b7 gusts (25 mph) 11a",
+    "why": "cold 12p, 4p-9p \u00b7 gusts (25 mph) 11a \u00b7 wind (14 mph) 3p \u00b7 NWS: cold 3p",
     "wet_mm": 0.0,
     "cells": {
-     "10": {
-      "t": 37,
-      "v": 0,
-      "c": "cold"
-     },
      "11": {
       "t": 38,
       "v": 0,
@@ -112,9 +107,9 @@
       "c": "cold"
      },
      "15": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
       "t": 39,
