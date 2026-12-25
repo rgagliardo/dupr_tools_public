@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-25T14:24:58",
+ "updated": "2026-12-25T15:30:58",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,19 +41,19 @@
   }
  },
  "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next OK window: 3p today",
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 5p (wind (14 mph))",
  "wet_note": null,
- "reason": "wind (14 mph) \u2014 clean window Sat 2p",
+ "reason": "clean window Sat 2p",
  "ranked": [
   {
-   "day": "Tue",
+   "day": "Sat",
    "grade": "C",
    "bc": "cold"
   },
   {
-   "day": "Sat",
-   "grade": "D",
+   "day": "Tue",
+   "grade": "C",
    "bc": "cold"
   },
   {
@@ -77,12 +77,12 @@
   "now": {
    "temp": 41,
    "dew": 21,
-   "wind": 15
+   "wind": 14
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 3.4,
-   "radar_24h_mm": 20.8
+   "obs_18h_mm": 2.1,
+   "radar_24h_mm": 19.2
   },
   "days": [
    {
@@ -137,11 +137,11 @@
     "date": "2026-12-26",
     "label": "Sat",
     "sub": "12/26",
-    "grade": "D",
+    "grade": "C",
     "bc": "cold",
-    "score": 0.486,
+    "score": 0.529,
     "best": "2p-3p",
-    "why": "cold 8a-10a, 9p \u00b7 chilly 11a-1p, 4p-8p",
+    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-1p, 4p-8p \u00b7 NWS: cold 10a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -155,9 +155,9 @@
       "c": "cold"
      },
      "10": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      },
      "11": {
       "t": 44,
@@ -253,7 +253,7 @@
       "c": "chl"
      },
      "13": {
-      "t": 48,
+      "t": 47,
       "v": 1,
       "c": "chl"
      },
