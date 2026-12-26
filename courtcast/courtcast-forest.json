@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-26T13:34:31",
+ "updated": "2026-12-26T13:49:40",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,8 +44,13 @@
  "kicker": "OK NOW",
  "headline": "not clean \u2014 until 9p (chilly)",
  "wet_note": null,
- "reason": "clean window 3p today",
+ "reason": "clean window 2p today",
  "ranked": [
+  {
+   "day": "Thu",
+   "grade": "C",
+   "bc": ""
+  },
   {
    "day": "Today",
    "grade": "C",
@@ -62,11 +67,6 @@
    "bc": ""
   },
   {
-   "day": "Thu",
-   "grade": "C",
-   "bc": ""
-  },
-  {
    "day": "Sun",
    "grade": "D",
    "bc": "rain"
@@ -76,8 +76,8 @@
   "source": "best",
   "now": {
    "temp": 49,
-   "dew": 24,
-   "wind": 6
+   "dew": 23,
+   "wind": 7
   },
   "court": {
    "wet_mm": 0.0,
@@ -91,9 +91,9 @@
     "sub": "12/26",
     "grade": "C",
     "bc": "cold",
-    "score": 0.622,
-    "best": "3p-4p",
-    "why": "cold 9p \u00b7 chilly 1p-2p, 5p-8p",
+    "score": 0.667,
+    "best": "2p-4p",
+    "why": "cold 9p \u00b7 chilly 1p, 5p-8p",
     "wet_mm": 0.0,
     "cells": {
      "13": {
@@ -102,9 +102,9 @@
       "c": "chl"
      },
      "14": {
-      "t": 49,
-      "v": 1,
-      "c": "chl"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "15": {
       "t": 50,
@@ -122,12 +122,12 @@
       "c": "chl"
      },
      "18": {
-      "t": 45,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
      "19": {
-      "t": 42,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
@@ -137,7 +137,7 @@
       "c": "chl"
      },
      "21": {
-      "t": 39,
+      "t": 38,
       "v": 0,
       "c": "cold"
      }
@@ -151,11 +151,11 @@
     "bc": "rain",
     "score": 0.429,
     "best": "",
-    "why": "cold 8a-9a \u00b7 rain 8p-9p \u00b7 chilly 10a-12p, 4p-6p \u00b7 NWS: rain 4p-7p",
+    "why": "cold 8a-9a \u00b7 rain 8p-9p \u00b7 chilly 10a-6p \u00b7 NWS: rain 4p-7p",
     "wet_mm": 1.0,
     "cells": {
      "8": {
-      "t": 33,
+      "t": 32,
       "v": 0,
       "c": "cold"
      },
@@ -165,34 +165,34 @@
       "c": "cold"
      },
      "10": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "11": {
-      "t": 43,
-      "v": 1,
-      "c": "chl"
-     },
-     "12": {
       "t": 45,
       "v": 1,
       "c": "chl"
      },
-     "13": {
-      "t": 46,
+     "12": {
+      "t": 47,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
+     },
+     "13": {
+      "t": 48,
+      "v": 1,
+      "c": "chl"
      },
      "14": {
-      "t": 46,
+      "t": 48,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "15": {
-      "t": 46,
+      "t": 49,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "16": {
       "t": 46,
@@ -215,12 +215,12 @@
       "c": "rain"
      },
      "20": {
-      "t": 42,
+      "t": 43,
       "v": 0,
       "c": "rain"
      },
      "21": {
-      "t": 41,
+      "t": 42,
       "v": 0,
       "c": "rain"
      }
@@ -231,69 +231,69 @@
     "label": "Mon",
     "sub": "12/28",
     "grade": "D",
-    "bc": "gst",
+    "bc": "rain",
     "score": 0.3,
     "best": "",
-    "why": "gusts (31 mph) 8a-12p, 3p \u00b7 chilly 6p-9p \u00b7 wind (14 mph) 4p-5p \u00b7 NWS: cold 9p",
+    "why": "rain 8a-12p \u00b7 gusts (25 mph) 3p \u00b7 wind (14 mph) 4p-7p",
     "wet_mm": 0.7,
     "cells": {
      "8": {
       "t": 39,
       "v": 0,
-      "c": "gst"
+      "c": "rain"
      },
      "9": {
-      "t": 40,
+      "t": 39,
       "v": 0,
-      "c": "gst"
+      "c": "rain"
      },
      "10": {
-      "t": 42,
+      "t": 43,
       "v": 0,
-      "c": "gst"
+      "c": "rain"
      },
      "11": {
-      "t": 44,
-      "v": 0,
-      "c": "gst"
-     },
-     "12": {
       "t": 45,
       "v": 0,
-      "c": "gst"
+      "c": "rain"
+     },
+     "12": {
+      "t": 47,
+      "v": 0,
+      "c": "rain"
      },
      "15": {
-      "t": 47,
+      "t": 49,
       "v": 0,
       "c": "gst"
      },
      "16": {
-      "t": 47,
+      "t": 49,
       "v": 1,
       "c": "wnd"
      },
      "17": {
-      "t": 46,
+      "t": 47,
       "v": 1,
       "c": "wnd"
      },
      "18": {
-      "t": 44,
+      "t": 46,
       "v": 1,
-      "c": "chl"
+      "c": "wnd"
      },
      "19": {
-      "t": 42,
+      "t": 44,
       "v": 1,
-      "c": "chl"
+      "c": "wnd"
      },
      "20": {
-      "t": 41,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 44,
+      "t": 42,
       "v": 1,
       "c": "chl"
      }
@@ -305,38 +305,38 @@
     "sub": "12/29",
     "grade": "C",
     "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 9p",
+    "score": 0.657,
+    "best": "3p",
+    "why": "chilly 4p-9p \u00b7 NWS: cold 9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 47,
-      "v": 1,
-      "c": "chl"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "16": {
-      "t": 46,
+      "t": 49,
       "v": 1,
       "c": "chl"
      },
      "17": {
-      "t": 44,
+      "t": 47,
       "v": 1,
       "c": "chl"
      },
      "18": {
-      "t": 42,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
      "19": {
-      "t": 42,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 40,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
@@ -353,18 +353,18 @@
     "sub": "12/30",
     "grade": "C",
     "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 8p-9p",
+    "score": 0.657,
+    "best": "3p",
+    "why": "chilly 4p-9p \u00b7 NWS: cold 8p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 49,
-      "v": 1,
-      "c": "chl"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "16": {
-      "t": 48,
+      "t": 49,
       "v": 1,
       "c": "chl"
      },
@@ -401,38 +401,38 @@
     "sub": "12/31",
     "grade": "C",
     "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 8p-9p",
+    "score": 0.714,
+    "best": "3p-4p",
+    "why": "chilly 5p-9p \u00b7 NWS: cold 9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
+      "t": 52,
+      "v": 2,
+      "c": ""
+     },
+     "16": {
+      "t": 51,
+      "v": 2,
+      "c": ""
+     },
+     "17": {
       "t": 49,
       "v": 1,
       "c": "chl"
      },
-     "16": {
-      "t": 48,
-      "v": 1,
-      "c": "chl"
-     },
-     "17": {
+     "18": {
       "t": 46,
       "v": 1,
       "c": "chl"
      },
-     "18": {
-      "t": 44,
-      "v": 1,
-      "c": "chl"
-     },
      "19": {
-      "t": 41,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 42,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
