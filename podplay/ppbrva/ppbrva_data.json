@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T04:51:03",
-  "next_scan_at": "2026-12-26T05:21:03",
+  "generated_at": "2026-12-26T09:42:01",
+  "next_scan_at": "2026-12-26T10:12:01",
   "stats": {
     "total": 1370,
-    "full_count": 160
+    "full_count": 161
   },
   "sessions": [
     {
@@ -14,7 +14,7 @@
       "end_iso": "2026-12-26T10:00:00",
       "start_display": "SAT DEC 26  8:00 AM",
       "end_display": "10:00 AM",
-      "status": "upcoming",
+      "status": "live",
       "capacity": 12,
       "count": 0,
       "pct": 0,
@@ -27,7 +27,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:30",
+      "last_snap_ts": "2026-12-26T09:41:52",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -45,8 +45,8 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 24,
-      "count": 18,
-      "pct": 75,
+      "count": 19,
+      "pct": 79,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -67,15 +67,22 @@
         "Pete W.",
         "Eric C.",
         "Lucas C.",
-        "Scott B.",
         "Chris W.",
         "Neeraj K.",
-        "Michelle H."
+        "Michelle H.",
+        "Hung Y.",
+        "Jon D."
       ],
       "min_dupr": null,
       "gate_type": null,
-      "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:30",
+      "departed": [
+        {
+          "name": "Scott Brame",
+          "uid": "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
+          "departed_at": "2026-12-26T09:41:53"
+        }
+      ],
+      "last_snap_ts": "2026-12-26T09:41:53",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -94,10 +101,11 @@
         "nCEHRPI4RLgsh4qg7fPDvUlz0rk2",
         "NNl9EtGCq4dlMw3xbwgeNcp82D13",
         null,
-        "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
         "0Kf1JsPyAegMGzzjGRpWOFRzeNO2",
         "KYkarAxQyjcFbCtDGL5QtRNdKX12",
-        "2dnCAJFnEiXaIC7tCKB0isyNntA2"
+        "2dnCAJFnEiXaIC7tCKB0isyNntA2",
+        "LFeJ74KZ4TeKGOJ17wf4PVBeZqH2",
+        "vH38tjNRUaTRMQTDCi7VHYVz8v53"
       ],
       "ratings_by_uid": {
         "8uFxG1VfwcSRd5TgVITIInN6GE23": "3.69",
@@ -109,17 +117,17 @@
         "PUz2X4lT9IXRtS6E6HRlaRtzMj92": "4.07",
         "NF8poE8TAkaB2msKfrc1JxvRjhz2": "3.76",
         "nCEHRPI4RLgsh4qg7fPDvUlz0rk2": "3.54",
-        "gObDp9OrNiRpG8U73ef7Wm4pDFX2": "2.91",
         "KYkarAxQyjcFbCtDGL5QtRNdKX12": "3.58",
-        "2dnCAJFnEiXaIC7tCKB0isyNntA2": "3.42"
+        "2dnCAJFnEiXaIC7tCKB0isyNntA2": "3.42",
+        "vH38tjNRUaTRMQTDCi7VHYVz8v53": "3.81"
       },
       "skill": {
-        "med": "3.635",
-        "med_val": 3.635,
-        "lo": "2.910",
+        "med": "3.724",
+        "med_val": 3.7249999999999996,
+        "lo": "3.200",
         "hi": "4.100",
         "rated": 14,
-        "total": 18,
+        "total": 19,
         "tier": "SKILLED"
       }
     },
@@ -142,19 +150,35 @@
       "manually_added": false,
       "registrants": [
         "C. Todd S.",
-        "David G.",
         "David J.",
         "Ty L.",
-        "Naren K.",
-        "Suhail A.",
         "Dave S.",
         "Carlo A.",
+        "Craig P.",
+        "Suraj Singh C.",
+        "Arathi K.",
         "+1 player"
       ],
       "min_dupr": "4.20",
       "gate_type": "Doubles",
-      "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:30",
+      "departed": [
+        {
+          "name": "David Glasser",
+          "uid": "kMlS1JO6NjeIgd3JwjMxShNl5h83",
+          "departed_at": "2026-12-26T09:41:53"
+        },
+        {
+          "name": "Suhail Arora",
+          "uid": "V29a0bJHSWX0js2OPVAqC693j3j2",
+          "departed_at": "2026-12-26T09:41:53"
+        },
+        {
+          "name": "Naren Konda",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "departed_at": "2026-12-26T09:41:53"
+        }
+      ],
+      "last_snap_ts": "2026-12-26T09:41:53",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -168,30 +192,29 @@
       ],
       "registrant_ids": [
         "8MpmeNpFsXacy197QvfVcVTHZZy1",
-        "kMlS1JO6NjeIgd3JwjMxShNl5h83",
         "PUz2X4lT9IXRtS6E6HRlaRtzMj92",
         "WPgEuUvYlBbA6xiZghRJzf1WKn43",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-        "V29a0bJHSWX0js2OPVAqC693j3j2",
         "kxtJpFlOslXwKwloRsnEONl8HvN2",
-        "Gsr1Pod4eRP3uYfq33RNDOMSa103"
+        "Gsr1Pod4eRP3uYfq33RNDOMSa103",
+        "IF5c6TGdRdf5gD1swfaeZjuqhg23",
+        "99lO18DA7mMpFAE7M7QWdaB10Yi1",
+        "pJUrQ8w95kOMkPr078DFLFUxKEf2"
       ],
       "ratings_by_uid": {
         "8MpmeNpFsXacy197QvfVcVTHZZy1": "4.29",
-        "kMlS1JO6NjeIgd3JwjMxShNl5h83": "4.08",
         "PUz2X4lT9IXRtS6E6HRlaRtzMj92": "4.07",
         "WPgEuUvYlBbA6xiZghRJzf1WKn43": "4.47",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.75",
-        "V29a0bJHSWX0js2OPVAqC693j3j2": "4.21",
         "kxtJpFlOslXwKwloRsnEONl8HvN2": "4.24",
-        "Gsr1Pod4eRP3uYfq33RNDOMSa103": "5.27"
+        "Gsr1Pod4eRP3uYfq33RNDOMSa103": "5.27",
+        "99lO18DA7mMpFAE7M7QWdaB10Yi1": "5.09",
+        "pJUrQ8w95kOMkPr078DFLFUxKEf2": "4.15"
       },
       "skill": {
-        "med": "4.289",
-        "med_val": 4.289,
+        "med": "4.314",
+        "med_val": 4.3145,
         "lo": "4.070",
         "hi": "5.291",
-        "rated": 9,
+        "rated": 8,
         "total": 9,
         "tier": "ADVANCED"
       }
@@ -222,7 +245,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:31",
+      "last_snap_ts": "2026-12-26T09:41:53",
       "thieves": [],
       "big_dogs": [
         {
@@ -327,7 +350,7 @@
           "departed_at": "2026-12-26T04:19:31"
         }
       ],
-      "last_snap_ts": "2026-12-26T04:19:31",
+      "last_snap_ts": "2026-12-26T09:41:53",
       "thieves": [],
       "big_dogs": [
         {
@@ -455,8 +478,8 @@
       "end_display": "6:00 PM",
       "status": "upcoming",
       "capacity": 16,
-      "count": 4,
-      "pct": 25,
+      "count": 6,
+      "pct": 38,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -466,12 +489,14 @@
         "Michael V.",
         "Ap B.",
         "Benhelon K.",
-        "Steven R."
+        "Steven R.",
+        "Wesley A.",
+        "Gregg E."
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:31",
+      "last_snap_ts": "2026-12-26T09:41:53",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -479,9 +504,13 @@
         null,
         null,
         null,
-        "SV8RVkxIESMRF5mjzV1hkuWIXn03"
+        "SV8RVkxIESMRF5mjzV1hkuWIXn03",
+        "ltek1zI7A0hCwY2cf9az6uS1Vi12",
+        null
       ],
-      "ratings_by_uid": {},
+      "ratings_by_uid": {
+        "ltek1zI7A0hCwY2cf9az6uS1Vi12": "3.41"
+      },
       "skill": null
     },
     {
@@ -508,7 +537,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:31",
+      "last_snap_ts": "2026-12-26T09:41:54",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -540,7 +569,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:32",
+      "last_snap_ts": "2026-12-26T09:41:54",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -581,7 +610,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:32",
+      "last_snap_ts": "2026-12-26T09:41:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -636,8 +665,8 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 2,
-      "pct": 17,
+      "count": 3,
+      "pct": 25,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -645,12 +674,13 @@
       "manually_added": false,
       "registrants": [
         "David G.",
+        "Naren K.",
         "+1 player"
       ],
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:32",
+      "last_snap_ts": "2026-12-26T09:41:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -663,12 +693,22 @@
         }
       ],
       "registrant_ids": [
-        "kMlS1JO6NjeIgd3JwjMxShNl5h83"
+        "kMlS1JO6NjeIgd3JwjMxShNl5h83",
+        "A85kYOgvnfhN1vD8OXnb6U1UQr72"
       ],
       "ratings_by_uid": {
-        "kMlS1JO6NjeIgd3JwjMxShNl5h83": "4.08"
+        "kMlS1JO6NjeIgd3JwjMxShNl5h83": "4.08",
+        "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.75"
       },
-      "skill": null
+      "skill": {
+        "med": "4.340",
+        "med_val": 4.34,
+        "lo": "4.080",
+        "hi": "4.871",
+        "rated": 3,
+        "total": 3,
+        "tier": "ADVANCED"
+      }
     },
     {
       "uuid": "01a28f55-0e1b-7bb4-bb87-e6d998b598e2",
@@ -691,7 +731,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-25T21:00:12",
+      "last_snap_ts": "2026-12-26T09:41:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -709,8 +749,8 @@
       "end_display": "6:00 PM",
       "status": "upcoming",
       "capacity": 32,
-      "count": 19,
-      "pct": 59,
+      "count": 20,
+      "pct": 62,
       "is_full": false,
       "is_takeover": false,
       "watched": false,
@@ -735,12 +775,13 @@
         "Ian M.",
         "Roselyn S.",
         "Matthew B.",
+        "Joseph H.",
         "+1 player"
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:46",
+      "last_snap_ts": "2026-12-26T09:41:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -770,7 +811,8 @@
         "a0EXHFz0xsWrpGJUe9TSlEThHvn1",
         "g6GTLDzwfAYhU03dClj5slsNBhJ3",
         "LtudHuh5LlPLAOvTknv5bGrq0Pq1",
-        null
+        null,
+        "82tIUJD3HJRwcRdtzfdzhp3izVk1"
       ],
       "ratings_by_uid": {
         "2dnCAJFnEiXaIC7tCKB0isyNntA2": "3.42",
@@ -790,7 +832,7 @@
         "lo": "2.370",
         "hi": "4.340",
         "rated": 13,
-        "total": 19,
+        "total": 20,
         "tier": "RISING"
       }
     },
@@ -815,7 +857,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:47",
+      "last_snap_ts": "2026-12-26T09:41:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -846,7 +888,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:47",
+      "last_snap_ts": "2026-12-26T09:41:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -892,14 +934,9 @@
           "name": "CHARLIE SHIFLETT",
           "uid": "3Y9umdk4pBdu6Nv2ztVXawb1Mp12",
           "departed_at": "2026-12-25T15:43:26"
-        },
-        {
-          "name": "Becca Downes",
-          "uid": "7DtKagnQpQerCIZKXxarYx297FR2",
-          "departed_at": "2026-12-25T07:38:52"
         }
       ],
-      "last_snap_ts": "2026-12-26T04:35:47",
+      "last_snap_ts": "2026-12-26T09:41:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -997,7 +1034,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:47",
+      "last_snap_ts": "2026-12-26T09:41:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1096,7 +1133,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:47",
+      "last_snap_ts": "2026-12-26T09:41:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1125,7 +1162,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:48",
+      "last_snap_ts": "2026-12-26T09:41:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1154,7 +1191,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:48",
+      "last_snap_ts": "2026-12-26T09:41:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1195,7 +1232,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:48",
+      "last_snap_ts": "2026-12-26T09:41:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1268,7 +1305,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:48",
+      "last_snap_ts": "2026-12-26T09:41:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1307,7 +1344,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:48",
+      "last_snap_ts": "2026-12-26T09:41:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1341,12 +1378,12 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 11,
-      "pct": 92,
-      "is_full": false,
+      "count": 12,
+      "pct": 100,
+      "is_full": true,
       "is_takeover": false,
       "watched": false,
-      "was_ever_full": false,
+      "was_ever_full": true,
       "manually_added": false,
       "registrants": [
         "Mike B.",
@@ -1358,12 +1395,13 @@
         "Pete H.",
         "Carl E.",
         "David M.",
+        "Chris S. B.",
         "+2 players"
       ],
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:49",
+      "last_snap_ts": "2026-12-26T09:41:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1391,7 +1429,8 @@
         "THwsd4sALRhEgEraKq1KTUK5QAA3",
         "EFxuuoSW0SapX84hg7kvLzb3gaz1",
         "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1",
-        null
+        null,
+        "L8qN5eQ2rMV8RBmCxpS2miJyLVp1"
       ],
       "ratings_by_uid": {
         "PbXyNNbG9AMUUWwTS6JuSPbubq13": "4.37",
@@ -1400,15 +1439,16 @@
         "4WpOhh7GewZboSxG4uDP3yqDNJo2": "4.01",
         "iJMC40NsEShSorrd5WTnKvVQhqA3": "4.12",
         "EFxuuoSW0SapX84hg7kvLzb3gaz1": "3.91",
-        "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1": "4"
+        "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1": "4",
+        "L8qN5eQ2rMV8RBmCxpS2miJyLVp1": "4.38"
       },
       "skill": {
-        "med": "4.109",
-        "med_val": 4.109999999999999,
+        "med": "4.120",
+        "med_val": 4.12,
         "lo": "3.910",
-        "hi": "4.370",
-        "rated": 8,
-        "total": 10,
+        "hi": "4.450",
+        "rated": 9,
+        "total": 11,
         "tier": "ADVANCED"
       }
     },
@@ -1467,7 +1507,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:50",
+      "last_snap_ts": "2026-12-26T09:41:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1588,7 +1628,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:50",
+      "last_snap_ts": "2026-12-26T09:41:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1617,7 +1657,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:35:50",
+      "last_snap_ts": "2026-12-26T09:41:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1648,7 +1688,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-25T21:00:16",
+      "last_snap_ts": "2026-12-26T09:41:59",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1688,7 +1728,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:51:00",
+      "last_snap_ts": "2026-12-26T09:41:59",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1729,7 +1769,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:51:00",
+      "last_snap_ts": "2026-12-26T09:41:59",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1762,7 +1802,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:51:01",
+      "last_snap_ts": "2026-12-26T09:41:59",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1800,7 +1840,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-26T04:19:30",
+      "last_snap_ts": "2026-12-26T09:41:52",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -92432,12 +92472,12 @@
     "upcoming": [
       {
         "rank": 1,
-        "median": "4.289",
+        "median": "4.314",
         "tier": "ADVANCED",
         "lo": "4.070",
         "hi": "5.291",
-        "avg": "4.429",
-        "rated": 9,
+        "avg": "4.500",
+        "rated": 8,
         "field": 9,
         "date": "SAT DEC 26  10:00 AM",
         "title": "DUPR 4.5 Open Play",
@@ -92449,8 +92489,8 @@
             "c": false
           },
           {
-            "n": "Naren Konda",
-            "r": "4.871",
+            "n": "Suraj Singh",
+            "r": "5.151",
             "c": false
           },
           {
@@ -92474,13 +92514,8 @@
             "c": false
           },
           {
-            "n": "Suhail Arora",
-            "r": "4.21",
-            "c": false
-          },
-          {
-            "n": "David Glasser",
-            "r": "4.08",
+            "n": "Arathi Kashipathi",
+            "r": "4.15",
             "c": false
           },
           {
@@ -92542,17 +92577,22 @@
       },
       {
         "rank": 3,
-        "median": "4.109",
+        "median": "4.120",
         "tier": "ADVANCED",
         "lo": "3.910",
-        "hi": "4.370",
-        "avg": "4.110",
-        "rated": 8,
-        "field": 10,
+        "hi": "4.450",
+        "avg": "4.147",
+        "rated": 9,
+        "field": 11,
         "date": "TUE DEC 29  10:00 AM",
         "title": "DUPR 4.0 Open Play",
         "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
         "players": [
+          {
+            "n": "Chris Burke",
+            "r": "4.450",
+            "c": false
+          },
           {
             "n": "Mike Barr",
             "r": "4.37",
@@ -92657,8 +92697,8 @@
       "name": "Suraj Singh",
       "rating": "5.09",
       "tier": "PRO",
-      "sessions": 66,
-      "last": "FRI DEC 25  12:00 PM",
+      "sessions": 67,
+      "last": "SAT DEC 26  10:00 AM",
       "cloaked": false
     },
     {
@@ -92784,7 +92824,7 @@
       "rating": "4.75",
       "tier": "EXPERT",
       "sessions": 23,
-      "last": "SAT DEC 26  10:00 AM",
+      "last": "SUN DEC 27  10:00 AM",
       "cloaked": false
     },
     {
@@ -93050,6 +93090,141 @@
     }
   ],
   "activity": [
+    {
+      "ts": "2026-12-26T09:41:58",
+      "type": "full",
+      "name": "12/12",
+      "title": "DUPR 4.0 Open Play",
+      "start": "TUE DEC 29  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd"
+    },
+    {
+      "ts": "2026-12-26T09:41:58",
+      "type": "join",
+      "name": "Chris Burke",
+      "title": "DUPR 4.0 Open Play",
+      "start": "TUE DEC 29  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
+      "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+      "rating": "4.38"
+    },
+    {
+      "ts": "2026-12-26T09:41:56",
+      "type": "join",
+      "name": "Joseph Hall",
+      "title": "ADVANCED Performance Play Sunday",
+      "start": "SUN DEC 27  2:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28f56-9a85-7bb4-bb8c-44b371c9691e",
+      "uid": "82tIUJD3HJRwcRdtzfdzhp3izVk1"
+    },
+    {
+      "ts": "2026-12-26T09:41:55",
+      "type": "join",
+      "name": "Naren Konda",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SUN DEC 27  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28f54-c90c-7bb4-bb87-1a85c52cc06b",
+      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+      "rating": "4.75"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "join",
+      "name": "Wesley Allen",
+      "title": "INTERMEDIATE Performance Play Saturday",
+      "start": "SAT DEC 26  2:00 PM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28e6e-02f2-7bb4-baed-8953ee16815e",
+      "uid": "ltek1zI7A0hCwY2cf9az6uS1Vi12",
+      "rating": "3.41"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "join",
+      "name": "Hung Yim",
+      "title": "4.0 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ae0-1967-7554-a5ed-e547cfbca297",
+      "uid": "LFeJ74KZ4TeKGOJ17wf4PVBeZqH2"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "join",
+      "name": "Jon Daly",
+      "title": "4.0 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ae0-1967-7554-a5ed-e547cfbca297",
+      "uid": "vH38tjNRUaTRMQTDCi7VHYVz8v53",
+      "rating": "3.81"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "cancel",
+      "name": "Scott Brame",
+      "title": "4.0 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ae0-1967-7554-a5ed-e547cfbca297",
+      "uid": "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
+      "rating": "2.91"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "join",
+      "name": "Arathi Kashipathi",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+      "uid": "pJUrQ8w95kOMkPr078DFLFUxKEf2",
+      "rating": "4.15"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "join",
+      "name": "Craig Patton",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+      "uid": "IF5c6TGdRdf5gD1swfaeZjuqhg23"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "join",
+      "name": "Suraj Singh",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+      "uid": "99lO18DA7mMpFAE7M7QWdaB10Yi1",
+      "rating": "5.09"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "cancel",
+      "name": "David Glasser",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+      "uid": "kMlS1JO6NjeIgd3JwjMxShNl5h83",
+      "rating": "4.08"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "cancel",
+      "name": "Naren Konda",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+      "rating": "4.75"
+    },
+    {
+      "ts": "2026-12-26T09:41:53",
+      "type": "cancel",
+      "name": "Suhail Arora",
+      "title": "DUPR 4.5 Open Play",
+      "start": "SAT DEC 26  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+      "uid": "V29a0bJHSWX0js2OPVAqC693j3j2",
+      "rating": "4.21"
+    },
     {
       "ts": "2026-12-26T04:35:46",
       "type": "join",
@@ -110987,35 +111162,6 @@
       "url": "https://ppbrva.podplay.app/community/events/01a1c11d-0735-7005-91d8-5586aa8df6fa",
       "uid": "qZ5S9dcT58hF9CMgtWGHZQbEoW02",
       "rating": "4.24"
-    },
-    {
-      "ts": "2026-11-26T08:54:27",
-      "type": "join",
-      "name": "Lloyd Zelazny",
-      "title": "DUPR 4.5 Open Play",
-      "start": "SAT NOV 28  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1dadc-6897-7ff9-9b2f-ef4a5eaa074c",
-      "uid": "hikO7jt0aSYu0GhPNYXO8PYrW2J2",
-      "rating": "4.218"
-    },
-    {
-      "ts": "2026-11-26T08:54:26",
-      "type": "join",
-      "name": "Mike Jones",
-      "title": "PERFORMANCE PLAY FRIDAY (INTERMEDIATE)",
-      "start": "FRI NOV 27  6:00 PM",
-      "url": "https://ppbrva.podplay.app/community/events/01a20e38-da2d-7882-8eeb-060f73e4619a",
-      "uid": "sGHqAo55SPgGNo5i2TCK4jbyeIJ2"
-    },
-    {
-      "ts": "2026-11-26T08:37:46",
-      "type": "join",
-      "name": "Todd Compton",
-      "title": "DUPR 4.5 Open Play",
-      "start": "SAT NOV 28  10:00 AM",
-      "url": "https://ppbrva.podplay.app/community/events/01a1dadc-6897-7ff9-9b2f-ef4a5eaa074c",
-      "uid": "CRq6VeymEQcvqs7XCgAdcYMWgy92",
-      "rating": "4.752"
     }
   ],
   "thieves": [
@@ -112461,6 +112607,16 @@
     {
       "name": "Kristi King",
       "uid": "iJMC40NsEShSorrd5WTnKvVQhqA3",
+      "session_title": "DUPR 4.0 Open Play",
+      "session_url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
+      "session_start": "TUE DEC 29  10:00 AM",
+      "last_seen_full_ts": "2026-12-29T10:00:00",
+      "first_absent_ts": "",
+      "reason": "double-booked"
+    },
+    {
+      "name": "Kristi King",
+      "uid": "iJMC40NsEShSorrd5WTnKvVQhqA3",
       "session_title": "4.0 Open Play",
       "session_url": "https://ppbrva.podplay.app/community/events/01a28ec4-8742-7bb4-bb14-2f50352a0d5d",
       "session_start": "TUE DEC 29  10:00 AM",
@@ -112603,7 +112759,7 @@
     {
       "name": "Ed Kurtz",
       "uid": "todJzmfCucYrvmiqt2cLhxTtSul1",
-      "joins": 30,
+      "joins": 29,
       "cancels": 55
     },
     {
@@ -112640,7 +112796,7 @@
       "name": "Suhail Arora",
       "uid": "V29a0bJHSWX0js2OPVAqC693j3j2",
       "joins": 28,
-      "cancels": 20
+      "cancels": 21
     },
     {
       "name": "Annie Lecomte",
@@ -112759,7 +112915,7 @@
     {
       "name": "Suraj Singh",
       "uid": "99lO18DA7mMpFAE7M7QWdaB10Yi1",
-      "joins": 38,
+      "joins": 39,
       "cancels": 12
     },
     {
@@ -112789,7 +112945,7 @@
     {
       "name": "CHARLIE SHIFLETT",
       "uid": "3Y9umdk4pBdu6Nv2ztVXawb1Mp12",
-      "joins": 48,
+      "joins": 47,
       "cancels": 11
     },
     {
@@ -112837,7 +112993,7 @@
     {
       "name": "Cyndi Schulte",
       "uid": "p8P6voZFmGceATQQFMggpC1jdbk1",
-      "joins": 7,
+      "joins": 6,
       "cancels": 10
     },
     {
@@ -112849,7 +113005,7 @@
     {
       "name": "Shufen Krenitsky",
       "uid": "eB6NViU7epOKdZxTb9qXeMC9N4t2",
-      "joins": 5,
+      "joins": 4,
       "cancels": 10
     },
     {
@@ -112865,6 +113021,12 @@
       "cancels": 9
     },
     {
+      "name": "David Glasser",
+      "uid": "kMlS1JO6NjeIgd3JwjMxShNl5h83",
+      "joins": 16,
+      "cancels": 9
+    },
+    {
       "name": "Alicia Zatcoff",
       "uid": "PQVtjJ5bWFevUgCVuTMjTm9mrme2",
       "joins": 15,
@@ -112877,21 +113039,21 @@
       "cancels": 9
     },
     {
+      "name": "Scott Brame",
+      "uid": "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
+      "joins": 36,
+      "cancels": 8
+    },
+    {
       "name": "Roy Anise",
       "uid": "4WpOhh7GewZboSxG4uDP3yqDNJo2",
       "joins": 20,
       "cancels": 8
     },
     {
-      "name": "David Glasser",
-      "uid": "kMlS1JO6NjeIgd3JwjMxShNl5h83",
-      "joins": 16,
-      "cancels": 8
-    },
-    {
       "name": "Chris Pollock",
       "uid": "KRxDfptEYwecwEoJdTR0OJd6qeT2",
-      "joins": 13,
+      "joins": 12,
       "cancels": 8
     },
     {
@@ -112901,21 +113063,21 @@
       "cancels": 8
     },
     {
-      "name": "Scott Brame",
-      "uid": "gObDp9OrNiRpG8U73ef7Wm4pDFX2",
-      "joins": 36,
-      "cancels": 7
-    },
-    {
       "name": "Mark Cumbow",
       "uid": "PycVbexLB5XBxpFh9s7qQwPXSyi2",
-      "joins": 21,
+      "joins": 20,
       "cancels": 7
     },
     {
       "name": "Gary Weiner",
       "uid": "THwsd4sALRhEgEraKq1KTUK5QAA3",
       "joins": 19,
+      "cancels": 7
+    },
+    {
+      "name": "Naren Konda",
+      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+      "joins": 16,
       "cancels": 7
     },
     {
@@ -112943,12 +113105,6 @@
       "cancels": 7
     },
     {
-      "name": "Naren Konda",
-      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-      "joins": 15,
-      "cancels": 6
-    },
-    {
       "name": "Boodie Mcgurn",
       "uid": "r7PYSAY4jQN5mbARVGy0xiHqFMj2",
       "joins": 14,
@@ -112957,7 +113113,7 @@
     {
       "name": "Dana Gigliotti",
       "uid": "AoKyCxd9M1druxR4u4fFiSH6YgJ2",
-      "joins": 10,
+      "joins": 9,
       "cancels": 6
     },
     {
@@ -113011,7 +113167,7 @@
     {
       "name": "Tom Griffith",
       "uid": "jdAp0NI0oxT1tdsiOL1MR5AxAAP2",
-      "joins": 9,
+      "joins": 8,
       "cancels": 5
     },
     {
@@ -113033,14 +113189,14 @@
       "cancels": 5
     },
     {
-      "name": "Jim Melson",
-      "uid": "ocUUMpfxvTTIqUEpT1LFyrJ8bum1",
-      "joins": 3,
+      "name": "Marty Prusinowski",
+      "uid": "buxQbGSgJwQCmMUZ2xYbd7DlgfJ3",
+      "joins": 2,
       "cancels": 5
     },
     {
-      "name": "Marty Prusinowski",
-      "uid": "buxQbGSgJwQCmMUZ2xYbd7DlgfJ3",
+      "name": "Jim Melson",
+      "uid": "ocUUMpfxvTTIqUEpT1LFyrJ8bum1",
       "joins": 2,
       "cancels": 5
     },
@@ -113093,12 +113249,6 @@
       "cancels": 4
     },
     {
-      "name": "Christy Mayr",
-      "uid": "YUP0KaSeT7hdpMd6KQk62pH4Ye23",
-      "joins": 6,
-      "cancels": 4
-    },
-    {
       "name": "Eileen Talamante",
       "uid": "hOJPwpaV7eVX3U0oCPUpXsEoG6V2",
       "joins": 6,
@@ -113117,6 +113267,12 @@
       "cancels": 4
     },
     {
+      "name": "Christy Mayr",
+      "uid": "YUP0KaSeT7hdpMd6KQk62pH4Ye23",
+      "joins": 5,
+      "cancels": 4
+    },
+    {
       "name": "Bikram Sardar",
       "uid": "3yWyYGpalEXL7eHbf3ZGyZKFMNH3",
       "joins": 44,
@@ -113125,7 +113281,7 @@
     {
       "name": "Charles Neufeldt",
       "uid": "lBbCtGxxMhd0tLCLB9vJDCK9fUZ2",
-      "joins": 42,
+      "joins": 41,
       "cancels": 3
     },
     {
@@ -113137,7 +113293,7 @@
     {
       "name": "Arathi Kashipathi",
       "uid": "pJUrQ8w95kOMkPr078DFLFUxKEf2",
-      "joins": 15,
+      "joins": 16,
       "cancels": 3
     },
     {
@@ -113233,7 +113389,7 @@
     {
       "name": "Chris Burke",
       "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-      "joins": 22,
+      "joins": 23,
       "cancels": 2
     },
     {
@@ -113435,14 +113591,14 @@
       "cancels": 1
     },
     {
-      "name": "Bob Bloxom",
-      "uid": "NF8poE8TAkaB2msKfrc1JxvRjhz2",
-      "joins": 10,
+      "name": "Wesley Allen",
+      "uid": "ltek1zI7A0hCwY2cf9az6uS1Vi12",
+      "joins": 11,
       "cancels": 1
     },
     {
-      "name": "Janet Green",
-      "uid": "njVUlOo2U7ZHQqtU9DITVgL1JNC2",
+      "name": "Bob Bloxom",
+      "uid": "NF8poE8TAkaB2msKfrc1JxvRjhz2",
       "joins": 10,
       "cancels": 1
     },
@@ -113459,9 +113615,9 @@
       "cancels": 1
     },
     {
-      "name": "Wesley Allen",
-      "uid": "ltek1zI7A0hCwY2cf9az6uS1Vi12",
-      "joins": 10,
+      "name": "Janet Green",
+      "uid": "njVUlOo2U7ZHQqtU9DITVgL1JNC2",
+      "joins": 9,
       "cancels": 1
     },
     {
@@ -113777,6 +113933,12 @@
       "cancels": 0
     },
     {
+      "name": "Joseph Hall",
+      "uid": "82tIUJD3HJRwcRdtzfdzhp3izVk1",
+      "joins": 8,
+      "cancels": 0
+    },
+    {
       "name": "Jiyeon Kim",
       "uid": "mJePuRp0WZccZsBl10dY5u6BU9B2",
       "joins": 8,
@@ -113810,12 +113972,6 @@
       "name": "Brett Parker",
       "uid": "KS4c07AFvmhLpJ2g24gIM5qYEMx2",
       "joins": 8,
-      "cancels": 0
-    },
-    {
-      "name": "Joseph Hall",
-      "uid": "82tIUJD3HJRwcRdtzfdzhp3izVk1",
-      "joins": 7,
       "cancels": 0
     },
     {
@@ -113999,6 +114155,12 @@
       "cancels": 0
     },
     {
+      "name": "Jon Daly",
+      "uid": "vH38tjNRUaTRMQTDCi7VHYVz8v53",
+      "joins": 5,
+      "cancels": 0
+    },
+    {
       "name": "Mike Jones",
       "uid": "sGHqAo55SPgGNo5i2TCK4jbyeIJ2",
       "joins": 5,
@@ -114115,12 +114277,6 @@
     {
       "name": "Lynda Mai",
       "uid": "ZI6MzfReKJgN5sMQsYNxnzADzON2",
-      "joins": 4,
-      "cancels": 0
-    },
-    {
-      "name": "Jon Daly",
-      "uid": "vH38tjNRUaTRMQTDCi7VHYVz8v53",
       "joins": 4,
       "cancels": 0
     },
@@ -114259,6 +114415,12 @@
     {
       "name": "Kristi Prendergast",
       "uid": "V6wktAhQNFMcitwhGAjfww7Xrty1",
+      "joins": 3,
+      "cancels": 0
+    },
+    {
+      "name": "Craig Patton",
+      "uid": "IF5c6TGdRdf5gD1swfaeZjuqhg23",
       "joins": 3,
       "cancels": 0
     },
@@ -119981,9 +120143,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ae0-1967-7554-a5ed-e547cfbca297",
           "status": "upcoming",
           "capacity": 24,
-          "count": 18,
+          "count": 19,
           "is_full": false,
-          "spots_left": 6
+          "spots_left": 5
         },
         {
           "cloaked": false,
@@ -120234,500 +120396,6 @@
         }
       ],
       "offenses": []
-    },
-    {
-      "name": "Naren Konda",
-      "name_raw": "Naren K.",
-      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-      "cloaked": false,
-      "dupr_id": "59VE0V",
-      "rating": "4.871",
-      "sessions": [
-        {
-          "cloaked": false,
-          "title": "DUPR 4.5 Open Play",
-          "start": "SAT DEC 26  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-12-26T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
-          "status": "upcoming",
-          "capacity": 12,
-          "count": 9,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.5 Open Play",
-          "start": "FRI DEC 25  12:00 PM",
-          "end": "2:00 PM",
-          "start_iso": "2026-12-25T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a28ac7-08ac-7554-a5d6-6fb1af34e0da",
-          "status": "completed",
-          "capacity": 12,
-          "count": 5,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.5 Open Play",
-          "start": "WED DEC 23  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-12-23T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a27a77-aa77-7000-80a9-16d50efcb73a",
-          "status": "completed",
-          "capacity": 12,
-          "count": 5,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED DEC 16  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-12-16T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a2658f-456b-7ff6-ae39-c40570e92faa",
-          "status": "completed",
-          "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 12  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-12-12T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a24243-92fc-7bbd-a172-f28a91ca594b",
-          "status": "completed",
-          "capacity": 40,
-          "count": 34,
-          "is_full": false,
-          "spots_left": 6
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED DEC 9  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-12-09T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a239af-b33f-7bbd-9d99-58ed36a96a53",
-          "status": "completed",
-          "capacity": 30,
-          "count": 26,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU DEC 3  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-12-03T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a20948-c270-7440-934e-2a75c46ffa11",
-          "status": "completed",
-          "capacity": 12,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "WED NOV 25  4:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-11-25T16:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c73f-8648-755f-a509-c5311e744216",
-          "status": "completed",
-          "capacity": 30,
-          "count": 18,
-          "is_full": false,
-          "spots_left": 12
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.5 Open Play",
-          "start": "SUN NOV 22  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-22T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1f588-58ab-7ee4-878b-59095f520975",
-          "status": "completed",
-          "capacity": 18,
-          "count": 15,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN OCT 18  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-10-18T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a10869-f231-7000-8089-2aa6a93100bb",
-          "status": "completed",
-          "capacity": 40,
-          "count": 27,
-          "is_full": false,
-          "spots_left": 13
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "TUE OCT 6  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-10-06T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0e8b7-be25-7bb0-9792-069eb88268d8",
-          "status": "completed",
-          "capacity": 12,
-          "count": 2,
-          "is_full": false,
-          "spots_left": 10
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "TUE OCT 6  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-10-06T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0d3df-2e21-7ff5-b487-26a203b14942",
-          "status": "completed",
-          "capacity": 24,
-          "count": 20,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "MON OCT 5  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-10-05T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a07d77-959d-7227-a09d-11946599e362",
-          "status": "completed",
-          "capacity": 30,
-          "count": 21,
-          "is_full": false,
-          "spots_left": 9
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN OCT 4  2:00 PM",
-          "end": "6:00 PM",
-          "start_iso": "2026-10-04T14:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0e359-bef0-7ff5-b92d-a8d43d0a7486",
-          "status": "completed",
-          "capacity": 40,
-          "count": 40,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU OCT 1  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-10-01T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0cf8b-6ea0-7ff5-b2df-6f5df001a1f5",
-          "status": "completed",
-          "capacity": 12,
-          "count": 1,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON AUG 31  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-08-31T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ffc0d-514e-7000-8065-5fa3c9a94e49",
-          "status": "completed",
-          "capacity": 12,
-          "count": 1,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.5 Open Play",
-          "start": "SAT AUG 29  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-29T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a01b1f-216c-7885-8644-1b5eb0338f60",
-          "status": "completed",
-          "capacity": 18,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "THU AUG 27  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-08-27T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fe71f-3b38-7554-bc2e-f47b31675da6",
-          "status": "completed",
-          "capacity": 36,
-          "count": 36,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.5 Open Play",
-          "start": "SAT JUL 18  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-18T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ee68b-269f-7000-9b20-758eaa35cf80",
-          "status": "completed",
-          "capacity": 12,
-          "count": 7,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "THU JUL 2  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-07-02T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ef028-8af6-7000-b57f-9bd4f5e5555c",
-          "status": "completed",
-          "capacity": 30,
-          "count": 23,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "TUE JUN 30  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-06-30T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ead67-aa42-7000-8435-d4575c52ba16",
-          "status": "completed",
-          "capacity": 18,
-          "count": 16,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON JUN 22  8:00 PM",
-          "end": "10:00 PM",
-          "start_iso": "2026-06-22T20:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e31fa-f498-7cc5-ac7d-73d85863b2e7",
-          "status": "completed",
-          "capacity": 12,
-          "count": 2,
-          "is_full": false,
-          "spots_left": 10
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI MAY 22  6:00 PM",
-          "end": "8:00 PM",
-          "start_iso": "2026-05-22T18:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dd4f6-5cd0-7114-94df-51fec5b4a8ad",
-          "status": "completed",
-          "capacity": 24,
-          "count": 24,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "ADVANCED Performance Play Sunday",
-          "start": "SUN APR 5  12:00 PM",
-          "end": "4:00 PM",
-          "start_iso": "2026-04-05T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019d3fe1-6f45-7000-905a-98eb79abb91e",
-          "status": "completed",
-          "capacity": 34,
-          "count": 32,
-          "is_full": false,
-          "spots_left": 2
-        }
-      ],
-      "activity": [
-        {
-          "ts": "2026-12-24T22:59:29",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "DUPR 4.5 Open Play",
-          "start": "SAT DEC 26  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.75"
-        },
-        {
-          "ts": "2026-12-24T22:59:27",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "DUPR 4.5 Open Play",
-          "start": "FRI DEC 25  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a28ac7-08ac-7554-a5d6-6fb1af34e0da",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.75"
-        },
-        {
-          "ts": "2026-12-22T11:49:59",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "DUPR 4.5 Open Play",
-          "start": "WED DEC 23  8:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a27a77-aa77-7000-80a9-16d50efcb73a",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.75"
-        },
-        {
-          "ts": "2026-12-13T09:12:55",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "4.0 Open Play",
-          "start": "WED DEC 16  8:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a2658f-456b-7ff6-ae39-c40570e92faa",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-12-13T09:12:50",
-          "type": "cancel",
-          "name": "Naren Konda",
-          "title": "DUPR 4.5 Open Play",
-          "start": "SUN DEC 13  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a24235-ba83-7bbd-a15f-1705f57af6aa",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-12-11T22:27:27",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 12  2:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a24243-92fc-7bbd-a172-f28a91ca594b",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-12-10T19:46:22",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "DUPR 4.5 Open Play",
-          "start": "SUN DEC 13  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a24235-ba83-7bbd-a15f-1705f57af6aa",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-12-10T19:46:15",
-          "type": "cancel",
-          "name": "Naren Konda",
-          "title": "4.0 Open Play",
-          "start": "THU DEC 10  8:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a239b6-d6e4-7bbd-9d9f-4b6b305d66c8",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-12-06T10:00:19",
-          "type": "cancel",
-          "name": "Naren Konda",
-          "title": "DUPR 4.5 Open Play",
-          "start": "SUN DEC 6  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.871"
-        },
-        {
-          "ts": "2026-12-05T15:06:38",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "4.0 Open Play",
-          "start": "WED DEC 9  8:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a239af-b33f-7bbd-9d99-58ed36a96a53",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-12-05T15:06:34",
-          "type": "cancel",
-          "name": "Naren Konda",
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 5  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-11-30T22:38:30",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "4.0 Open Play",
-          "start": "THU DEC 3  8:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a20948-c270-7440-934e-2a75c46ffa11",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-11-30T20:09:14",
-          "type": "cancel",
-          "name": "Naren Konda",
-          "title": "4.0 Open Play",
-          "start": "MON NOV 30  8:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c12e-0371-7005-91fc-e5efd806bdb5",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-11-30T19:53:51",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "DUPR 4.5 Open Play",
-          "start": "SUN DEC 6  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.871"
-        },
-        {
-          "ts": "2026-11-30T19:53:50",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "ADVANCED Performance Play Saturday",
-          "start": "SAT DEC 5  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        },
-        {
-          "ts": "2026-11-30T19:46:11",
-          "type": "join",
-          "name": "Naren Konda",
-          "title": "4.0 Open Play",
-          "start": "MON NOV 30  8:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c12e-0371-7005-91fc-e5efd806bdb5",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "rating": "4.92"
-        }
-      ],
-      "offenses": [
-        {
-          "kind": "thief",
-          "session_title": "4.0 Open Play",
-          "session_url": "https://ppbrva.podplay.app/community/events/01a1c12e-0371-7005-91fc-e5efd806bdb5",
-          "session_start": "MON NOV 30  8:00 PM",
-          "ts": "2026-11-30T20:01:18",
-          "reason": ""
-        }
-      ]
     },
     {
       "name": "Todd Springer",
@@ -124607,6 +124275,520 @@
       "offenses": []
     },
     {
+      "name": "Naren Konda",
+      "name_raw": "Naren K.",
+      "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+      "cloaked": false,
+      "dupr_id": "59VE0V",
+      "rating": "4.871",
+      "sessions": [
+        {
+          "cloaked": false,
+          "title": "DUPR 4.5 Open Play",
+          "start": "SUN DEC 27  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-12-27T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a28f54-c90c-7bb4-bb87-1a85c52cc06b",
+          "status": "upcoming",
+          "capacity": 12,
+          "count": 3,
+          "is_full": false,
+          "spots_left": 9
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.5 Open Play",
+          "start": "FRI DEC 25  12:00 PM",
+          "end": "2:00 PM",
+          "start_iso": "2026-12-25T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a28ac7-08ac-7554-a5d6-6fb1af34e0da",
+          "status": "completed",
+          "capacity": 12,
+          "count": 5,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.5 Open Play",
+          "start": "WED DEC 23  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-12-23T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a27a77-aa77-7000-80a9-16d50efcb73a",
+          "status": "completed",
+          "capacity": 12,
+          "count": 5,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED DEC 16  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-12-16T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a2658f-456b-7ff6-ae39-c40570e92faa",
+          "status": "completed",
+          "capacity": 12,
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 12  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-12-12T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a24243-92fc-7bbd-a172-f28a91ca594b",
+          "status": "completed",
+          "capacity": 40,
+          "count": 34,
+          "is_full": false,
+          "spots_left": 6
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED DEC 9  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-12-09T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a239af-b33f-7bbd-9d99-58ed36a96a53",
+          "status": "completed",
+          "capacity": 30,
+          "count": 26,
+          "is_full": false,
+          "spots_left": 4
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU DEC 3  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-12-03T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a20948-c270-7440-934e-2a75c46ffa11",
+          "status": "completed",
+          "capacity": 12,
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "WED NOV 25  4:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-11-25T16:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c73f-8648-755f-a509-c5311e744216",
+          "status": "completed",
+          "capacity": 30,
+          "count": 18,
+          "is_full": false,
+          "spots_left": 12
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.5 Open Play",
+          "start": "SUN NOV 22  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-22T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1f588-58ab-7ee4-878b-59095f520975",
+          "status": "completed",
+          "capacity": 18,
+          "count": 15,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN OCT 18  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-10-18T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a10869-f231-7000-8089-2aa6a93100bb",
+          "status": "completed",
+          "capacity": 40,
+          "count": 27,
+          "is_full": false,
+          "spots_left": 13
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "TUE OCT 6  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-10-06T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0e8b7-be25-7bb0-9792-069eb88268d8",
+          "status": "completed",
+          "capacity": 12,
+          "count": 2,
+          "is_full": false,
+          "spots_left": 10
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "TUE OCT 6  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-10-06T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0d3df-2e21-7ff5-b487-26a203b14942",
+          "status": "completed",
+          "capacity": 24,
+          "count": 20,
+          "is_full": false,
+          "spots_left": 4
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "MON OCT 5  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-10-05T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a07d77-959d-7227-a09d-11946599e362",
+          "status": "completed",
+          "capacity": 30,
+          "count": 21,
+          "is_full": false,
+          "spots_left": 9
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN OCT 4  2:00 PM",
+          "end": "6:00 PM",
+          "start_iso": "2026-10-04T14:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0e359-bef0-7ff5-b92d-a8d43d0a7486",
+          "status": "completed",
+          "capacity": 40,
+          "count": 40,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU OCT 1  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-10-01T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0cf8b-6ea0-7ff5-b2df-6f5df001a1f5",
+          "status": "completed",
+          "capacity": 12,
+          "count": 1,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON AUG 31  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-08-31T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ffc0d-514e-7000-8065-5fa3c9a94e49",
+          "status": "completed",
+          "capacity": 12,
+          "count": 1,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.5 Open Play",
+          "start": "SAT AUG 29  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-29T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a01b1f-216c-7885-8644-1b5eb0338f60",
+          "status": "completed",
+          "capacity": 18,
+          "count": 11,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "THU AUG 27  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-08-27T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fe71f-3b38-7554-bc2e-f47b31675da6",
+          "status": "completed",
+          "capacity": 36,
+          "count": 36,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.5 Open Play",
+          "start": "SAT JUL 18  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-18T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ee68b-269f-7000-9b20-758eaa35cf80",
+          "status": "completed",
+          "capacity": 12,
+          "count": 7,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "THU JUL 2  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-07-02T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ef028-8af6-7000-b57f-9bd4f5e5555c",
+          "status": "completed",
+          "capacity": 30,
+          "count": 23,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE JUN 30  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-06-30T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ead67-aa42-7000-8435-d4575c52ba16",
+          "status": "completed",
+          "capacity": 18,
+          "count": 16,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON JUN 22  8:00 PM",
+          "end": "10:00 PM",
+          "start_iso": "2026-06-22T20:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e31fa-f498-7cc5-ac7d-73d85863b2e7",
+          "status": "completed",
+          "capacity": 12,
+          "count": 2,
+          "is_full": false,
+          "spots_left": 10
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI MAY 22  6:00 PM",
+          "end": "8:00 PM",
+          "start_iso": "2026-05-22T18:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dd4f6-5cd0-7114-94df-51fec5b4a8ad",
+          "status": "completed",
+          "capacity": 24,
+          "count": 24,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "ADVANCED Performance Play Sunday",
+          "start": "SUN APR 5  12:00 PM",
+          "end": "4:00 PM",
+          "start_iso": "2026-04-05T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019d3fe1-6f45-7000-905a-98eb79abb91e",
+          "status": "completed",
+          "capacity": 34,
+          "count": 32,
+          "is_full": false,
+          "spots_left": 2
+        }
+      ],
+      "activity": [
+        {
+          "ts": "2026-12-26T09:41:55",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "SUN DEC 27  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a28f54-c90c-7bb4-bb87-1a85c52cc06b",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.75"
+        },
+        {
+          "ts": "2026-12-26T09:41:53",
+          "type": "cancel",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "SAT DEC 26  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.75"
+        },
+        {
+          "ts": "2026-12-24T22:59:29",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "SAT DEC 26  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a28adf-dbb8-7554-a5ec-a425760a85c5",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.75"
+        },
+        {
+          "ts": "2026-12-24T22:59:27",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "FRI DEC 25  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a28ac7-08ac-7554-a5d6-6fb1af34e0da",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.75"
+        },
+        {
+          "ts": "2026-12-22T11:49:59",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "WED DEC 23  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a27a77-aa77-7000-80a9-16d50efcb73a",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.75"
+        },
+        {
+          "ts": "2026-12-13T09:12:55",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "4.0 Open Play",
+          "start": "WED DEC 16  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a2658f-456b-7ff6-ae39-c40570e92faa",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-12-13T09:12:50",
+          "type": "cancel",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "SUN DEC 13  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a24235-ba83-7bbd-a15f-1705f57af6aa",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-12-11T22:27:27",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 12  2:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a24243-92fc-7bbd-a172-f28a91ca594b",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-12-10T19:46:22",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "SUN DEC 13  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a24235-ba83-7bbd-a15f-1705f57af6aa",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-12-10T19:46:15",
+          "type": "cancel",
+          "name": "Naren Konda",
+          "title": "4.0 Open Play",
+          "start": "THU DEC 10  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a239b6-d6e4-7bbd-9d9f-4b6b305d66c8",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-12-06T10:00:19",
+          "type": "cancel",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "SUN DEC 6  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.871"
+        },
+        {
+          "ts": "2026-12-05T15:06:38",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "4.0 Open Play",
+          "start": "WED DEC 9  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a239af-b33f-7bbd-9d99-58ed36a96a53",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-12-05T15:06:34",
+          "type": "cancel",
+          "name": "Naren Konda",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-11-30T22:38:30",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "4.0 Open Play",
+          "start": "THU DEC 3  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a20948-c270-7440-934e-2a75c46ffa11",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-11-30T20:09:14",
+          "type": "cancel",
+          "name": "Naren Konda",
+          "title": "4.0 Open Play",
+          "start": "MON NOV 30  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c12e-0371-7005-91fc-e5efd806bdb5",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-11-30T19:53:51",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "DUPR 4.5 Open Play",
+          "start": "SUN DEC 6  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228e0-f899-7ee3-9009-d46e211a47e0",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.871"
+        },
+        {
+          "ts": "2026-11-30T19:53:50",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "ADVANCED Performance Play Saturday",
+          "start": "SAT DEC 5  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a228dc-4a2e-7ee3-8fff-43e870259c37",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        },
+        {
+          "ts": "2026-11-30T19:46:11",
+          "type": "join",
+          "name": "Naren Konda",
+          "title": "4.0 Open Play",
+          "start": "MON NOV 30  8:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c12e-0371-7005-91fc-e5efd806bdb5",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "rating": "4.92"
+        }
+      ],
+      "offenses": [
+        {
+          "kind": "thief",
+          "session_title": "4.0 Open Play",
+          "session_url": "https://ppbrva.podplay.app/community/events/01a1c12e-0371-7005-91fc-e5efd806bdb5",
+          "session_start": "MON NOV 30  8:00 PM",
+          "ts": "2026-11-30T20:01:18",
+          "reason": ""
+        }
+      ]
+    },
+    {
       "name": "GL",
       "name_raw": "Georgia L.",
       "uid": "6jGem3ftR5gj2KOXt0VMhjqfUw82",
@@ -125474,9 +125656,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
           "status": "upcoming",
           "capacity": 12,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 1
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
         },
         {
           "cloaked": false,
@@ -125758,6 +125940,830 @@
           "reason": ""
         }
       ]
+    },
+    {
+      "name": "Chris Burke",
+      "name_raw": "Chris S. B.",
+      "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+      "cloaked": false,
+      "dupr_id": "355JD0",
+      "rating": "4.450",
+      "sessions": [
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE DEC 29  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-12-29T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
+          "status": "upcoming",
+          "capacity": 12,
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.5/4.0 Open Play",
+          "start": "TUE DEC 22  12:00 PM",
+          "end": "2:00 PM",
+          "start_iso": "2026-12-22T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a27542-e1f7-711e-b24f-573abf4c5833",
+          "status": "completed",
+          "capacity": 24,
+          "count": 16,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON DEC 21  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-12-21T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a251a7-19ea-7eef-bb19-edc8e99232f9",
+          "status": "completed",
+          "capacity": 48,
+          "count": 46,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON DEC 14  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-12-14T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a25181-9980-7eef-bae3-4075c6ffb2e3",
+          "status": "completed",
+          "capacity": 42,
+          "count": 41,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON DEC 7  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-12-07T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a20925-a1fb-7440-9307-3625da5fcd3e",
+          "status": "completed",
+          "capacity": 36,
+          "count": 36,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED DEC 2  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-12-02T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a20924-a257-7440-92fe-aba637f9d8fc",
+          "status": "completed",
+          "capacity": 12,
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON NOV 30  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-30T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a169ff-cf8d-7009-9fe3-a87b9ad1a1bf",
+          "status": "completed",
+          "capacity": 12,
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "SUN NOV 29  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-29T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a17441-69d2-7009-a2d5-655ddca71253",
+          "status": "completed",
+          "capacity": 24,
+          "count": 13,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU NOV 19  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-19T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1c11a-18e3-7005-91b7-30699825d28c",
+          "status": "completed",
+          "capacity": 42,
+          "count": 40,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON NOV 9  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-09T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a16a00-73cf-7009-9fea-33c877c57428",
+          "status": "completed",
+          "capacity": 54,
+          "count": 42,
+          "is_full": false,
+          "spots_left": 12
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "FRI NOV 6  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-06T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-3fc7-7eeb-9744-fc7e280ab93e",
+          "status": "completed",
+          "capacity": 6,
+          "count": 6,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU NOV 5  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-05T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a16a00-723c-7009-9fe7-e5eccea227d0",
+          "status": "completed",
+          "capacity": 42,
+          "count": 40,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED NOV 4  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-04T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a16a00-7112-7009-9fe6-7eaa22b8a019",
+          "status": "completed",
+          "capacity": 54,
+          "count": 43,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE NOV 3  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-11-03T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a169ff-c19f-7009-9fd8-f48e48e14552",
+          "status": "completed",
+          "capacity": 6,
+          "count": 6,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "TUE OCT 27  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-27T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a12286-65b5-7dd2-9073-6aa2b340c72c",
+          "status": "completed",
+          "capacity": 42,
+          "count": 37,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON OCT 26  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-26T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a12286-648b-7dd2-9072-0413e1f06e56",
+          "status": "completed",
+          "capacity": 36,
+          "count": 31,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI OCT 23  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-23T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a12286-634b-7dd2-9070-9e9f17a57466",
+          "status": "completed",
+          "capacity": 48,
+          "count": 37,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU OCT 22  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-22T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a12286-6219-7dd2-906f-329dfbb2e2df",
+          "status": "completed",
+          "capacity": 36,
+          "count": 29,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED OCT 21  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-21T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a12286-60c4-7dd2-906d-ca48dbea6ed2",
+          "status": "completed",
+          "capacity": 48,
+          "count": 39,
+          "is_full": false,
+          "spots_left": 9
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON OCT 19  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-19T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0e8ab-e468-7bb0-9771-add05b84d9c0",
+          "status": "completed",
+          "capacity": 12,
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED OCT 14  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-14T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0e8ab-e19d-7bb0-976f-b3f7c765a90c",
+          "status": "completed",
+          "capacity": 12,
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON OCT 12  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-12T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0ca08-6980-7116-90bc-8bfdf1ead914",
+          "status": "completed",
+          "capacity": 48,
+          "count": 41,
+          "is_full": false,
+          "spots_left": 7
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI OCT 2  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-10-02T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a0ca08-66bb-7116-90b9-bd455c9a6484",
+          "status": "completed",
+          "capacity": 48,
+          "count": 35,
+          "is_full": false,
+          "spots_left": 13
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED SEP 30  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-30T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a067b7-19a5-777f-a69a-a13ab45be486",
+          "status": "completed",
+          "capacity": 12,
+          "count": 9,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON SEP 28  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-28T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a067b7-1841-777f-a699-555cdc994f38",
+          "status": "completed",
+          "capacity": 12,
+          "count": 9,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE SEP 22  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-22T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a067b7-1373-777f-a696-b2f76ea5eb95",
+          "status": "completed",
+          "capacity": 12,
+          "count": 10,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON SEP 21  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-21T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a067b7-12ab-777f-a696-0fc96cc80257",
+          "status": "completed",
+          "capacity": 12,
+          "count": 6,
+          "is_full": false,
+          "spots_left": 6
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "THU SEP 17  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-17T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a067b7-1113-777f-a694-b87d0556f767",
+          "status": "completed",
+          "capacity": 12,
+          "count": 9,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED SEP 16  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-16T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/01a067b7-106d-777f-a694-17b4796b9422",
+          "status": "completed",
+          "capacity": 12,
+          "count": 6,
+          "is_full": false,
+          "spots_left": 6
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "FRI SEP 4  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-04T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ffc0e-ddbb-7000-806c-b894be21b901",
+          "status": "completed",
+          "capacity": 6,
+          "count": 6,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU SEP 3  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-03T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ffc0f-5de2-7000-806e-c496f0570682",
+          "status": "completed",
+          "capacity": 42,
+          "count": 38,
+          "is_full": false,
+          "spots_left": 4
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED SEP 2  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-02T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ffc0e-d8d8-7eed-a223-874219f390f6",
+          "status": "completed",
+          "capacity": 12,
+          "count": 8,
+          "is_full": false,
+          "spots_left": 4
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE SEP 1  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-09-01T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ffc0e-d7be-7000-806b-699606f391b2",
+          "status": "completed",
+          "capacity": 12,
+          "count": 7,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON AUG 31  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-31T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fe70c-a10e-7ff8-8a05-e1c1ae6b41a5",
+          "status": "completed",
+          "capacity": 12,
+          "count": 7,
+          "is_full": false,
+          "spots_left": 5
+        },
+        {
+          "cloaked": false,
+          "title": "Wild Donkey League - DRAFT DAY (Men's)",
+          "start": "SUN AUG 30  12:00 PM",
+          "end": "2:00 PM",
+          "start_iso": "2026-08-30T12:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019faf85-2fb1-7ee4-8900-8863f34cae91",
+          "status": "completed",
+          "capacity": 35,
+          "count": 35,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI AUG 28  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-28T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fe70d-1537-7ff8-8a0a-e22252fefa66",
+          "status": "completed",
+          "capacity": 48,
+          "count": 40,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "WED AUG 26  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-26T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fe70d-11f5-7ff8-8a08-127ec55ff98b",
+          "status": "completed",
+          "capacity": 48,
+          "count": 37,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "TUE AUG 25  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-25T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fe70d-1028-7ff8-8a06-ab8de00d7961",
+          "status": "completed",
+          "capacity": 36,
+          "count": 25,
+          "is_full": false,
+          "spots_left": 11
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON AUG 24  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-24T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fcdaf-1cd4-7113-b7e3-a20ccaa52c4d",
+          "status": "completed",
+          "capacity": 42,
+          "count": 28,
+          "is_full": false,
+          "spots_left": 14
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "THU AUG 20  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-20T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fcdaf-19a0-7113-b7e2-3e89626479bd",
+          "status": "completed",
+          "capacity": 42,
+          "count": 34,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED AUG 19  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-19T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fcdae-ac6b-7113-b7de-aca06fd8065d",
+          "status": "completed",
+          "capacity": 12,
+          "count": 10,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE AUG 18  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-18T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fcdae-ab6a-7ffc-ac9d-88dd479a0bb1",
+          "status": "completed",
+          "capacity": 6,
+          "count": 3,
+          "is_full": false,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON AUG 17  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-17T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fc84c-2bcb-7ee1-aaf9-8fde9710a1b6",
+          "status": "completed",
+          "capacity": 6,
+          "count": 5,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "TUE AUG 11  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-08-11T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019fc84c-71f8-7ee1-aafa-365d52364f48",
+          "status": "completed",
+          "capacity": 42,
+          "count": 30,
+          "is_full": false,
+          "spots_left": 12
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "THU JUL 30  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-30T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f613e-697c-799f-94bc-9ad275ee6d60",
+          "status": "completed",
+          "capacity": 12,
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON JUL 27  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-27T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-fd3f-799a-a1aa-470c9a48a061",
+          "status": "completed",
+          "capacity": 48,
+          "count": 40,
+          "is_full": false,
+          "spots_left": 8
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.5 Open Play",
+          "start": "SAT JUL 25  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-25T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019ee68b-29dc-7000-a6b9-6b2401d312b0",
+          "status": "completed",
+          "capacity": 12,
+          "count": 10,
+          "is_full": false,
+          "spots_left": 2
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED JUL 22  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-22T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-90d6-7667-80d1-092d8341d218",
+          "status": "completed",
+          "capacity": 12,
+          "count": 11,
+          "is_full": true,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE JUL 21  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-21T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-9020-7667-80d0-3721dca6369c",
+          "status": "completed",
+          "capacity": 12,
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON JUL 20  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-20T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-8f50-7667-80cf-5940dbcbd614",
+          "status": "completed",
+          "capacity": 12,
+          "count": 6,
+          "is_full": false,
+          "spots_left": 6
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI JUL 17  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-17T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f2896-ac40-7aa2-8202-9805fd6f6f92",
+          "status": "completed",
+          "capacity": 42,
+          "count": 39,
+          "is_full": true,
+          "spots_left": 3
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED JUL 15  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-15T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f2899-abb4-7aaf-83f3-c14e3d7aefc5",
+          "status": "completed",
+          "capacity": 12,
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON JUL 13  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-13T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f2892-c749-7aa2-81f8-034dc456e02f",
+          "status": "completed",
+          "capacity": 42,
+          "count": 33,
+          "is_full": false,
+          "spots_left": 9
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "FRI JUL 10  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-07-10T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019f18f1-5506-7667-9f4f-38bab9abc91f",
+          "status": "completed",
+          "capacity": 48,
+          "count": 34,
+          "is_full": false,
+          "spots_left": 14
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON JUN 29  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-06-29T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019e2c4f-0c72-7cc5-9c12-b2b64492a3a0",
+          "status": "completed",
+          "capacity": 48,
+          "count": 34,
+          "is_full": false,
+          "spots_left": 14
+        },
+        {
+          "cloaked": false,
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON MAY 25  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-05-25T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019dbbbd-4fbc-7bb3-92d9-6c1bfc4fd208",
+          "status": "completed",
+          "capacity": 12,
+          "count": 12,
+          "is_full": true,
+          "spots_left": 0
+        },
+        {
+          "cloaked": false,
+          "title": "4.0 Open Play",
+          "start": "MON APR 27  10:00 AM",
+          "end": "12:00 PM",
+          "start_iso": "2026-04-27T10:00:00",
+          "url": "https://ppbrva.podplay.app/community/events/019d4f4f-dae4-777b-a9ba-5551557328b5",
+          "status": "completed",
+          "capacity": 48,
+          "count": 43,
+          "is_full": false,
+          "spots_left": 5
+        }
+      ],
+      "activity": [
+        {
+          "ts": "2026-12-26T09:41:58",
+          "type": "join",
+          "name": "Chris Burke",
+          "title": "DUPR 4.0 Open Play",
+          "start": "TUE DEC 29  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "rating": "4.38"
+        },
+        {
+          "ts": "2026-12-21T16:05:13",
+          "type": "join",
+          "name": "Chris Burke",
+          "title": "4.5/4.0 Open Play",
+          "start": "TUE DEC 22  12:00 PM",
+          "url": "https://ppbrva.podplay.app/community/events/01a27542-e1f7-711e-b24f-573abf4c5833",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "rating": "4.38"
+        },
+        {
+          "ts": "2026-12-12T16:12:04",
+          "type": "cancel",
+          "name": "Chris Burke",
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON DEC 14  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a25180-ed88-7eef-badf-9006525dcfc4",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "rating": "4.45"
+        },
+        {
+          "ts": "2026-12-12T16:12:01",
+          "type": "join",
+          "name": "Chris Burke",
+          "title": "4.0 Open Play",
+          "start": "MON DEC 14  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a25181-9980-7eef-bae3-4075c6ffb2e3",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "rating": "4.45"
+        },
+        {
+          "ts": "2026-11-29T20:22:16",
+          "type": "join",
+          "name": "Chris Burke",
+          "title": "DUPR 4.0 Open Play",
+          "start": "WED DEC 2  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a20924-a257-7440-92fe-aba637f9d8fc",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "rating": "4.45"
+        },
+        {
+          "ts": "2026-11-29T20:14:26",
+          "type": "join",
+          "name": "Chris Burke",
+          "title": "DUPR 4.0 Open Play",
+          "start": "MON NOV 30  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a169ff-cf8d-7009-9fe3-a87b9ad1a1bf",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "rating": "4.45"
+        },
+        {
+          "ts": "2026-11-29T10:24:02",
+          "type": "join",
+          "name": "Chris Burke",
+          "title": "4.0 Open Play",
+          "start": "SUN NOV 29  10:00 AM",
+          "url": "https://ppbrva.podplay.app/community/events/01a17441-69d2-7009-a2d5-655ddca71253",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "rating": "4.45"
+        }
+      ],
+      "offenses": []
     },
     {
       "name": "Adrian Bedard",
@@ -129558,807 +130564,6 @@
         }
       ],
       "activity": [],
-      "offenses": []
-    },
-    {
-      "name": "Chris Burke",
-      "name_raw": "Chris S. B.",
-      "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-      "cloaked": false,
-      "dupr_id": "355JD0",
-      "rating": "4.450",
-      "sessions": [
-        {
-          "cloaked": false,
-          "title": "4.5/4.0 Open Play",
-          "start": "TUE DEC 22  12:00 PM",
-          "end": "2:00 PM",
-          "start_iso": "2026-12-22T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a27542-e1f7-711e-b24f-573abf4c5833",
-          "status": "completed",
-          "capacity": 24,
-          "count": 16,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON DEC 21  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-12-21T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a251a7-19ea-7eef-bb19-edc8e99232f9",
-          "status": "completed",
-          "capacity": 48,
-          "count": 46,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON DEC 14  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-12-14T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a25181-9980-7eef-bae3-4075c6ffb2e3",
-          "status": "completed",
-          "capacity": 42,
-          "count": 41,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON DEC 7  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-12-07T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a20925-a1fb-7440-9307-3625da5fcd3e",
-          "status": "completed",
-          "capacity": 36,
-          "count": 36,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED DEC 2  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-12-02T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a20924-a257-7440-92fe-aba637f9d8fc",
-          "status": "completed",
-          "capacity": 12,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON NOV 30  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-30T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a169ff-cf8d-7009-9fe3-a87b9ad1a1bf",
-          "status": "completed",
-          "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "SUN NOV 29  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-29T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a17441-69d2-7009-a2d5-655ddca71253",
-          "status": "completed",
-          "capacity": 24,
-          "count": 13,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU NOV 19  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-19T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1c11a-18e3-7005-91b7-30699825d28c",
-          "status": "completed",
-          "capacity": 42,
-          "count": 40,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON NOV 9  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-09T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a16a00-73cf-7009-9fea-33c877c57428",
-          "status": "completed",
-          "capacity": 54,
-          "count": 42,
-          "is_full": false,
-          "spots_left": 12
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "FRI NOV 6  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-06T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a1a2dc-3fc7-7eeb-9744-fc7e280ab93e",
-          "status": "completed",
-          "capacity": 6,
-          "count": 6,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU NOV 5  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-05T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a16a00-723c-7009-9fe7-e5eccea227d0",
-          "status": "completed",
-          "capacity": 42,
-          "count": 40,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED NOV 4  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-04T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a16a00-7112-7009-9fe6-7eaa22b8a019",
-          "status": "completed",
-          "capacity": 54,
-          "count": 43,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "TUE NOV 3  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-11-03T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a169ff-c19f-7009-9fd8-f48e48e14552",
-          "status": "completed",
-          "capacity": 6,
-          "count": 6,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "TUE OCT 27  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-27T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a12286-65b5-7dd2-9073-6aa2b340c72c",
-          "status": "completed",
-          "capacity": 42,
-          "count": 37,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON OCT 26  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-26T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a12286-648b-7dd2-9072-0413e1f06e56",
-          "status": "completed",
-          "capacity": 36,
-          "count": 31,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI OCT 23  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-23T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a12286-634b-7dd2-9070-9e9f17a57466",
-          "status": "completed",
-          "capacity": 48,
-          "count": 37,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU OCT 22  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-22T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a12286-6219-7dd2-906f-329dfbb2e2df",
-          "status": "completed",
-          "capacity": 36,
-          "count": 29,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED OCT 21  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-21T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a12286-60c4-7dd2-906d-ca48dbea6ed2",
-          "status": "completed",
-          "capacity": 48,
-          "count": 39,
-          "is_full": false,
-          "spots_left": 9
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON OCT 19  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-19T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0e8ab-e468-7bb0-9771-add05b84d9c0",
-          "status": "completed",
-          "capacity": 12,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED OCT 14  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-14T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0e8ab-e19d-7bb0-976f-b3f7c765a90c",
-          "status": "completed",
-          "capacity": 12,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON OCT 12  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-12T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0ca08-6980-7116-90bc-8bfdf1ead914",
-          "status": "completed",
-          "capacity": 48,
-          "count": 41,
-          "is_full": false,
-          "spots_left": 7
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI OCT 2  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-10-02T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a0ca08-66bb-7116-90b9-bd455c9a6484",
-          "status": "completed",
-          "capacity": 48,
-          "count": 35,
-          "is_full": false,
-          "spots_left": 13
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED SEP 30  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-30T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a067b7-19a5-777f-a69a-a13ab45be486",
-          "status": "completed",
-          "capacity": 12,
-          "count": 9,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON SEP 28  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-28T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a067b7-1841-777f-a699-555cdc994f38",
-          "status": "completed",
-          "capacity": 12,
-          "count": 9,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "TUE SEP 22  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-22T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a067b7-1373-777f-a696-b2f76ea5eb95",
-          "status": "completed",
-          "capacity": 12,
-          "count": 10,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON SEP 21  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-21T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a067b7-12ab-777f-a696-0fc96cc80257",
-          "status": "completed",
-          "capacity": 12,
-          "count": 6,
-          "is_full": false,
-          "spots_left": 6
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "THU SEP 17  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-17T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a067b7-1113-777f-a694-b87d0556f767",
-          "status": "completed",
-          "capacity": 12,
-          "count": 9,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED SEP 16  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-16T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/01a067b7-106d-777f-a694-17b4796b9422",
-          "status": "completed",
-          "capacity": 12,
-          "count": 6,
-          "is_full": false,
-          "spots_left": 6
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "FRI SEP 4  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-04T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ffc0e-ddbb-7000-806c-b894be21b901",
-          "status": "completed",
-          "capacity": 6,
-          "count": 6,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU SEP 3  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-03T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ffc0f-5de2-7000-806e-c496f0570682",
-          "status": "completed",
-          "capacity": 42,
-          "count": 38,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED SEP 2  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-02T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ffc0e-d8d8-7eed-a223-874219f390f6",
-          "status": "completed",
-          "capacity": 12,
-          "count": 8,
-          "is_full": false,
-          "spots_left": 4
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "TUE SEP 1  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-09-01T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ffc0e-d7be-7000-806b-699606f391b2",
-          "status": "completed",
-          "capacity": 12,
-          "count": 7,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON AUG 31  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-31T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fe70c-a10e-7ff8-8a05-e1c1ae6b41a5",
-          "status": "completed",
-          "capacity": 12,
-          "count": 7,
-          "is_full": false,
-          "spots_left": 5
-        },
-        {
-          "cloaked": false,
-          "title": "Wild Donkey League - DRAFT DAY (Men's)",
-          "start": "SUN AUG 30  12:00 PM",
-          "end": "2:00 PM",
-          "start_iso": "2026-08-30T12:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019faf85-2fb1-7ee4-8900-8863f34cae91",
-          "status": "completed",
-          "capacity": 35,
-          "count": 35,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI AUG 28  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-28T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fe70d-1537-7ff8-8a0a-e22252fefa66",
-          "status": "completed",
-          "capacity": 48,
-          "count": 40,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "WED AUG 26  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-26T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fe70d-11f5-7ff8-8a08-127ec55ff98b",
-          "status": "completed",
-          "capacity": 48,
-          "count": 37,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "TUE AUG 25  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-25T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fe70d-1028-7ff8-8a06-ab8de00d7961",
-          "status": "completed",
-          "capacity": 36,
-          "count": 25,
-          "is_full": false,
-          "spots_left": 11
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON AUG 24  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-24T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fcdaf-1cd4-7113-b7e3-a20ccaa52c4d",
-          "status": "completed",
-          "capacity": 42,
-          "count": 28,
-          "is_full": false,
-          "spots_left": 14
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "THU AUG 20  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-20T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fcdaf-19a0-7113-b7e2-3e89626479bd",
-          "status": "completed",
-          "capacity": 42,
-          "count": 34,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED AUG 19  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-19T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fcdae-ac6b-7113-b7de-aca06fd8065d",
-          "status": "completed",
-          "capacity": 12,
-          "count": 10,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "TUE AUG 18  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-18T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fcdae-ab6a-7ffc-ac9d-88dd479a0bb1",
-          "status": "completed",
-          "capacity": 6,
-          "count": 3,
-          "is_full": false,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON AUG 17  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-17T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fc84c-2bcb-7ee1-aaf9-8fde9710a1b6",
-          "status": "completed",
-          "capacity": 6,
-          "count": 5,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "TUE AUG 11  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-08-11T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019fc84c-71f8-7ee1-aafa-365d52364f48",
-          "status": "completed",
-          "capacity": 42,
-          "count": 30,
-          "is_full": false,
-          "spots_left": 12
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "THU JUL 30  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-30T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f613e-697c-799f-94bc-9ad275ee6d60",
-          "status": "completed",
-          "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON JUL 27  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-27T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-fd3f-799a-a1aa-470c9a48a061",
-          "status": "completed",
-          "capacity": 48,
-          "count": 40,
-          "is_full": false,
-          "spots_left": 8
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.5 Open Play",
-          "start": "SAT JUL 25  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-25T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019ee68b-29dc-7000-a6b9-6b2401d312b0",
-          "status": "completed",
-          "capacity": 12,
-          "count": 10,
-          "is_full": false,
-          "spots_left": 2
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED JUL 22  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-22T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-90d6-7667-80d1-092d8341d218",
-          "status": "completed",
-          "capacity": 12,
-          "count": 11,
-          "is_full": true,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "TUE JUL 21  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-21T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-9020-7667-80d0-3721dca6369c",
-          "status": "completed",
-          "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON JUL 20  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-20T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f5c5b-8f50-7667-80cf-5940dbcbd614",
-          "status": "completed",
-          "capacity": 12,
-          "count": 6,
-          "is_full": false,
-          "spots_left": 6
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI JUL 17  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-17T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f2896-ac40-7aa2-8202-9805fd6f6f92",
-          "status": "completed",
-          "capacity": 42,
-          "count": 39,
-          "is_full": true,
-          "spots_left": 3
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED JUL 15  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-15T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f2899-abb4-7aaf-83f3-c14e3d7aefc5",
-          "status": "completed",
-          "capacity": 12,
-          "count": 11,
-          "is_full": false,
-          "spots_left": 1
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON JUL 13  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-13T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f2892-c749-7aa2-81f8-034dc456e02f",
-          "status": "completed",
-          "capacity": 42,
-          "count": 33,
-          "is_full": false,
-          "spots_left": 9
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "FRI JUL 10  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-07-10T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019f18f1-5506-7667-9f4f-38bab9abc91f",
-          "status": "completed",
-          "capacity": 48,
-          "count": 34,
-          "is_full": false,
-          "spots_left": 14
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON JUN 29  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-06-29T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019e2c4f-0c72-7cc5-9c12-b2b64492a3a0",
-          "status": "completed",
-          "capacity": 48,
-          "count": 34,
-          "is_full": false,
-          "spots_left": 14
-        },
-        {
-          "cloaked": false,
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON MAY 25  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-05-25T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019dbbbd-4fbc-7bb3-92d9-6c1bfc4fd208",
-          "status": "completed",
-          "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
-        },
-        {
-          "cloaked": false,
-          "title": "4.0 Open Play",
-          "start": "MON APR 27  10:00 AM",
-          "end": "12:00 PM",
-          "start_iso": "2026-04-27T10:00:00",
-          "url": "https://ppbrva.podplay.app/community/events/019d4f4f-dae4-777b-a9ba-5551557328b5",
-          "status": "completed",
-          "capacity": 48,
-          "count": 43,
-          "is_full": false,
-          "spots_left": 5
-        }
-      ],
-      "activity": [
-        {
-          "ts": "2026-12-21T16:05:13",
-          "type": "join",
-          "name": "Chris Burke",
-          "title": "4.5/4.0 Open Play",
-          "start": "TUE DEC 22  12:00 PM",
-          "url": "https://ppbrva.podplay.app/community/events/01a27542-e1f7-711e-b24f-573abf4c5833",
-          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-          "rating": "4.38"
-        },
-        {
-          "ts": "2026-12-12T16:12:04",
-          "type": "cancel",
-          "name": "Chris Burke",
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON DEC 14  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a25180-ed88-7eef-badf-9006525dcfc4",
-          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-          "rating": "4.45"
-        },
-        {
-          "ts": "2026-12-12T16:12:01",
-          "type": "join",
-          "name": "Chris Burke",
-          "title": "4.0 Open Play",
-          "start": "MON DEC 14  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a25181-9980-7eef-bae3-4075c6ffb2e3",
-          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-          "rating": "4.45"
-        },
-        {
-          "ts": "2026-11-29T20:22:16",
-          "type": "join",
-          "name": "Chris Burke",
-          "title": "DUPR 4.0 Open Play",
-          "start": "WED DEC 2  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a20924-a257-7440-92fe-aba637f9d8fc",
-          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-          "rating": "4.45"
-        },
-        {
-          "ts": "2026-11-29T20:14:26",
-          "type": "join",
-          "name": "Chris Burke",
-          "title": "DUPR 4.0 Open Play",
-          "start": "MON NOV 30  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a169ff-cf8d-7009-9fe3-a87b9ad1a1bf",
-          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-          "rating": "4.45"
-        },
-        {
-          "ts": "2026-11-29T10:24:02",
-          "type": "join",
-          "name": "Chris Burke",
-          "title": "4.0 Open Play",
-          "start": "SUN NOV 29  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a17441-69d2-7009-a2d5-655ddca71253",
-          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
-          "rating": "4.45"
-        }
-      ],
       "offenses": []
     },
     {
@@ -135830,16 +136035,6 @@
           "url": "https://ppbrva.podplay.app/community/events/01a1dadc-6897-7ff9-9b2f-ef4a5eaa074c",
           "uid": "CRq6VeymEQcvqs7XCgAdcYMWgy92",
           "rating": "4.752"
-        },
-        {
-          "ts": "2026-11-26T08:37:46",
-          "type": "join",
-          "name": "Todd Compton",
-          "title": "DUPR 4.5 Open Play",
-          "start": "SAT NOV 28  10:00 AM",
-          "url": "https://ppbrva.podplay.app/community/events/01a1dadc-6897-7ff9-9b2f-ef4a5eaa074c",
-          "uid": "CRq6VeymEQcvqs7XCgAdcYMWgy92",
-          "rating": "4.752"
         }
       ],
       "offenses": []
@@ -136504,51 +136699,45 @@
           "cloaked": false
         },
         {
-          "name": "Naren Konda",
-          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-          "cloaked": false
-        },
-        {
           "name": "Todd Springer",
           "uid": "8MpmeNpFsXacy197QvfVcVTHZZy1",
           "cloaked": false
         }
       ],
-      "count": 3,
+      "count": 2,
       "registered": 9,
       "capacity": 12,
       "spots_left": 3,
       "is_full": false,
       "registrants": [
         "C. Todd S.",
-        "David G.",
         "David J.",
         "Ty L.",
-        "Naren K.",
-        "Suhail A.",
         "Dave S.",
         "Carlo A.",
+        "Craig P.",
+        "Suraj Singh C.",
+        "Arathi K.",
         "+1 player"
       ],
       "registrant_ids": [
         "8MpmeNpFsXacy197QvfVcVTHZZy1",
-        "kMlS1JO6NjeIgd3JwjMxShNl5h83",
         "PUz2X4lT9IXRtS6E6HRlaRtzMj92",
         "WPgEuUvYlBbA6xiZghRJzf1WKn43",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72",
-        "V29a0bJHSWX0js2OPVAqC693j3j2",
         "kxtJpFlOslXwKwloRsnEONl8HvN2",
-        "Gsr1Pod4eRP3uYfq33RNDOMSa103"
+        "Gsr1Pod4eRP3uYfq33RNDOMSa103",
+        "IF5c6TGdRdf5gD1swfaeZjuqhg23",
+        "99lO18DA7mMpFAE7M7QWdaB10Yi1",
+        "pJUrQ8w95kOMkPr078DFLFUxKEf2"
       ],
       "ratings_by_uid": {
         "8MpmeNpFsXacy197QvfVcVTHZZy1": "4.29",
-        "kMlS1JO6NjeIgd3JwjMxShNl5h83": "4.08",
         "PUz2X4lT9IXRtS6E6HRlaRtzMj92": "4.07",
         "WPgEuUvYlBbA6xiZghRJzf1WKn43": "4.47",
-        "A85kYOgvnfhN1vD8OXnb6U1UQr72": "4.75",
-        "V29a0bJHSWX0js2OPVAqC693j3j2": "4.21",
         "kxtJpFlOslXwKwloRsnEONl8HvN2": "4.24",
-        "Gsr1Pod4eRP3uYfq33RNDOMSa103": "5.27"
+        "Gsr1Pod4eRP3uYfq33RNDOMSa103": "5.27",
+        "99lO18DA7mMpFAE7M7QWdaB10Yi1": "5.09",
+        "pJUrQ8w95kOMkPr078DFLFUxKEf2": "4.15"
       },
       "cloaked_members": [
         {
@@ -136559,13 +136748,29 @@
           "joined": null
         }
       ],
-      "departed": [],
+      "departed": [
+        {
+          "name": "David Glasser",
+          "uid": "kMlS1JO6NjeIgd3JwjMxShNl5h83",
+          "departed_at": "2026-12-26T09:41:53"
+        },
+        {
+          "name": "Suhail Arora",
+          "uid": "V29a0bJHSWX0js2OPVAqC693j3j2",
+          "departed_at": "2026-12-26T09:41:53"
+        },
+        {
+          "name": "Naren Konda",
+          "uid": "A85kYOgvnfhN1vD8OXnb6U1UQr72",
+          "departed_at": "2026-12-26T09:41:53"
+        }
+      ],
       "skill": {
-        "med": "4.289",
-        "med_val": 4.289,
+        "med": "4.314",
+        "med_val": 4.3145,
         "lo": "4.070",
         "hi": "5.291",
-        "rated": 9,
+        "rated": 8,
         "total": 9,
         "tier": "ADVANCED"
       }
@@ -136967,6 +137172,92 @@
         "rated": 26,
         "total": 36,
         "tier": "SKILLED"
+      }
+    },
+    {
+      "title": "DUPR 4.0 Open Play",
+      "start": "TUE DEC 29  10:00 AM",
+      "end": "12:00 PM",
+      "start_iso": "2026-12-29T10:00:00",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
+      "status": "upcoming",
+      "friends": [
+        {
+          "name": "Carl Eichenlaub",
+          "uid": "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1",
+          "cloaked": false
+        },
+        {
+          "name": "Chris Burke",
+          "uid": "L8qN5eQ2rMV8RBmCxpS2miJyLVp1",
+          "cloaked": false
+        }
+      ],
+      "count": 2,
+      "registered": 12,
+      "capacity": 12,
+      "spots_left": 0,
+      "is_full": true,
+      "registrants": [
+        "Mike B.",
+        "Matt B.",
+        "Barbara D.",
+        "Roy A.",
+        "Kristi K.",
+        "Gary W.",
+        "Pete H.",
+        "Carl E.",
+        "David M.",
+        "Chris S. B.",
+        "+2 players"
+      ],
+      "registrant_ids": [
+        "PbXyNNbG9AMUUWwTS6JuSPbubq13",
+        "zvjdibVKPIQELKXWsMJ5uU52uJS2",
+        "SPm7qtngHOUR0YinExG46b7qA2L2",
+        "4WpOhh7GewZboSxG4uDP3yqDNJo2",
+        "iJMC40NsEShSorrd5WTnKvVQhqA3",
+        "THwsd4sALRhEgEraKq1KTUK5QAA3",
+        "EFxuuoSW0SapX84hg7kvLzb3gaz1",
+        "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1",
+        null,
+        "L8qN5eQ2rMV8RBmCxpS2miJyLVp1"
+      ],
+      "ratings_by_uid": {
+        "PbXyNNbG9AMUUWwTS6JuSPbubq13": "4.37",
+        "zvjdibVKPIQELKXWsMJ5uU52uJS2": "4.11",
+        "SPm7qtngHOUR0YinExG46b7qA2L2": "4.31",
+        "4WpOhh7GewZboSxG4uDP3yqDNJo2": "4.01",
+        "iJMC40NsEShSorrd5WTnKvVQhqA3": "4.12",
+        "EFxuuoSW0SapX84hg7kvLzb3gaz1": "3.91",
+        "zz2Qm9yZv5gaHMwe0Vz0m6Rom2i1": "4",
+        "L8qN5eQ2rMV8RBmCxpS2miJyLVp1": "4.38"
+      },
+      "cloaked_members": [
+        {
+          "uid": null,
+          "name": null,
+          "full_name": null,
+          "rating": null,
+          "joined": null
+        },
+        {
+          "uid": null,
+          "name": null,
+          "full_name": null,
+          "rating": null,
+          "joined": null
+        }
+      ],
+      "departed": [],
+      "skill": {
+        "med": "4.120",
+        "med_val": 4.12,
+        "lo": "3.910",
+        "hi": "4.450",
+        "rated": 9,
+        "total": 11,
+        "tier": "ADVANCED"
       }
     },
     {
@@ -167890,7 +168181,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0871-7bb4-bb10-6cf4373101cd",
       "status": "upcoming",
       "cloaked_count": 2,
-      "total_count": 11,
+      "total_count": 12,
       "capacity": 12,
       "members": [
         {
@@ -167953,7 +168244,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a28f54-c90c-7bb4-bb87-1a85c52cc06b",
       "status": "upcoming",
       "cloaked_count": 1,
-      "total_count": 2,
+      "total_count": 3,
       "capacity": 12,
       "members": [
         {
@@ -167972,7 +168263,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a28f56-9a85-7bb4-bb8c-44b371c9691e",
       "status": "upcoming",
       "cloaked_count": 1,
-      "total_count": 19,
+      "total_count": 20,
       "capacity": 32,
       "members": [
         {
