@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-25T16:15:10",
+ "updated": "2026-12-26T05:40:04",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 5p (wind (13 mph))",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: 10a today",
  "wet_note": null,
- "reason": "clean window Sat 2p",
+ "reason": "chilly \u2014 no clean hours in 5 days",
  "ranked": [
   {
    "day": "Tue",
@@ -52,115 +52,72 @@
    "bc": ""
   },
   {
-   "day": "Sat",
+   "day": "Wed",
    "grade": "C",
    "bc": "cold"
   },
   {
-   "day": "Wed",
+   "day": "Thu",
+   "grade": "C",
+   "bc": "cold"
+  },
+  {
+   "day": "Today",
    "grade": "D",
    "bc": "cold"
   },
   {
    "day": "Mon",
-   "grade": "F",
+   "grade": "D",
    "bc": "gst"
-  },
-  {
-   "day": "Sun",
-   "grade": "F",
-   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 41,
-   "dew": 22,
-   "wind": 13
+   "temp": 28,
+   "dew": 21,
+   "wind": 2
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 0.9,
-   "radar_24h_mm": 15.8
+   "obs_18h_mm": 0,
+   "radar_24h_mm": 0
   },
   "days": [
    {
-    "date": "2026-12-25",
-    "label": "Today",
-    "sub": "12/25",
-    "grade": "F",
-    "bc": "cold",
-    "score": 0.1,
-    "best": "",
-    "why": "cold 5p-9p \u00b7 wind (13 mph) 4p",
-    "wet_mm": 0.0,
-    "cells": {
-     "16": {
-      "t": 41,
-      "v": 1,
-      "c": "wnd"
-     },
-     "17": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
-     },
-     "18": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
-     },
-     "19": {
-      "t": 36,
-      "v": 0,
-      "c": "cold"
-     },
-     "20": {
-      "t": 35,
-      "v": 0,
-      "c": "cold"
-     },
-     "21": {
-      "t": 34,
-      "v": 0,
-      "c": "cold"
-     }
-    }
-   },
-   {
     "date": "2026-12-26",
-    "label": "Sat",
+    "label": "Today",
     "sub": "12/26",
-    "grade": "C",
+    "grade": "D",
     "bc": "cold",
-    "score": 0.529,
-    "best": "2p-3p",
-    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-1p, 4p-8p",
+    "score": 0.471,
+    "best": "",
+    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 30,
+      "t": 32,
       "v": 0,
       "c": "cold"
      },
      "9": {
-      "t": 34,
+      "t": 36,
       "v": 0,
       "c": "cold"
      },
      "10": {
-      "t": 40,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
      "11": {
-      "t": 44,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "12": {
-      "t": 48,
+      "t": 46,
       "v": 1,
       "c": "chl"
      },
@@ -170,14 +127,14 @@
       "c": "chl"
      },
      "14": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 49,
+      "v": 1,
+      "c": "chl"
      },
      "15": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 49,
+      "v": 1,
+      "c": "chl"
      },
      "16": {
       "t": 49,
@@ -185,7 +142,7 @@
       "c": "chl"
      },
      "17": {
-      "t": 47,
+      "t": 46,
       "v": 1,
       "c": "chl"
      },
@@ -215,51 +172,51 @@
     "date": "2026-12-27",
     "label": "Sun",
     "sub": "12/27",
-    "grade": "F",
+    "grade": "D",
     "bc": "rain",
-    "score": 0.171,
+    "score": 0.257,
     "best": "",
-    "why": "rain 2p-9p \u00b7 cold 8a-9a \u00b7 chilly 10a-1p \u00b7 NWS: rain 1p",
-    "wet_mm": 1.1,
+    "why": "rain 4p-9p \u00b7 cold 8a-9a \u00b7 chilly 10a-12p",
+    "wet_mm": 1.0,
     "cells": {
      "8": {
-      "t": 32,
+      "t": 33,
       "v": 0,
       "c": "cold"
      },
      "9": {
-      "t": 36,
+      "t": 37,
       "v": 0,
       "c": "cold"
      },
      "10": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
      "11": {
-      "t": 44,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "12": {
-      "t": 46,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
      "13": {
-      "t": 49,
+      "t": 46,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "14": {
-      "t": 47,
-      "v": 0,
+      "t": 46,
+      "v": 1,
       "c": "rain"
      },
      "15": {
-      "t": 47,
-      "v": 0,
+      "t": 46,
+      "v": 1,
       "c": "rain"
      },
      "16": {
@@ -268,7 +225,7 @@
       "c": "rain"
      },
      "17": {
-      "t": 45,
+      "t": 44,
       "v": 0,
       "c": "rain"
      },
@@ -288,7 +245,7 @@
       "c": "rain"
      },
      "21": {
-      "t": 40,
+      "t": 41,
       "v": 0,
       "c": "rain"
      }
@@ -298,50 +255,50 @@
     "date": "2026-12-28",
     "label": "Mon",
     "sub": "12/28",
-    "grade": "F",
+    "grade": "D",
     "bc": "gst",
-    "score": 0.2,
+    "score": 0.35,
     "best": "",
-    "why": "gusts (29 mph) 8a-12p, 3p \u00b7 cold 8p-9p \u00b7 chilly 5p-7p",
-    "wet_mm": 0.0,
+    "why": "gusts (30 mph) 8a-12p \u00b7 chilly 5p-9p \u00b7 wind (14 mph) 3p-4p \u00b7 NWS: cold 9p",
+    "wet_mm": 0.6,
     "cells": {
      "8": {
-      "t": 36,
-      "v": 0,
-      "c": "gst"
-     },
-     "9": {
       "t": 39,
       "v": 0,
       "c": "gst"
      },
+     "9": {
+      "t": 40,
+      "v": 0,
+      "c": "gst"
+     },
      "10": {
-      "t": 43,
+      "t": 42,
       "v": 0,
       "c": "gst"
      },
      "11": {
-      "t": 46,
+      "t": 44,
       "v": 0,
       "c": "gst"
      },
      "12": {
-      "t": 48,
+      "t": 45,
       "v": 0,
       "c": "gst"
      },
      "15": {
-      "t": 50,
-      "v": 0,
-      "c": "gst"
+      "t": 47,
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
-      "t": 49,
+      "t": 47,
       "v": 1,
       "c": "wnd"
      },
      "17": {
-      "t": 47,
+      "t": 45,
       "v": 1,
       "c": "chl"
      },
@@ -351,19 +308,19 @@
       "c": "chl"
      },
      "19": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      },
      "21": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
+      "t": 43,
+      "v": 1,
+      "c": "chl"
      }
     }
    },
@@ -379,22 +336,22 @@
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 48,
-      "v": 1,
-      "c": "chl"
-     },
-     "16": {
-      "t": 47,
-      "v": 1,
-      "c": "chl"
-     },
-     "17": {
       "t": 46,
       "v": 1,
       "c": "chl"
      },
+     "16": {
+      "t": 46,
+      "v": 1,
+      "c": "chl"
+     },
+     "17": {
+      "t": 44,
+      "v": 1,
+      "c": "chl"
+     },
      "18": {
-      "t": 43,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
@@ -404,7 +361,7 @@
       "c": "chl"
      },
      "20": {
-      "t": 43,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -419,45 +376,93 @@
     "date": "2026-12-30",
     "label": "Wed",
     "sub": "12/30",
-    "grade": "D",
+    "grade": "C",
     "bc": "cold",
-    "score": 0.429,
+    "score": 0.514,
     "best": "",
-    "why": "cold 8p-9p \u00b7 chilly 3p-7p \u00b7 NWS: cold 7p",
+    "why": "cold 9p \u00b7 chilly 3p-8p \u00b7 NWS: cold 7p-8p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 47,
+      "t": 49,
       "v": 1,
       "c": "chl"
      },
      "16": {
-      "t": 46,
+      "t": 48,
       "v": 1,
       "c": "chl"
      },
      "17": {
-      "t": 43,
+      "t": 45,
       "v": 1,
       "c": "chl"
      },
      "18": {
-      "t": 40,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "19": {
-      "t": 40,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "20": {
+      "t": 40,
+      "v": 1,
+      "c": "chl"
+     },
+     "21": {
       "t": 35,
       "v": 0,
       "c": "cold"
+     }
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "label": "Thu",
+    "sub": "12/31",
+    "grade": "C",
+    "bc": "cold",
+    "score": 0.514,
+    "best": "",
+    "why": "cold 9p \u00b7 chilly 3p-8p \u00b7 NWS: cold 8p",
+    "wet_mm": 0.0,
+    "cells": {
+     "15": {
+      "t": 49,
+      "v": 1,
+      "c": "chl"
+     },
+     "16": {
+      "t": 48,
+      "v": 1,
+      "c": "chl"
+     },
+     "17": {
+      "t": 46,
+      "v": 1,
+      "c": "chl"
+     },
+     "18": {
+      "t": 44,
+      "v": 1,
+      "c": "chl"
+     },
+     "19": {
+      "t": 41,
+      "v": 1,
+      "c": "chl"
+     },
+     "20": {
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      },
      "21": {
-      "t": 33,
+      "t": 37,
       "v": 0,
       "c": "cold"
      }
@@ -465,12 +470,6 @@
    }
   ],
   "outlook": [
-   {
-    "date": "2026-12-31",
-    "d": "Th",
-    "g": "C",
-    "bc": "cold"
-   },
    {
     "date": "2027-01-01",
     "d": "Fr",
@@ -480,48 +479,54 @@
    {
     "date": "2027-01-02",
     "d": "Sa",
-    "g": "F",
-    "bc": "cold"
+    "g": "C",
+    "bc": "rain"
    },
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "D",
-    "bc": "gst"
-   },
-   {
-    "date": "2027-01-04",
-    "d": "Mo",
-    "g": "C",
-    "bc": "cold"
-   },
-   {
-    "date": "2027-01-05",
-    "d": "Tu",
     "g": "C",
     "bc": ""
    },
    {
+    "date": "2027-01-04",
+    "d": "Mo",
+    "g": "B",
+    "bc": ""
+   },
+   {
+    "date": "2027-01-05",
+    "d": "Tu",
+    "g": "D",
+    "bc": "gst"
+   },
+   {
     "date": "2027-01-06",
     "d": "We",
-    "g": "C",
+    "g": "A",
     "bc": ""
    },
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "C",
+    "g": "A",
     "bc": ""
    },
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "C",
+    "g": "B",
     "bc": ""
    },
    {
     "date": "2027-01-09",
     "d": "Sa",
+    "g": "C",
+    "bc": ""
+   },
+   {
+    "date": "2027-01-10",
+    "d": "Su",
     "g": "C",
     "bc": ""
    }
