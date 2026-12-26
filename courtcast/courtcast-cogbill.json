@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-26T17:06:38",
+ "updated": "2026-12-26T18:09:12",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -67,15 +67,15 @@
    "bc": "rain"
   },
   {
-   "day": "Today",
+   "day": "Mon",
    "grade": "D",
-   "bc": "cold"
+   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 47,
+   "temp": 44,
    "dew": 26,
    "wind": 5
   },
@@ -91,16 +91,11 @@
     "sub": "12/26",
     "grade": "D",
     "bc": "cold",
-    "score": 0.36,
+    "score": 0.3,
     "best": "",
-    "why": "cold 8p-9p \u00b7 chilly 5p-7p",
+    "why": "cold 8p-9p \u00b7 chilly 6p-7p",
     "wet_mm": 0.0,
     "cells": {
-     "17": {
-      "t": 47,
-      "v": 1,
-      "c": "chl"
-     },
      "18": {
       "t": 44,
       "v": 1,
@@ -129,9 +124,9 @@
     "sub": "12/27",
     "grade": "D",
     "bc": "rain",
-    "score": 0.386,
+    "score": 0.429,
     "best": "",
-    "why": "rain 7p-9p \u00b7 cold 8a-9a \u00b7 chilly 10a-6p \u00b7 NWS: rain 4p-6p",
+    "why": "cold 8a-9a \u00b7 rain 8p-9p \u00b7 chilly 10a-6p \u00b7 NWS: rain 4p-7p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -190,8 +185,8 @@
       "c": "chl"
      },
      "19": {
-      "t": 42,
-      "v": 0,
+      "t": 43,
+      "v": 1,
       "c": "rain"
      },
      "20": {
