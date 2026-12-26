@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-26T16:06:06",
+ "updated": "2026-12-26T17:06:37",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,20 +40,15 @@
    "D": 0.25
   }
  },
- "playable_now": true,
- "kicker": "PLAY NOW",
- "headline": "until 5p",
+ "playable_now": false,
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 8p (chilly)",
  "wet_note": null,
- "reason": "then chilly",
+ "reason": "clean window Thu 3p",
  "ranked": [
   {
    "day": "Thu",
    "grade": "C",
-   "bc": "cold"
-  },
-  {
-   "day": "Today",
-   "grade": "D",
    "bc": "cold"
   },
   {
@@ -70,13 +65,18 @@
    "day": "Sun",
    "grade": "D",
    "bc": "rain"
+  },
+  {
+   "day": "Today",
+   "grade": "D",
+   "bc": "cold"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 50,
-   "dew": 25,
+   "temp": 47,
+   "dew": 26,
    "wind": 5
   },
   "court": {
@@ -91,16 +91,11 @@
     "sub": "12/26",
     "grade": "D",
     "bc": "cold",
-    "score": 0.467,
-    "best": "4p",
+    "score": 0.36,
+    "best": "",
     "why": "cold 8p-9p \u00b7 chilly 5p-7p",
     "wet_mm": 0.0,
     "cells": {
-     "16": {
-      "t": 50,
-      "v": 2,
-      "c": ""
-     },
      "17": {
       "t": 47,
       "v": 1,
