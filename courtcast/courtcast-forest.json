@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-27T11:48:07",
+ "updated": "2026-12-27T12:03:15",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 12p today",
- "wet_note": null,
- "reason": "drying \u2014 clean window Thu 3p",
+ "headline": "Next OK window: 1p today",
+ "wet_note": "court wet? \u2014 0.3mm, drying ~1p",
+ "reason": "chilly \u2014 clean window Thu 3p",
  "ranked": [
   {
    "day": "Thu",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 44,
-   "dew": 31,
+   "temp": 46,
+   "dew": 32,
    "wind": 3
   },
   "court": {
-   "wet_mm": 0.0,
+   "wet_mm": 0.3,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 1.4
+   "radar_24h_mm": 1.7
   },
   "days": [
    {
@@ -91,20 +91,15 @@
     "sub": "12/27",
     "grade": "D",
     "bc": "rain",
-    "score": 0.491,
+    "score": 0.48,
     "best": "",
-    "why": "raining now 11a \u00b7 rain 9p \u00b7 chilly 1p-3p, 7p \u00b7 NWS: rain 7p-8p",
+    "why": "raining now 12p \u00b7 rain 9p \u00b7 chilly 1p-3p, 7p \u00b7 NWS: rain 7p-8p",
     "wet_mm": 0.8,
     "cells": {
-     "11": {
-      "t": 44,
-      "v": 0,
-      "c": "rnow"
-     },
      "12": {
       "t": 46,
-      "v": 1,
-      "c": "dry"
+      "v": 0,
+      "c": "rnow"
      },
      "13": {
       "t": 48,
