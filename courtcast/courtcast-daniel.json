@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-27T08:29:07",
+ "updated": "2026-12-27T09:15:22",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -63,8 +63,8 @@
   },
   {
    "day": "Today",
-   "grade": "D",
-   "bc": "cold"
+   "grade": "C",
+   "bc": "rain"
   },
   {
    "day": "Wed",
@@ -75,36 +75,31 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 34,
-   "dew": 29,
+   "temp": 38,
+   "dew": 30,
    "wind": 2
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 0
+   "radar_24h_mm": 0.1
   },
   "days": [
    {
     "date": "2026-12-27",
     "label": "Today",
     "sub": "12/27",
-    "grade": "D",
-    "bc": "cold",
-    "score": 0.471,
+    "grade": "C",
+    "bc": "rain",
+    "score": 0.508,
     "best": "",
-    "why": "cold 8a-9a \u00b7 rain 9p \u00b7 chilly 10a-3p, 7p \u00b7 NWS: rain 7p-8p",
-    "wet_mm": 0.0,
+    "why": "raining now 9a \u00b7 rain 9p \u00b7 chilly 10a-3p, 7p \u00b7 NWS: rain 7p-8p",
+    "wet_mm": 0.1,
     "cells": {
-     "8": {
-      "t": 34,
-      "v": 0,
-      "c": "cold"
-     },
      "9": {
       "t": 38,
       "v": 0,
-      "c": "cold"
+      "c": "rnow"
      },
      "10": {
       "t": 41,
@@ -152,12 +147,12 @@
       "c": "rain"
      },
      "19": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "rain"
      },
@@ -177,7 +172,7 @@
     "score": 0.15,
     "best": "",
     "why": "rain 8a-12p \u00b7 gusts (32 mph) 3p-6p \u00b7 wind (13 mph) 7p-8p",
-    "wet_mm": 0.5,
+    "wet_mm": 0.6,
     "cells": {
      "8": {
       "t": 40,
