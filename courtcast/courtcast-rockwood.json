@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-27T06:12:16",
+ "updated": "2026-12-27T06:27:24",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -47,9 +47,9 @@
  "reason": "chilly \u2014 clean window Thu 3p",
  "ranked": [
   {
-   "day": "Tue",
+   "day": "Thu",
    "grade": "C",
-   "bc": ""
+   "bc": "cold"
   },
   {
    "day": "Fri",
@@ -57,7 +57,7 @@
    "bc": "cold"
   },
   {
-   "day": "Thu",
+   "day": "Tue",
    "grade": "C",
    "bc": "cold"
   },
@@ -246,11 +246,11 @@
     "label": "Tue",
     "sub": "12/29",
     "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "bc": "cold",
+    "score": 0.514,
     "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 9p",
-    "wet_mm": 0.0,
+    "why": "cold 9p \u00b7 chilly 3p-7p \u00b7 rain 8p",
+    "wet_mm": 0.7,
     "cells": {
      "15": {
       "t": 49,
@@ -280,12 +280,12 @@
      "20": {
       "t": 41,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "21": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -343,9 +343,9 @@
     "sub": "12/31",
     "grade": "C",
     "bc": "cold",
-    "score": 0.543,
+    "score": 0.629,
     "best": "3p-4p",
-    "why": "cold 8p-9p \u00b7 chilly 5p-7p",
+    "why": "cold 9p \u00b7 chilly 5p-8p \u00b7 NWS: cold 8p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -374,9 +374,9 @@
       "c": "chl"
      },
      "20": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      },
      "21": {
       "t": 37,
@@ -469,13 +469,13 @@
    {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "D",
+    "g": "F",
     "bc": "cold"
    },
    {
     "date": "2027-01-04",
     "d": "Mo",
-    "g": "F",
+    "g": "D",
     "bc": "cold"
    },
    {
@@ -511,8 +511,8 @@
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "C",
-    "bc": "cold"
+    "g": "F",
+    "bc": "rain"
    },
    {
     "date": "2027-01-11",
