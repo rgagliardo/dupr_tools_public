@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-27T17:36:43",
+ "updated": "2026-12-27T17:51:54",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -93,8 +93,8 @@
     "bc": "rain",
     "score": 0.24,
     "best": "",
-    "why": "rain 7p-9p \u00b7 chilly 5p \u00b7 rain 6p",
-    "wet_mm": 0.2,
+    "why": "rain 7p-9p \u00b7 chilly 5p-6p",
+    "wet_mm": 0.8,
     "cells": {
      "17": {
       "t": 44,
@@ -104,7 +104,7 @@
      "18": {
       "t": 44,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "19": {
       "t": 43,
@@ -132,7 +132,7 @@
     "score": 0.2,
     "best": "",
     "why": "rain 8a-12p, 3p \u00b7 gusts (30 mph) 4p-5p \u00b7 wind (14 mph) 7p-9p",
-    "wet_mm": 0.6,
+    "wet_mm": 0.2,
     "cells": {
      "8": {
       "t": 40,
