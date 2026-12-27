@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-27T09:15:22",
+ "updated": "2026-12-27T09:45:54",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -63,7 +63,7 @@
   },
   {
    "day": "Today",
-   "grade": "D",
+   "grade": "C",
    "bc": "rain"
   },
   {
@@ -82,24 +82,24 @@
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 0
+   "radar_24h_mm": 0.1
   },
   "days": [
    {
     "date": "2026-12-27",
     "label": "Today",
     "sub": "12/27",
-    "grade": "D",
+    "grade": "C",
     "bc": "rain",
-    "score": 0.462,
+    "score": 0.508,
     "best": "",
-    "why": "rain 8p-9p \u00b7 cold 9a \u00b7 chilly 10a-3p, 7p \u00b7 NWS: rain 7p",
+    "why": "raining now 9a \u00b7 rain 9p \u00b7 chilly 10a-3p, 7p \u00b7 NWS: rain 7p-8p",
     "wet_mm": 0.0,
     "cells": {
      "9": {
       "t": 38,
       "v": 0,
-      "c": "cold"
+      "c": "rnow"
      },
      "10": {
       "t": 41,
@@ -152,8 +152,8 @@
       "c": "chl"
      },
      "20": {
-      "t": 43,
-      "v": 0,
+      "t": 41,
+      "v": 1,
       "c": "rain"
      },
      "21": {
