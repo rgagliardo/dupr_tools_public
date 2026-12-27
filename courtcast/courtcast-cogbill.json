@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-27T03:10:40",
+ "updated": "2026-12-27T03:25:50",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -172,11 +172,11 @@
     "date": "2026-12-28",
     "label": "Mon",
     "sub": "12/28",
-    "grade": "D",
+    "grade": "F",
     "bc": "rain",
-    "score": 0.25,
+    "score": 0.15,
     "best": "",
-    "why": "rain 8a-12p \u00b7 wet court? 3p-4p \u00b7 rain 5p-6p",
+    "why": "rain 8a-12p \u00b7 gusts (32 mph) 3p-6p \u00b7 wind (13 mph) 7p-8p",
     "wet_mm": 0.5,
     "cells": {
      "8": {
@@ -207,22 +207,22 @@
      "15": {
       "t": 47,
       "v": 0,
-      "c": "wet"
+      "c": "gst"
      },
      "16": {
       "t": 48,
       "v": 0,
-      "c": "wet"
+      "c": "gst"
      },
      "17": {
       "t": 46,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "gst"
      },
      "18": {
       "t": 45,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "gst"
      },
      "19": {
       "t": 44,
