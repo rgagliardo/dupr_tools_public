@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-27T12:18:24",
+ "updated": "2026-12-27T12:33:31",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -52,12 +52,12 @@
    "bc": ""
   },
   {
-   "day": "Fri",
+   "day": "Tue",
    "grade": "C",
-   "bc": "cold"
+   "bc": ""
   },
   {
-   "day": "Tue",
+   "day": "Fri",
    "grade": "C",
    "bc": "cold"
   },
@@ -82,7 +82,7 @@
   "court": {
    "wet_mm": 0.3,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 1.8
+   "radar_24h_mm": 2.1
   },
   "days": [
    {
@@ -94,7 +94,7 @@
     "score": 0.48,
     "best": "",
     "why": "raining now 12p \u00b7 rain 9p \u00b7 chilly 1p-3p, 7p \u00b7 NWS: rain 7p-8p",
-    "wet_mm": 0.8,
+    "wet_mm": 0.3,
     "cells": {
      "12": {
       "t": 46,
@@ -137,7 +137,7 @@
       "c": "chl"
      },
      "20": {
-      "t": 42,
+      "t": 41,
       "v": 1,
       "c": "rain"
      },
@@ -226,11 +226,11 @@
     "label": "Tue",
     "sub": "12/29",
     "grade": "C",
-    "bc": "cold",
-    "score": 0.514,
+    "bc": "",
+    "score": 0.6,
     "best": "",
-    "why": "cold 9p \u00b7 chilly 3p-7p \u00b7 rain 8p",
-    "wet_mm": 0.4,
+    "why": "chilly 3p-8p \u00b7 rain 9p \u00b7 NWS: cold 9p",
+    "wet_mm": 0.0,
     "cells": {
      "15": {
       "t": 49,
@@ -260,12 +260,12 @@
      "20": {
       "t": 41,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "21": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 46,
+      "v": 1,
+      "c": "rain"
      }
     }
    },
@@ -306,7 +306,7 @@
       "c": "chl"
      },
      "20": {
-      "t": 40,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
@@ -359,7 +359,7 @@
       "c": "chl"
      },
      "21": {
-      "t": 43,
+      "t": 42,
       "v": 1,
       "c": "chl"
      }
@@ -432,7 +432,7 @@
       "c": "chl"
      },
      "21": {
-      "t": 46,
+      "t": 42,
       "v": 1,
       "c": "chl"
      }
@@ -467,13 +467,13 @@
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "C",
+    "g": "B",
     "bc": ""
    },
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "C",
+    "g": "A",
     "bc": ""
    },
    {
@@ -497,7 +497,7 @@
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "C",
+    "g": "D",
     "bc": "gst"
    }
   ]

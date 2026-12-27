@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-27T12:18:22",
+ "updated": "2026-12-27T12:33:30",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -47,9 +47,9 @@
  "reason": "chilly \u2014 clean window Thu 3p",
  "ranked": [
   {
-   "day": "Thu",
+   "day": "Tue",
    "grade": "C",
-   "bc": "cold"
+   "bc": ""
   },
   {
    "day": "Fri",
@@ -57,7 +57,7 @@
    "bc": "cold"
   },
   {
-   "day": "Tue",
+   "day": "Thu",
    "grade": "C",
    "bc": "cold"
   },
@@ -82,7 +82,7 @@
   "court": {
    "wet_mm": 0.3,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 2.1
+   "radar_24h_mm": 2.4
   },
   "days": [
    {
@@ -93,8 +93,8 @@
     "bc": "rain",
     "score": 0.42,
     "best": "",
-    "why": "rain 8p-9p \u00b7 raining now 12p \u00b7 chilly 1p-3p, 7p \u00b7 NWS: rain 7p",
-    "wet_mm": 0.5,
+    "why": "rain 8p-9p \u00b7 raining now 12p \u00b7 rain 4p-7p \u00b7 NWS: rain 7p",
+    "wet_mm": 0.3,
     "cells": {
      "12": {
       "t": 46,
@@ -134,7 +134,7 @@
      "19": {
       "t": 42,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "20": {
       "t": 43,
@@ -226,11 +226,11 @@
     "label": "Tue",
     "sub": "12/29",
     "grade": "C",
-    "bc": "cold",
-    "score": 0.514,
+    "bc": "",
+    "score": 0.6,
     "best": "",
-    "why": "cold 9p \u00b7 chilly 3p-7p \u00b7 rain 8p",
-    "wet_mm": 0.7,
+    "why": "chilly 3p-9p \u00b7 NWS: cold 9p",
+    "wet_mm": 0.0,
     "cells": {
      "15": {
       "t": 49,
@@ -260,12 +260,12 @@
      "20": {
       "t": 41,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "21": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 43,
+      "v": 1,
+      "c": "chl"
      }
     }
    },
@@ -323,9 +323,9 @@
     "sub": "12/31",
     "grade": "C",
     "bc": "cold",
-    "score": 0.629,
+    "score": 0.543,
     "best": "3p-4p",
-    "why": "cold 9p \u00b7 chilly 5p-8p \u00b7 NWS: cold 8p",
+    "why": "cold 8p-9p \u00b7 chilly 5p-7p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -354,9 +354,9 @@
       "c": "chl"
      },
      "20": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "21": {
       "t": 37,
@@ -461,19 +461,19 @@
    {
     "date": "2027-01-05",
     "d": "Tu",
-    "g": "D",
-    "bc": "cold"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "D",
-    "bc": "cold"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "C",
+    "g": "A",
     "bc": ""
    },
    {
@@ -491,13 +491,13 @@
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "F",
+    "g": "D",
     "bc": "gst"
    },
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "C",
+    "g": "D",
     "bc": "gst"
    }
   ]
