@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-27T03:25:46",
+ "updated": "2026-12-27T03:40:55",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -64,7 +64,7 @@
   {
    "day": "Today",
    "grade": "D",
-   "bc": "cold"
+   "bc": "rain"
   },
   {
    "day": "Wed",
@@ -90,10 +90,10 @@
     "label": "Today",
     "sub": "12/27",
     "grade": "D",
-    "bc": "cold",
-    "score": 0.471,
+    "bc": "rain",
+    "score": 0.429,
     "best": "",
-    "why": "cold 8a-9a \u00b7 rain 9p \u00b7 chilly 10a-6p \u00b7 NWS: rain 4p-8p",
+    "why": "cold 8a-9a \u00b7 rain 7p, 9p \u00b7 chilly 10a-6p \u00b7 NWS: rain 4p-6p, 8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -142,7 +142,7 @@
       "c": "chl"
      },
      "17": {
-      "t": 43,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -153,7 +153,7 @@
      },
      "19": {
       "t": 42,
-      "v": 1,
+      "v": 0,
       "c": "rain"
      },
      "20": {
