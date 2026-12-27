@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-26T20:36:55",
+ "updated": "2026-12-26T21:07:16",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 9p (chilly)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: Sun 10a",
  "wet_note": null,
- "reason": "clean window Tue 3p",
+ "reason": "chilly \u2014 clean window Tue 3p \u00b7 today: cold",
  "ranked": [
   {
    "day": "Thu",
@@ -67,15 +67,15 @@
    "bc": "cold"
   },
   {
-   "day": "Today",
+   "day": "Mon",
    "grade": "D",
-   "bc": "cold"
+   "bc": "rain"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 40,
+   "temp": 38,
    "dew": 27,
    "wind": 3
   },
@@ -89,18 +89,13 @@
     "date": "2026-12-26",
     "label": "Today",
     "sub": "12/26",
-    "grade": "D",
+    "grade": "F",
     "bc": "cold",
-    "score": 0.3,
+    "score": 0.0,
     "best": "",
-    "why": "cold 9p \u00b7 chilly 8p",
+    "why": "cold 9p",
     "wet_mm": 0.0,
     "cells": {
-     "20": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
-     },
      "21": {
       "t": 38,
       "v": 0,
@@ -160,27 +155,27 @@
       "c": "chl"
      },
      "16": {
-      "t": 47,
+      "t": 46,
       "v": 1,
       "c": "chl"
      },
      "17": {
-      "t": 45,
+      "t": 44,
       "v": 1,
       "c": "chl"
      },
      "18": {
-      "t": 44,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "19": {
-      "t": 44,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 43,
+      "t": 42,
       "v": 1,
       "c": "rain"
      },
@@ -200,7 +195,7 @@
     "score": 0.3,
     "best": "",
     "why": "rain 8a-12p \u00b7 gusts (25 mph) 3p \u00b7 wind (14 mph) 4p-7p",
-    "wet_mm": 0.6,
+    "wet_mm": 0.7,
     "cells": {
      "8": {
       "t": 39,
