@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-28T16:55:41",
+ "updated": "2026-12-28T17:11:22",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 7p today",
- "wet_note": "court wet? \u2014 0.3mm, drying ~5p",
+ "wet_note": null,
  "reason": "wind (13 mph) \u2014 clean window Tue 3p",
  "ranked": [
   {
@@ -67,20 +67,20 @@
    "bc": "cold"
   },
   {
-   "day": "Wed",
+   "day": "Today",
    "grade": "D",
-   "bc": "cold"
+   "bc": "gst"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
    "temp": 44,
-   "dew": 38,
-   "wind": 22
+   "dew": 37,
+   "wind": 21
   },
   "court": {
-   "wet_mm": 0.3,
+   "wet_mm": 0.0,
    "obs_18h_mm": 48.5,
    "radar_24h_mm": 30.2
   },
@@ -91,16 +91,11 @@
     "sub": "12/28",
     "grade": "D",
     "bc": "gst",
-    "score": 0.3,
+    "score": 0.36,
     "best": "",
-    "why": "gusts (36 mph) 4p-6p \u00b7 wind (13 mph) 7p-9p",
-    "wet_mm": 0.3,
+    "why": "gusts (33 mph) 5p-6p \u00b7 wind (13 mph) 7p-9p",
+    "wet_mm": 0.0,
     "cells": {
-     "16": {
-      "t": 44,
-      "v": 0,
-      "c": "gst"
-     },
      "17": {
       "t": 44,
       "v": 0,
