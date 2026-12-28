@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-28T18:35:42",
+ "updated": "2026-12-28T18:51:02",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -75,8 +75,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 45,
-   "dew": 37,
+   "temp": 44,
+   "dew": 40,
    "wind": 18
   },
   "court": {
@@ -97,22 +97,22 @@
     "wet_mm": 0.0,
     "cells": {
      "18": {
-      "t": 45,
+      "t": 44,
       "v": 0,
       "c": "rain"
      },
      "19": {
-      "t": 45,
+      "t": 42,
       "v": 1,
       "c": "wnd"
      },
      "20": {
-      "t": 44,
+      "t": 42,
       "v": 1,
       "c": "wnd"
      },
      "21": {
-      "t": 44,
+      "t": 42,
       "v": 1,
       "c": "wnd"
      }
@@ -343,7 +343,7 @@
     "bc": "",
     "score": 0.6,
     "best": "",
-    "why": "chilly 8a-12p, 3p-9p \u00b7 wind (12 mph) 1p-2p \u00b7 NWS: cold 8a-9a, 8p-9p",
+    "why": "chilly 8a-9a, 11a-12p \u00b7 wind (12 mph) 1p-2p \u00b7 rain 10a \u00b7 NWS: cold 8a-9a, 8p-9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -359,7 +359,7 @@
      "10": {
       "t": 41,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "11": {
       "t": 44,
@@ -453,7 +453,7 @@
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "F",
+    "g": "D",
     "bc": "rain"
    },
    {
@@ -471,7 +471,7 @@
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "D",
+    "g": "F",
     "bc": "rain"
    },
    {
