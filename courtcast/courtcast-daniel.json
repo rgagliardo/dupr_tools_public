@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-28T08:46:07",
+ "updated": "2026-12-28T09:01:46",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 8p today",
- "wet_note": "court wet? \u2014 0.7mm, drying ~12p",
- "reason": "wind (13 mph) \u2014 clean window Tue 3p",
+ "wet_note": "court wet? \u2014 0.6mm, drying ~11a",
+ "reason": "wind (12 mph) \u2014 clean window Tue 3p",
  "ranked": [
   {
    "day": "Tue",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 40,
-   "dew": 38,
+   "temp": 41,
+   "dew": 39,
    "wind": 26
   },
   "court": {
-   "wet_mm": 0.7,
+   "wet_mm": 0.6,
    "obs_18h_mm": 51.5,
-   "radar_24h_mm": 28.9
+   "radar_24h_mm": 29.4
   },
   "days": [
    {
@@ -91,20 +91,15 @@
     "sub": "12/28",
     "grade": "F",
     "bc": "rain",
-    "score": 0.05,
+    "score": 0.109,
     "best": "",
-    "why": "rain 9a-12p, 3p \u00b7 gusts (37 mph) 4p-7p, 9p \u00b7 raining now 8a \u00b7 NWS: gusts 8p",
-    "wet_mm": 0.7,
+    "why": "rain 10a-12p, 3p \u00b7 gusts (37 mph) 4p-7p \u00b7 raining now 9a \u00b7 NWS: gusts 8p-9p",
+    "wet_mm": 0.6,
     "cells": {
-     "8": {
-      "t": 40,
-      "v": 0,
-      "c": "rnow"
-     },
      "9": {
       "t": 41,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "10": {
       "t": 41,
@@ -152,9 +147,9 @@
       "c": "wnd"
      },
      "21": {
-      "t": 42,
-      "v": 0,
-      "c": "gst"
+      "t": 41,
+      "v": 1,
+      "c": "chl"
      }
     }
    },
