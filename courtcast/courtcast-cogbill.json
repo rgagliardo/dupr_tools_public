@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-27T21:29:59",
+ "updated": "2026-12-28T00:41:44",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,10 +42,15 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: Mon 7p",
- "wet_note": "court wet? \u2014 0.8mm, drying Mon",
- "reason": "wind (14 mph) \u2014 clean window Tue 3p \u00b7 today: raining now",
+ "headline": "Next OK window: 7p today",
+ "wet_note": "court wet? \u2014 1.3mm, drying ~10a",
+ "reason": "wind (14 mph) \u2014 clean window Tue 3p",
  "ranked": [
+  {
+   "day": "Sat",
+   "grade": "B",
+   "bc": ""
+  },
   {
    "day": "Tue",
    "grade": "B",
@@ -57,55 +62,32 @@
    "bc": "cold"
   },
   {
-   "day": "Wed",
-   "grade": "C",
-   "bc": "cold"
-  },
-  {
    "day": "Fri",
    "grade": "C",
    "bc": "cold"
   },
   {
-   "day": "Mon",
-   "grade": "F",
-   "bc": "rain"
+   "day": "Wed",
+   "grade": "D",
+   "bc": "cold"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
    "temp": 42,
-   "dew": 37,
-   "wind": 10
+   "dew": 39,
+   "wind": 15
   },
   "court": {
-   "wet_mm": 0.8,
-   "obs_18h_mm": 4.8,
-   "radar_24h_mm": 9.2
+   "wet_mm": 1.3,
+   "obs_18h_mm": 14.8,
+   "radar_24h_mm": 14.2
   },
   "days": [
    {
-    "date": "2026-12-27",
-    "label": "Today",
-    "sub": "12/27",
-    "grade": "F",
-    "bc": "rain",
-    "score": 0.0,
-    "best": "",
-    "why": "raining now 9p",
-    "wet_mm": 0.8,
-    "cells": {
-     "21": {
-      "t": 42,
-      "v": 0,
-      "c": "rnow"
-     }
-    }
-   },
-   {
     "date": "2026-12-28",
-    "label": "Mon",
+    "label": "Today",
     "sub": "12/28",
     "grade": "F",
     "bc": "rain",
@@ -228,11 +210,11 @@
     "date": "2026-12-30",
     "label": "Wed",
     "sub": "12/30",
-    "grade": "C",
+    "grade": "D",
     "bc": "cold",
-    "score": 0.571,
+    "score": 0.486,
     "best": "3p",
-    "why": "cold 9p \u00b7 chilly 4p-8p \u00b7 NWS: cold 8p",
+    "why": "cold 8p-9p \u00b7 chilly 4p-7p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -261,9 +243,9 @@
       "c": "chl"
      },
      "20": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "21": {
       "t": 37,
@@ -392,26 +374,103 @@
       "c": "chl"
      }
     }
+   },
+   {
+    "date": "2027-01-02",
+    "label": "Sat",
+    "sub": "1/2",
+    "grade": "B",
+    "bc": "",
+    "score": 0.886,
+    "best": "11a-8p",
+    "why": "chilly 8a-10a, 9p \u00b7 NWS: cold 8a-9a, 9p",
+    "wet_mm": 0.0,
+    "cells": {
+     "8": {
+      "t": 42,
+      "v": 1,
+      "c": "chl"
+     },
+     "9": {
+      "t": 45,
+      "v": 1,
+      "c": "chl"
+     },
+     "10": {
+      "t": 40,
+      "v": 1,
+      "c": "chl"
+     },
+     "11": {
+      "t": 52,
+      "v": 2,
+      "c": ""
+     },
+     "12": {
+      "t": 55,
+      "v": 2,
+      "c": ""
+     },
+     "13": {
+      "t": 57,
+      "v": 2,
+      "c": ""
+     },
+     "14": {
+      "t": 57,
+      "v": 2,
+      "c": ""
+     },
+     "15": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "16": {
+      "t": 54,
+      "v": 2,
+      "c": ""
+     },
+     "17": {
+      "t": 54,
+      "v": 2,
+      "c": ""
+     },
+     "18": {
+      "t": 52,
+      "v": 2,
+      "c": ""
+     },
+     "19": {
+      "t": 51,
+      "v": 2,
+      "c": ""
+     },
+     "20": {
+      "t": 50,
+      "v": 2,
+      "c": ""
+     },
+     "21": {
+      "t": 49,
+      "v": 1,
+      "c": "chl"
+     }
+    }
    }
   ],
   "outlook": [
    {
-    "date": "2027-01-02",
-    "d": "Sa",
-    "g": "A",
-    "bc": ""
-   },
-   {
     "date": "2027-01-03",
     "d": "Su",
-    "g": "A",
-    "bc": ""
+    "g": "C",
+    "bc": "cold"
    },
    {
     "date": "2027-01-04",
     "d": "Mo",
     "g": "C",
-    "bc": ""
+    "bc": "cold"
    },
    {
     "date": "2027-01-05",
@@ -440,19 +499,25 @@
    {
     "date": "2027-01-09",
     "d": "Sa",
-    "g": "C",
-    "bc": ""
+    "g": "F",
+    "bc": "cold"
    },
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "D",
+    "g": "F",
     "bc": "gst"
    },
    {
     "date": "2027-01-11",
     "d": "Mo",
     "g": "D",
+    "bc": "cold"
+   },
+   {
+    "date": "2027-01-12",
+    "d": "Tu",
+    "g": "F",
     "bc": "cold"
    }
   ]
