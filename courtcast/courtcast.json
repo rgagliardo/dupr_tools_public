@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-28T06:12:05",
+ "updated": "2026-12-28T06:27:22",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -47,11 +47,6 @@
  "reason": "wind (12 mph) \u2014 clean window Tue 3p",
  "ranked": [
   {
-   "day": "Sat",
-   "grade": "B",
-   "bc": ""
-  },
-  {
    "day": "Tue",
    "grade": "C",
    "bc": ""
@@ -70,6 +65,11 @@
    "day": "Thu",
    "grade": "D",
    "bc": "cold"
+  },
+  {
+   "day": "Sat",
+   "grade": "D",
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -81,8 +81,8 @@
   },
   "court": {
    "wet_mm": 1.2,
-   "obs_18h_mm": 37.3,
-   "radar_24h_mm": 32.3
+   "obs_18h_mm": 37.5,
+   "radar_24h_mm": 32.4
   },
   "days": [
    {
@@ -308,9 +308,9 @@
     "sub": "1/1",
     "grade": "C",
     "bc": "cold",
-    "score": 0.6,
+    "score": 0.55,
     "best": "3p-5p",
-    "why": "cold 8a-9a \u00b7 chilly 10a-12p, 6p-9p \u00b7 NWS: cold 10a",
+    "why": "cold 8a-10a \u00b7 chilly 11a-12p, 6p-9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -324,9 +324,9 @@
       "c": "cold"
      },
      "10": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "11": {
       "t": 43,
@@ -379,67 +379,67 @@
     "date": "2027-01-02",
     "label": "Sat",
     "sub": "1/2",
-    "grade": "B",
-    "bc": "",
-    "score": 0.8,
-    "best": "12p-6p",
-    "why": "chilly 8a-10a, 7p-9p \u00b7 wind (12 mph) 11a \u00b7 NWS: cold 8a-9a, 9p",
-    "wet_mm": 0.0,
+    "grade": "D",
+    "bc": "cold",
+    "score": 0.414,
+    "best": "1p",
+    "why": "cold 8a-9a, 9p \u00b7 wet court? 10a-11a \u00b7 chilly 4p-8p",
+    "wet_mm": 0.8,
     "cells": {
      "8": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 35,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
-      "t": 45,
-      "v": 1,
-      "c": "chl"
+      "t": 37,
+      "v": 0,
+      "c": "cold"
      },
      "10": {
       "t": 40,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "wet"
      },
      "11": {
       "t": 43,
+      "v": 0,
+      "c": "wet"
+     },
+     "12": {
+      "t": 45,
       "v": 1,
       "c": "wnd"
      },
-     "12": {
-      "t": 52,
-      "v": 2,
-      "c": ""
-     },
      "13": {
-      "t": 53,
+      "t": 50,
       "v": 2,
       "c": ""
      },
      "14": {
-      "t": 53,
-      "v": 2,
-      "c": ""
+      "t": 48,
+      "v": 1,
+      "c": "wnd"
      },
      "15": {
-      "t": 53,
-      "v": 2,
-      "c": ""
+      "t": 49,
+      "v": 1,
+      "c": "wnd"
      },
      "16": {
-      "t": 53,
-      "v": 2,
-      "c": ""
+      "t": 49,
+      "v": 1,
+      "c": "chl"
      },
      "17": {
-      "t": 52,
-      "v": 2,
-      "c": ""
+      "t": 48,
+      "v": 1,
+      "c": "chl"
      },
      "18": {
-      "t": 50,
-      "v": 2,
-      "c": ""
+      "t": 46,
+      "v": 1,
+      "c": "chl"
      },
      "19": {
       "t": 44,
@@ -452,9 +452,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 46,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      }
     }
    }
@@ -481,7 +481,7 @@
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "D",
+    "g": "C",
     "bc": "gst"
    },
    {
@@ -493,26 +493,26 @@
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "F",
+    "g": "D",
     "bc": "cold"
    },
    {
     "date": "2027-01-09",
     "d": "Sa",
-    "g": "F",
-    "bc": "cold"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "D",
-    "bc": "cold"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "F",
-    "bc": "cold"
+    "g": "D",
+    "bc": "gst"
    },
    {
     "date": "2027-01-12",
