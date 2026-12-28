@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-28T10:44:48",
+ "updated": "2026-12-28T11:00:50",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next window: Tue 3p",
- "wet_note": "court wet? \u2014 0.6mm, drying ~1p",
+ "wet_note": "court wet? \u2014 0.5mm, drying ~1p",
  "reason": "Tue grades C, best 3p-4p \u00b7 today: raining now, then rain",
  "ranked": [
   {
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 41,
-   "dew": 39,
+   "temp": 42,
+   "dew": 40,
    "wind": 28
   },
   "court": {
-   "wet_mm": 0.6,
-   "obs_18h_mm": 55.1,
-   "radar_24h_mm": 31.6
+   "wet_mm": 0.5,
+   "obs_18h_mm": 55.4,
+   "radar_24h_mm": 31.3
   },
   "days": [
    {
@@ -93,18 +93,13 @@
     "bc": "gst",
     "score": 0.0,
     "best": "",
-    "why": "gusts (37 mph) 4p-9p \u00b7 rain 11a-12p, 3p \u00b7 raining now 10a",
+    "why": "gusts (37 mph) 4p-9p \u00b7 rain 12p, 3p \u00b7 raining now 11a",
     "wet_mm": 0.6,
     "cells": {
-     "10": {
-      "t": 41,
-      "v": 0,
-      "c": "rnow"
-     },
      "11": {
       "t": 42,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "12": {
       "t": 42,
