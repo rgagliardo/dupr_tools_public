@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-28T18:19:46",
+ "updated": "2026-12-28T18:35:19",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -341,18 +341,18 @@
     "sub": "1/2",
     "grade": "C",
     "bc": "cold",
-    "score": 0.514,
+    "score": 0.557,
     "best": "",
-    "why": "cold 8p-9p \u00b7 chilly 8a-12p, 3p-7p \u00b7 wind (12 mph) 1p-2p \u00b7 NWS: cold 8a-9a",
+    "why": "cold 8a \u00b7 chilly 9a-12p, 3p-9p \u00b7 wind (12 mph) 1p-2p \u00b7 NWS: cold 9a, 8p-9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 44,
-      "v": 1,
-      "c": "chl"
+      "t": 35,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
-      "t": 46,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
@@ -407,14 +407,14 @@
       "c": "chl"
      },
      "20": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
+      "t": 42,
+      "v": 1,
+      "c": "chl"
      },
      "21": {
-      "t": 36,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      }
     }
    }
@@ -435,20 +435,20 @@
    {
     "date": "2027-01-05",
     "d": "Tu",
-    "g": "D",
+    "g": "C",
     "bc": "cold"
    },
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "F",
-    "bc": "rain"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-08",
@@ -466,7 +466,7 @@
     "date": "2027-01-10",
     "d": "Su",
     "g": "C",
-    "bc": ""
+    "bc": "cold"
    },
    {
     "date": "2027-01-11",

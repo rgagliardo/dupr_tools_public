@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-28T18:19:51",
+ "updated": "2026-12-28T18:35:41",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -49,7 +49,7 @@
   {
    "day": "Sat",
    "grade": "C",
-   "bc": ""
+   "bc": "cold"
   },
   {
    "day": "Tue",
@@ -62,14 +62,14 @@
    "bc": "cold"
   },
   {
-   "day": "Thu",
-   "grade": "C",
-   "bc": "cold"
-  },
-  {
    "day": "Today",
    "grade": "D",
    "bc": "gst"
+  },
+  {
+   "day": "Wed",
+   "grade": "D",
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -198,7 +198,7 @@
       "c": "chl"
      },
      "19": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
@@ -218,11 +218,11 @@
     "date": "2026-12-31",
     "label": "Thu",
     "sub": "12/31",
-    "grade": "C",
+    "grade": "D",
     "bc": "cold",
-    "score": 0.514,
+    "score": 0.429,
     "best": "",
-    "why": "cold 9p \u00b7 chilly 3p-8p \u00b7 NWS: cold 8p",
+    "why": "cold 8p-9p \u00b7 chilly 3p-7p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -251,9 +251,9 @@
       "c": "chl"
      },
      "20": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "21": {
       "t": 36,
@@ -340,19 +340,19 @@
     "label": "Sat",
     "sub": "1/2",
     "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "bc": "cold",
+    "score": 0.557,
     "best": "",
-    "why": "chilly 8a-12p, 3p-9p \u00b7 wind (12 mph) 1p-2p \u00b7 NWS: cold 8a-9a, 8p-9p",
+    "why": "cold 8a \u00b7 chilly 9a-12p, 3p-9p \u00b7 wind (12 mph) 1p-2p \u00b7 NWS: cold 9a, 8p-9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 44,
-      "v": 1,
-      "c": "chl"
+      "t": 35,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
-      "t": 46,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -407,12 +407,12 @@
       "c": "chl"
      },
      "20": {
-      "t": 42,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      }
@@ -447,8 +447,8 @@
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "F",
-    "bc": "rain"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-08",
@@ -466,7 +466,7 @@
     "date": "2027-01-10",
     "d": "Su",
     "g": "C",
-    "bc": ""
+    "bc": "cold"
    },
    {
     "date": "2027-01-11",
