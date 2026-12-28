@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-28T17:26:36",
+ "updated": "2026-12-28T18:03:51",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -67,21 +67,21 @@
    "bc": "cold"
   },
   {
-   "day": "Wed",
+   "day": "Today",
    "grade": "D",
-   "bc": "cold"
+   "bc": "gst"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 44,
-   "dew": 37,
-   "wind": 21
+   "temp": 45,
+   "dew": 36,
+   "wind": 17
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 48.7,
+   "obs_18h_mm": 45.4,
    "radar_24h_mm": 31.6
   },
   "days": [
@@ -91,16 +91,11 @@
     "sub": "12/28",
     "grade": "D",
     "bc": "gst",
-    "score": 0.36,
+    "score": 0.45,
     "best": "",
-    "why": "gusts (35 mph) 5p-6p \u00b7 wind (14 mph) 7p-9p",
+    "why": "gusts (29 mph) 6p \u00b7 wind (14 mph) 7p-9p",
     "wet_mm": 0.0,
     "cells": {
-     "17": {
-      "t": 44,
-      "v": 0,
-      "c": "gst"
-     },
      "18": {
       "t": 45,
       "v": 0,
