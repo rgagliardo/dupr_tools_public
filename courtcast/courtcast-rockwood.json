@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-28T12:26:14",
+ "updated": "2026-12-28T12:41:25",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -62,14 +62,14 @@
    "bc": "cold"
   },
   {
-   "day": "Thu",
+   "day": "Sat",
    "grade": "C",
    "bc": "cold"
   },
   {
-   "day": "Sat",
-   "grade": "D",
-   "bc": "rain"
+   "day": "Thu",
+   "grade": "C",
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -359,37 +359,37 @@
     "date": "2027-01-02",
     "label": "Sat",
     "sub": "1/2",
-    "grade": "D",
-    "bc": "rain",
-    "score": 0.386,
+    "grade": "C",
+    "bc": "cold",
+    "score": 0.557,
     "best": "",
-    "why": "wet court? 10a-12p \u00b7 cold 8a-9a \u00b7 chilly 3p-9p \u00b7 NWS: cold 9p",
-    "wet_mm": 1.1,
+    "why": "cold 9p \u00b7 chilly 8a-12p, 3p-8p \u00b7 wind (12 mph) 1p-2p \u00b7 NWS: cold 8a-9a",
+    "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 35,
-      "v": 0,
-      "c": "cold"
+      "t": 44,
+      "v": 1,
+      "c": "chl"
      },
      "9": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
+      "t": 46,
+      "v": 1,
+      "c": "chl"
      },
      "10": {
       "t": 41,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "chl"
      },
      "11": {
       "t": 43,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "chl"
      },
      "12": {
       "t": 45,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "chl"
      },
      "13": {
       "t": 47,
@@ -432,9 +432,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      }
     }
    }
@@ -455,26 +455,26 @@
    {
     "date": "2027-01-05",
     "d": "Tu",
-    "g": "F",
-    "bc": "rain"
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "B",
+    "g": "C",
     "bc": ""
    },
    {
     "date": "2027-01-07",
     "d": "Th",
     "g": "F",
-    "bc": "cold"
+    "bc": "rain"
    },
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "D",
-    "bc": "cold"
+    "g": "F",
+    "bc": "rain"
    },
    {
     "date": "2027-01-09",
@@ -485,7 +485,7 @@
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "B",
+    "g": "C",
     "bc": ""
    },
    {
@@ -497,7 +497,7 @@
    {
     "date": "2027-01-12",
     "d": "Tu",
-    "g": "C",
+    "g": "A",
     "bc": ""
    }
   ]
