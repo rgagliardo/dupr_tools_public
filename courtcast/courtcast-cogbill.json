@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-28T07:46:43",
+ "updated": "2026-12-28T08:07:19",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,8 +43,8 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 8p today",
- "wet_note": "court wet? \u2014 1.2mm, drying ~2p",
- "reason": "wind (12 mph) \u2014 clean window Tue 3p",
+ "wet_note": "court wet? \u2014 0.7mm, drying ~12p",
+ "reason": "wind (13 mph) \u2014 clean window Tue 3p",
  "ranked": [
   {
    "day": "Tue",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 39,
+   "temp": 40,
    "dew": 38,
    "wind": 26
   },
   "court": {
-   "wet_mm": 1.2,
+   "wet_mm": 0.7,
    "obs_18h_mm": 42.1,
-   "radar_24h_mm": 24.0
+   "radar_24h_mm": 26.7
   },
   "days": [
    {
@@ -93,13 +93,13 @@
     "bc": "rain",
     "score": 0.05,
     "best": "",
-    "why": "rain 8a-12p, 3p \u00b7 gusts (37 mph) 4p-7p, 9p \u00b7 wind (12 mph) 8p \u00b7 NWS: gusts 8p",
-    "wet_mm": 0.8,
+    "why": "rain 9a-12p, 3p \u00b7 gusts (37 mph) 4p-7p, 9p \u00b7 raining now 8a \u00b7 NWS: gusts 8p",
+    "wet_mm": 0.7,
     "cells": {
      "8": {
       "t": 40,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "9": {
       "t": 41,

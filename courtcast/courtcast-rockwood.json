@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-28T07:46:42",
+ "updated": "2026-12-28T08:07:15",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 7p today",
- "wet_note": "court wet? \u2014 1.3mm, drying ~5p",
- "reason": "chilly \u2014 clean window Tue 3p",
+ "headline": "Next window: Tue 3p",
+ "wet_note": "court wet? \u2014 0.7mm, drying ~1p",
+ "reason": "Tue grades C, best 3p-4p \u00b7 today: raining now, then rain",
  "ranked": [
   {
    "day": "Tue",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 38,
+   "temp": 39,
    "dew": 38,
    "wind": 26
   },
   "court": {
-   "wet_mm": 1.3,
+   "wet_mm": 0.7,
    "obs_18h_mm": 42.1,
-   "radar_24h_mm": 24.2
+   "radar_24h_mm": 26.8
   },
   "days": [
    {
@@ -90,16 +90,16 @@
     "label": "Today",
     "sub": "12/28",
     "grade": "F",
-    "bc": "rain",
-    "score": 0.1,
+    "bc": "gst",
+    "score": 0.0,
     "best": "",
-    "why": "rain 8a-12p \u00b7 gusts (38 mph) 3p-6p, 9p \u00b7 chilly 7p-8p \u00b7 NWS: gusts 7p-8p",
+    "why": "gusts (38 mph) 3p-9p \u00b7 rain 9a-12p \u00b7 raining now 8a",
     "wet_mm": 0.7,
     "cells": {
      "8": {
       "t": 39,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "9": {
       "t": 40,
@@ -142,14 +142,14 @@
       "c": "gst"
      },
      "19": {
-      "t": 42,
-      "v": 1,
-      "c": "chl"
+      "t": 45,
+      "v": 0,
+      "c": "gst"
      },
      "20": {
-      "t": 42,
-      "v": 1,
-      "c": "chl"
+      "t": 44,
+      "v": 0,
+      "c": "gst"
      },
      "21": {
       "t": 43,

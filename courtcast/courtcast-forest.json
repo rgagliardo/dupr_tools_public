@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-28T07:46:43",
+ "updated": "2026-12-28T08:07:21",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 8p today",
- "wet_note": "court wet? \u2014 1.3mm, drying ~2p",
- "reason": "chilly \u2014 clean window Tue 3p",
+ "headline": "Next window: Tue 3p",
+ "wet_note": "court wet? \u2014 0.7mm, drying ~12p",
+ "reason": "Tue grades C, best 3p-4p \u00b7 today: raining now, then rain",
  "ranked": [
   {
    "day": "Tue",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 39,
+   "temp": 40,
    "dew": 38,
-   "wind": 26
+   "wind": 28
   },
   "court": {
-   "wet_mm": 1.3,
+   "wet_mm": 0.7,
    "obs_18h_mm": 42.1,
-   "radar_24h_mm": 25.0
+   "radar_24h_mm": 26.7
   },
   "days": [
    {
@@ -91,15 +91,15 @@
     "sub": "12/28",
     "grade": "F",
     "bc": "rain",
-    "score": 0.1,
+    "score": 0.0,
     "best": "",
-    "why": "rain 8a-12p, 3p \u00b7 gusts (38 mph) 4p-7p \u00b7 chilly 8p \u00b7 NWS: gusts 8p-9p",
+    "why": "gusts (38 mph) 4p-9p \u00b7 rain 9a-12p, 3p \u00b7 raining now 8a",
     "wet_mm": 0.7,
     "cells": {
      "8": {
       "t": 40,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "9": {
       "t": 41,
@@ -147,14 +147,14 @@
       "c": "gst"
      },
      "20": {
-      "t": 42,
-      "v": 1,
-      "c": "chl"
+      "t": 45,
+      "v": 0,
+      "c": "gst"
      },
      "21": {
-      "t": 41,
-      "v": 1,
-      "c": "wnd"
+      "t": 44,
+      "v": 0,
+      "c": "gst"
      }
     }
    },

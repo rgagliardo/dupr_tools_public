@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-28T07:46:41",
+ "updated": "2026-12-28T08:07:13",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 8p today",
- "wet_note": "court wet? \u2014 1.3mm, drying ~2p",
+ "wet_note": "court wet? \u2014 0.6mm, drying ~2p",
  "reason": "chilly \u2014 clean window Tue 3p",
  "ranked": [
   {
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 38,
+   "temp": 39,
    "dew": 37,
    "wind": 26
   },
   "court": {
-   "wet_mm": 1.3,
+   "wet_mm": 0.6,
    "obs_18h_mm": 49.8,
-   "radar_24h_mm": 39.8
+   "radar_24h_mm": 41.4
   },
   "days": [
    {
@@ -93,13 +93,13 @@
     "bc": "rain",
     "score": 0.1,
     "best": "",
-    "why": "rain 8a-12p, 3p \u00b7 gusts (37 mph) 4p-7p \u00b7 chilly 8p-9p \u00b7 NWS: gusts 8p-9p",
-    "wet_mm": 0.8,
+    "why": "rain 9a-12p, 3p \u00b7 gusts (37 mph) 4p-7p \u00b7 raining now 8a \u00b7 NWS: gusts 8p-9p",
+    "wet_mm": 0.6,
     "cells": {
      "8": {
       "t": 39,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "9": {
       "t": 40,
@@ -152,9 +152,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 40,
+      "t": 41,
       "v": 1,
-      "c": "chl"
+      "c": "wnd"
      }
     }
    },
