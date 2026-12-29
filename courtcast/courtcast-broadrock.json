@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-29T12:04:44",
+ "updated": "2026-12-29T12:38:45",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,7 +44,7 @@
  "kicker": "HOLD UP",
  "headline": "Next window: 3p today",
  "wet_note": null,
- "reason": "today grades D, best 3p",
+ "reason": "today grades C, best 3p",
  "ranked": [
   {
    "day": "Wed",
@@ -52,9 +52,9 @@
    "bc": ""
   },
   {
-   "day": "Thu",
+   "day": "Today",
    "grade": "C",
-   "bc": ""
+   "bc": "rain"
   },
   {
    "day": "Sat",
@@ -62,13 +62,13 @@
    "bc": "cold"
   },
   {
-   "day": "Sun",
+   "day": "Thu",
    "grade": "C",
    "bc": "cold"
   },
   {
    "day": "Fri",
-   "grade": "C",
+   "grade": "D",
    "bc": "cold"
   }
  ],
@@ -89,12 +89,12 @@
     "date": "2026-12-29",
     "label": "Today",
     "sub": "12/29",
-    "grade": "D",
+    "grade": "C",
     "bc": "rain",
-    "score": 0.486,
+    "score": 0.571,
     "best": "3p",
-    "why": "wet court? 8p \u00b7 rain 9p \u00b7 chilly 4p-5p",
-    "wet_mm": 0.5,
+    "why": "rain 9p \u00b7 chilly 4p-6p \u00b7 rain 7p-8p",
+    "wet_mm": 1.2,
     "cells": {
      "15": {
       "t": 50,
@@ -114,7 +114,7 @@
      "18": {
       "t": 45,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "19": {
       "t": 44,
@@ -123,8 +123,8 @@
      },
      "20": {
       "t": 42,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "21": {
       "t": 41,
@@ -186,10 +186,10 @@
     "label": "Thu",
     "sub": "12/31",
     "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "bc": "cold",
+    "score": 0.514,
     "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 7p-9p",
+    "why": "cold 9p \u00b7 chilly 3p-8p \u00b7 NWS: cold 7p-8p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -218,14 +218,14 @@
       "c": "chl"
      },
      "20": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 34,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -233,11 +233,11 @@
     "date": "2027-01-01",
     "label": "Fri",
     "sub": "1/1",
-    "grade": "C",
+    "grade": "D",
     "bc": "cold",
-    "score": 0.533,
+    "score": 0.483,
     "best": "3p",
-    "why": "cold 8a-9a \u00b7 chilly 10a-12p, 4p-9p \u00b7 NWS: cold 10a, 8p-9p",
+    "why": "cold 8a-9a, 9p \u00b7 chilly 10a-12p, 4p-8p \u00b7 NWS: cold 10a, 8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -291,14 +291,14 @@
       "c": "chl"
      },
      "20": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 38,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -310,23 +310,23 @@
     "bc": "cold",
     "score": 0.557,
     "best": "",
-    "why": "cold 8a \u00b7 chilly 9a-2p, 4p-9p \u00b7 wind (12 mph) 3p \u00b7 NWS: cold 9a, 8p-9p",
-    "wet_mm": 0.0,
+    "why": "cold 9p \u00b7 chilly 8a, 11a-2p \u00b7 rain 9a \u00b7 NWS: cold 8a-9a, 8p",
+    "wet_mm": 0.1,
     "cells": {
      "8": {
-      "t": 35,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "chl"
      },
      "9": {
       "t": 41,
       "v": 1,
-      "c": "chl"
+      "c": "rain"
      },
      "10": {
       "t": 40,
       "v": 1,
-      "c": "chl"
+      "c": "dry"
      },
      "11": {
       "t": 42,
@@ -374,14 +374,14 @@
       "c": "chl"
      },
      "20": {
-      "t": 43,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 43,
-      "v": 1,
-      "c": "chl"
+      "t": 37,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -389,27 +389,27 @@
     "date": "2027-01-03",
     "label": "Sun",
     "sub": "1/3",
-    "grade": "C",
+    "grade": "D",
     "bc": "cold",
-    "score": 0.557,
+    "score": 0.386,
     "best": "",
-    "why": "cold 9p \u00b7 chilly 11a-8p \u00b7 wind (13 mph) 8a-10a \u00b7 NWS: cold 8a-10a, 7p-8p",
+    "why": "cold 8a-10a, 8p-9p \u00b7 chilly 11a-7p \u00b7 NWS: cold 7p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
-      "t": 45,
-      "v": 1,
-      "c": "wnd"
+      "t": 30,
+      "v": 0,
+      "c": "cold"
      },
      "9": {
-      "t": 45,
-      "v": 1,
-      "c": "wnd"
+      "t": 34,
+      "v": 0,
+      "c": "cold"
      },
      "10": {
-      "t": 45,
-      "v": 1,
-      "c": "wnd"
+      "t": 37,
+      "v": 0,
+      "c": "cold"
      },
      "11": {
       "t": 40,
@@ -452,14 +452,14 @@
       "c": "chl"
      },
      "19": {
-      "t": 42,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
+      "t": 36,
+      "v": 0,
+      "c": "cold"
      },
      "21": {
       "t": 34,
@@ -479,14 +479,14 @@
    {
     "date": "2027-01-05",
     "d": "Tu",
-    "g": "F",
-    "bc": "cold"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "F",
-    "bc": "cold"
+    "g": "D",
+    "bc": "gst"
    },
    {
     "date": "2027-01-07",
@@ -497,8 +497,8 @@
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "D",
-    "bc": "rain"
+    "g": "C",
+    "bc": ""
    },
    {
     "date": "2027-01-09",
@@ -510,25 +510,25 @@
     "date": "2027-01-10",
     "d": "Su",
     "g": "C",
-    "bc": "cold"
+    "bc": "rain"
    },
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "D",
-    "bc": "cold"
+    "g": "C",
+    "bc": "rain"
    },
    {
     "date": "2027-01-12",
     "d": "Tu",
     "g": "F",
-    "bc": "cold"
+    "bc": "rain"
    },
    {
     "date": "2027-01-13",
     "d": "We",
-    "g": "D",
-    "bc": "cold"
+    "g": "A",
+    "bc": ""
    }
   ]
  },
