@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-28T20:40:10",
+ "updated": "2026-12-28T20:55:30",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -47,6 +47,11 @@
  "reason": "clean window Tue 3p",
  "ranked": [
   {
+   "day": "Tue",
+   "grade": "C",
+   "bc": ""
+  },
+  {
    "day": "Today",
    "grade": "C",
    "bc": ""
@@ -55,11 +60,6 @@
    "day": "Sat",
    "grade": "C",
    "bc": "cold"
-  },
-  {
-   "day": "Tue",
-   "grade": "C",
-   "bc": "rain"
   },
   {
    "day": "Fri",
@@ -81,7 +81,7 @@
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 32.7,
+   "obs_18h_mm": 32.5,
    "radar_24h_mm": 27.0
   },
   "days": [
@@ -113,11 +113,11 @@
     "label": "Tue",
     "sub": "12/29",
     "grade": "C",
-    "bc": "rain",
-    "score": 0.543,
+    "bc": "",
+    "score": 0.714,
     "best": "3p-4p",
-    "why": "wet court? 7p-8p \u00b7 rain 6p, 9p \u00b7 chilly 5p",
-    "wet_mm": 0.8,
+    "why": "rain 7p-9p \u00b7 chilly 5p-6p",
+    "wet_mm": 0.0,
     "cells": {
      "15": {
       "t": 52,
@@ -137,17 +137,17 @@
      "18": {
       "t": 46,
       "v": 1,
-      "c": "rain"
+      "c": "chl"
      },
      "19": {
       "t": 44,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "20": {
       "t": 43,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "21": {
       "t": 42,
