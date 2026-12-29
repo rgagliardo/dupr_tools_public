@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-28T21:41:14",
+ "updated": "2026-12-28T22:11:42",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,18 +41,13 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 10p (wind (13 mph))",
+ "kicker": "HOLD UP",
+ "headline": "Next window: Tue 3p",
  "wet_note": null,
- "reason": "clean window Tue 3p",
+ "reason": "Tue grades C, best 3p-4p",
  "ranked": [
   {
    "day": "Tue",
-   "grade": "C",
-   "bc": ""
-  },
-  {
-   "day": "Today",
    "grade": "C",
    "bc": ""
   },
@@ -70,39 +65,26 @@
    "day": "Thu",
    "grade": "D",
    "bc": "cold"
+  },
+  {
+   "day": "Wed",
+   "grade": "D",
+   "bc": "cold"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
    "temp": 42,
-   "dew": 36,
-   "wind": 13
+   "dew": 35,
+   "wind": 10
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 32.3,
-   "radar_24h_mm": 23.1
+   "radar_24h_mm": 22.1
   },
   "days": [
-   {
-    "date": "2026-12-28",
-    "label": "Today",
-    "sub": "12/28",
-    "grade": "C",
-    "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "wind (13 mph) 9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "21": {
-      "t": 42,
-      "v": 1,
-      "c": "wnd"
-     }
-    }
-   },
    {
     "date": "2026-12-29",
     "label": "Tue",
