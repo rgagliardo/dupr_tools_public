@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-29T06:48:58",
+ "updated": "2026-12-29T07:04:08",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 36,
+   "temp": 35,
    "dew": 33,
    "wind": 3
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 2.7,
-   "radar_24h_mm": 14.3
+   "obs_18h_mm": 2.5,
+   "radar_24h_mm": 12.5
   },
   "days": [
    {
@@ -492,13 +492,13 @@
     "date": "2027-01-07",
     "d": "Th",
     "g": "F",
-    "bc": "rain"
+    "bc": "gst"
    },
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "F",
-    "bc": "gst"
+    "g": "D",
+    "bc": "rain"
    },
    {
     "date": "2027-01-09",
@@ -509,14 +509,14 @@
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "D",
-    "bc": "gst"
+    "g": "C",
+    "bc": "cold"
    },
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "F",
-    "bc": "gst"
+    "g": "D",
+    "bc": "cold"
    },
    {
     "date": "2027-01-12",
