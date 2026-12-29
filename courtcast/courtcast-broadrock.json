@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-29T14:55:27",
+ "updated": "2026-12-29T15:10:36",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next window: 3p today",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 5p",
  "wet_note": null,
- "reason": "today grades C, best 3p-4p",
+ "reason": "then chilly",
  "ranked": [
   {
    "day": "Wed",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 50,
-   "dew": 38,
+   "temp": 52,
+   "dew": 39,
    "wind": 5
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 0.8
+   "radar_24h_mm": 0.5
   },
   "days": [
    {
@@ -117,7 +117,7 @@
       "c": "rain"
      },
      "19": {
-      "t": 45,
+      "t": 47,
       "v": 1,
       "c": "rain"
      },
@@ -165,17 +165,17 @@
       "c": "chl"
      },
      "19": {
-      "t": 41,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 41,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      }

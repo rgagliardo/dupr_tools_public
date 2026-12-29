@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-29T14:55:27",
+ "updated": "2026-12-29T15:10:37",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next window: 3p today",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 6p",
  "wet_note": null,
- "reason": "today grades C, best 3p-5p",
+ "reason": "then rain",
  "ranked": [
   {
    "day": "Today",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 50,
-   "dew": 37,
+   "temp": 52,
+   "dew": 38,
    "wind": 5
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 0.7
+   "radar_24h_mm": 0.4
   },
   "days": [
    {
@@ -117,7 +117,7 @@
       "c": "rain"
      },
      "19": {
-      "t": 45,
+      "t": 47,
       "v": 1,
       "c": "rain"
      },
@@ -165,12 +165,12 @@
       "c": "chl"
      },
      "19": {
-      "t": 42,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 42,
+      "t": 43,
       "v": 1,
       "c": "chl"
      },
