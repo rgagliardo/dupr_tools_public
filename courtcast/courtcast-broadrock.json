@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2026-12-29T17:11:55",
+ "updated": "2026-12-29T17:42:14",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 9p (chilly)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: 6p today",
  "wet_note": null,
- "reason": "clean window Fri 3p",
+ "reason": "rain \u2014 clean window Fri 3p",
  "ranked": [
   {
    "day": "Wed",
@@ -67,9 +67,9 @@
    "bc": "cold"
   },
   {
-   "day": "Today",
+   "day": "Sun",
    "grade": "D",
-   "bc": "rain"
+   "bc": "cold"
   }
  ],
  "dashboard": {
@@ -82,7 +82,7 @@
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 0
+   "radar_24h_mm": 0.1
   },
   "days": [
    {
@@ -91,15 +91,15 @@
     "sub": "12/29",
     "grade": "D",
     "bc": "rain",
-    "score": 0.48,
+    "score": 0.36,
     "best": "",
-    "why": "rain 9p \u00b7 rain 6p-8p \u00b7 chilly 5p \u00b7 NWS: rain 7p-8p",
-    "wet_mm": 0.0,
+    "why": "raining now 5p \u00b7 rain 9p \u00b7 rain 6p-8p \u00b7 NWS: rain 7p-8p",
+    "wet_mm": 0.1,
     "cells": {
      "17": {
       "t": 49,
-      "v": 1,
-      "c": "chl"
+      "v": 0,
+      "c": "rnow"
      },
      "18": {
       "t": 47,
@@ -112,7 +112,7 @@
       "c": "rain"
      },
      "20": {
-      "t": 47,
+      "t": 46,
       "v": 1,
       "c": "rain"
      },
