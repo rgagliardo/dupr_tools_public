@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2026-12-29T15:10:36",
+ "updated": "2026-12-29T15:40:54",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -47,6 +47,11 @@
  "reason": "then chilly",
  "ranked": [
   {
+   "day": "Today",
+   "grade": "C",
+   "bc": ""
+  },
+  {
    "day": "Wed",
    "grade": "C",
    "bc": ""
@@ -55,11 +60,6 @@
    "day": "Sat",
    "grade": "C",
    "bc": "cold"
-  },
-  {
-   "day": "Today",
-   "grade": "C",
-   "bc": "rain"
   },
   {
    "day": "Thu",
@@ -90,11 +90,11 @@
     "label": "Today",
     "sub": "12/29",
     "grade": "C",
-    "bc": "rain",
-    "score": 0.543,
+    "bc": "",
+    "score": 0.714,
     "best": "3p-4p",
-    "why": "rain 8p-9p \u00b7 rain 6p-7p \u00b7 chilly 5p \u00b7 NWS: rain 7p",
-    "wet_mm": 1.3,
+    "why": "rain 6p-9p \u00b7 chilly 5p \u00b7 NWS: rain 7p-9p",
+    "wet_mm": 0.3,
     "cells": {
      "15": {
       "t": 52,
@@ -122,13 +122,13 @@
       "c": "rain"
      },
      "20": {
-      "t": 43,
-      "v": 0,
+      "t": 46,
+      "v": 1,
       "c": "rain"
      },
      "21": {
-      "t": 42,
-      "v": 0,
+      "t": 45,
+      "v": 1,
       "c": "rain"
      }
     }
