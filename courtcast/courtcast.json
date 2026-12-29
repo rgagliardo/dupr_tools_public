@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-28T18:50:57",
+ "updated": "2026-12-28T19:06:31",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next OK window: 7p today",
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 10p (wind (14 mph))",
  "wet_note": null,
- "reason": "wind (14 mph) \u2014 clean window Tue 3p",
+ "reason": "clean window Tue 3p",
  "ranked": [
   {
    "day": "Tue",
@@ -53,8 +53,8 @@
   },
   {
    "day": "Today",
-   "grade": "D",
-   "bc": "rain"
+   "grade": "C",
+   "bc": ""
   },
   {
    "day": "Fri",
@@ -75,32 +75,27 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 43,
-   "dew": 39,
-   "wind": 17
+   "temp": 41,
+   "dew": 38,
+   "wind": 14
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 47.5,
-   "radar_24h_mm": 53.3
+   "obs_18h_mm": 40.4,
+   "radar_24h_mm": 50.7
   },
   "days": [
    {
     "date": "2026-12-28",
     "label": "Today",
     "sub": "12/28",
-    "grade": "D",
-    "bc": "rain",
-    "score": 0.45,
+    "grade": "C",
+    "bc": "",
+    "score": 0.6,
     "best": "",
-    "why": "rain 6p \u00b7 wind (14 mph) 7p-8p \u00b7 chilly 9p",
+    "why": "wind (14 mph) 7p-8p \u00b7 chilly 9p",
     "wet_mm": 0.0,
     "cells": {
-     "18": {
-      "t": 43,
-      "v": 0,
-      "c": "rain"
-     },
      "19": {
       "t": 41,
       "v": 1,

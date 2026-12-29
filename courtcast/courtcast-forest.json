@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-28T18:51:02",
+ "updated": "2026-12-28T19:06:43",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,13 +41,18 @@
   }
  },
  "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next OK window: 7p today",
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 10p (wind (15 mph))",
  "wet_note": null,
- "reason": "wind (15 mph) \u2014 clean window Tue 3p",
+ "reason": "clean window Tue 3p",
  "ranked": [
   {
    "day": "Tue",
+   "grade": "C",
+   "bc": ""
+  },
+  {
+   "day": "Today",
    "grade": "C",
    "bc": ""
   },
@@ -65,42 +70,32 @@
    "day": "Fri",
    "grade": "C",
    "bc": "cold"
-  },
-  {
-   "day": "Wed",
-   "grade": "C",
-   "bc": "cold"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 44,
-   "dew": 40,
-   "wind": 18
+   "temp": 42,
+   "dew": 39,
+   "wind": 15
   },
   "court": {
    "wet_mm": 0.0,
-   "obs_18h_mm": 45.4,
-   "radar_24h_mm": 29.9
+   "obs_18h_mm": 39.3,
+   "radar_24h_mm": 29.1
   },
   "days": [
    {
     "date": "2026-12-28",
     "label": "Today",
     "sub": "12/28",
-    "grade": "D",
-    "bc": "rain",
-    "score": 0.45,
+    "grade": "C",
+    "bc": "",
+    "score": 0.6,
     "best": "",
-    "why": "rain 6p \u00b7 wind (15 mph) 7p-9p",
+    "why": "wind (15 mph) 7p-9p",
     "wet_mm": 0.0,
     "cells": {
-     "18": {
-      "t": 44,
-      "v": 0,
-      "c": "rain"
-     },
      "19": {
       "t": 42,
       "v": 1,
