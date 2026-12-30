@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-30T08:00:50",
+ "updated": "2026-12-30T09:05:23",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -52,12 +52,12 @@
    "bc": ""
   },
   {
-   "day": "Today",
+   "day": "Fri",
    "grade": "C",
-   "bc": ""
+   "bc": "cold"
   },
   {
-   "day": "Fri",
+   "day": "Today",
    "grade": "C",
    "bc": "cold"
   },
@@ -75,8 +75,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 35,
-   "dew": 31,
+   "temp": 38,
+   "dew": 34,
    "wind": 6
   },
   "court": {
@@ -90,10 +90,10 @@
     "label": "Today",
     "sub": "12/30",
     "grade": "C",
-    "bc": "",
-    "score": 0.6,
+    "bc": "cold",
+    "score": 0.514,
     "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 7p-9p",
+    "why": "cold 9p \u00b7 chilly 3p-8p \u00b7 NWS: cold 7p-8p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -122,14 +122,14 @@
       "c": "chl"
      },
      "20": {
-      "t": 42,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
+      "t": 35,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
