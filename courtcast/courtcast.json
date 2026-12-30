@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-30T13:07:23",
+ "updated": "2026-12-30T13:52:51",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -49,7 +49,7 @@
   {
    "day": "Sat",
    "grade": "C",
-   "bc": "cold"
+   "bc": ""
   },
   {
    "day": "Fri",
@@ -259,10 +259,10 @@
     "label": "Sat",
     "sub": "1/2",
     "grade": "C",
-    "bc": "cold",
-    "score": 0.643,
+    "bc": "",
+    "score": 0.686,
     "best": "1p-3p",
-    "why": "cold 9p \u00b7 chilly 8a-12p, 5p-8p \u00b7 wind (12 mph) 4p \u00b7 NWS: cold 8a",
+    "why": "chilly 8a-12p, 5p-9p \u00b7 wind (12 mph) 4p \u00b7 NWS: cold 8a, 9p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -331,9 +331,9 @@
       "c": "chl"
      },
      "21": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
+      "t": 41,
+      "v": 1,
+      "c": "chl"
      }
     }
    },
@@ -534,8 +534,8 @@
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "D",
-    "bc": "rain"
+    "g": "F",
+    "bc": "gst"
    },
    {
     "date": "2027-01-12",
@@ -546,8 +546,8 @@
    {
     "date": "2027-01-13",
     "d": "We",
-    "g": "D",
-    "bc": "gst"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-14",
