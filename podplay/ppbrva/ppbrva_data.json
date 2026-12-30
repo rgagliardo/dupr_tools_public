@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T09:18:19",
-  "next_scan_at": "2026-12-30T09:48:19",
+  "generated_at": "2026-12-30T09:26:05",
+  "next_scan_at": "2026-12-30T09:56:05",
   "stats": {
     "total": 1395,
     "full_count": 169
@@ -16,15 +16,14 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 12,
-      "count": 12,
-      "pct": 100,
-      "is_full": true,
+      "count": 11,
+      "pct": 92,
+      "is_full": false,
       "is_takeover": false,
       "watched": false,
       "was_ever_full": true,
       "manually_added": false,
       "registrants": [
-        "Mike B.",
         "Kevin A.",
         "Barbara D.",
         "Gary W.",
@@ -38,8 +37,14 @@
       ],
       "min_dupr": "3.70",
       "gate_type": "Doubles",
-      "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:10",
+      "departed": [
+        {
+          "name": "Mike Barr",
+          "uid": "PbXyNNbG9AMUUWwTS6JuSPbubq13",
+          "departed_at": "2026-12-30T09:25:55"
+        }
+      ],
+      "last_snap_ts": "2026-12-30T09:25:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -59,7 +64,6 @@
         }
       ],
       "registrant_ids": [
-        "PbXyNNbG9AMUUWwTS6JuSPbubq13",
         "1EAjj8gYMbYNejbiTbxgOQx5bG63",
         "SPm7qtngHOUR0YinExG46b7qA2L2",
         "THwsd4sALRhEgEraKq1KTUK5QAA3",
@@ -71,7 +75,6 @@
         "0Kf1JsPyAegMGzzjGRpWOFRzeNO2"
       ],
       "ratings_by_uid": {
-        "PbXyNNbG9AMUUWwTS6JuSPbubq13": "4.37",
         "1EAjj8gYMbYNejbiTbxgOQx5bG63": "3.72",
         "SPm7qtngHOUR0YinExG46b7qA2L2": "4.31",
         "HCS5zvphTDY4AesZ8OvSVYrN6sp1": "4.13",
@@ -80,12 +83,12 @@
         "0Kf1JsPyAegMGzzjGRpWOFRzeNO2": "3.92"
       },
       "skill": {
-        "med": "4.115",
-        "med_val": 4.115,
+        "med": "4.100",
+        "med_val": 4.1,
         "lo": "3.720",
         "hi": "4.702",
-        "rated": 8,
-        "total": 11,
+        "rated": 7,
+        "total": 10,
         "tier": "ADVANCED"
       }
     },
@@ -99,9 +102,9 @@
       "end_display": "12:00 PM",
       "status": "upcoming",
       "capacity": 42,
-      "count": 41,
-      "pct": 98,
-      "is_full": false,
+      "count": 42,
+      "pct": 100,
+      "is_full": true,
       "is_takeover": false,
       "watched": false,
       "was_ever_full": true,
@@ -147,19 +150,20 @@
         "Larry M.",
         "Monty S.",
         "Roy A.",
+        "Janet G.",
         "+1 player"
       ],
       "min_dupr": null,
       "gate_type": null,
       "departed": [
         {
-          "name": "Konrad Spicer",
-          "uid": "JYC5rCI7FEWuA8aEFSXCe8nEPa13",
+          "name": "Don Barnett",
+          "uid": "yJiUKytjwKeXZ4FV6otMgI5puE42",
           "departed_at": "2026-12-30T09:00:05"
         },
         {
-          "name": "Don Barnett",
-          "uid": "yJiUKytjwKeXZ4FV6otMgI5puE42",
+          "name": "Konrad Spicer",
+          "uid": "JYC5rCI7FEWuA8aEFSXCe8nEPa13",
           "departed_at": "2026-12-30T09:00:05"
         },
         {
@@ -193,7 +197,7 @@
           "departed_at": "2026-12-29T16:10:12"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:10",
+      "last_snap_ts": "2026-12-30T09:25:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -245,7 +249,8 @@
         "aLKFThq0RwdSNQ0V517oxZZBZZN2",
         null,
         "Yyu2izSiMKeU7J99YCsIM9Jux0x1",
-        "4WpOhh7GewZboSxG4uDP3yqDNJo2"
+        "4WpOhh7GewZboSxG4uDP3yqDNJo2",
+        "njVUlOo2U7ZHQqtU9DITVgL1JNC2"
       ],
       "ratings_by_uid": {
         "GXz1kCvZ0Yb8BLMfCAJ3uKIs4CG3": "4.06",
@@ -270,15 +275,16 @@
         "1u8GTmsoqZZ4GREpOD6pAhrT2hF3": "3.16",
         "7OfSK8LyRyciEBt19YcarPw5lgy1": "4.32",
         "Yyu2izSiMKeU7J99YCsIM9Jux0x1": "3.96",
-        "4WpOhh7GewZboSxG4uDP3yqDNJo2": "4.01"
+        "4WpOhh7GewZboSxG4uDP3yqDNJo2": "4.01",
+        "njVUlOo2U7ZHQqtU9DITVgL1JNC2": "4.05"
       },
       "skill": {
-        "med": "3.975",
-        "med_val": 3.975,
+        "med": "3.990",
+        "med_val": 3.99,
         "lo": "3.110",
         "hi": "4.590",
-        "rated": 26,
-        "total": 40,
+        "rated": 27,
+        "total": 41,
         "tier": "SKILLED"
       }
     },
@@ -303,7 +309,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:10",
+      "last_snap_ts": "2026-12-30T09:25:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -332,7 +338,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:11",
+      "last_snap_ts": "2026-12-30T09:25:56",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -361,7 +367,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:11",
+      "last_snap_ts": "2026-12-30T09:25:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -407,7 +413,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:11",
+      "last_snap_ts": "2026-12-30T09:25:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -491,7 +497,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:11",
+      "last_snap_ts": "2026-12-30T09:25:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -542,7 +548,7 @@
           "departed_at": "2026-12-30T09:10:25"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:12",
+      "last_snap_ts": "2026-12-30T09:25:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -614,7 +620,7 @@
           "departed_at": "2026-12-30T09:10:25"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:12",
+      "last_snap_ts": "2026-12-30T09:25:57",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -727,7 +733,7 @@
           "departed_at": "2026-12-29T14:37:31"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:12",
+      "last_snap_ts": "2026-12-30T09:25:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -841,7 +847,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:13",
+      "last_snap_ts": "2026-12-30T09:25:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -870,7 +876,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:13",
+      "last_snap_ts": "2026-12-30T09:25:58",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -910,7 +916,7 @@
           "departed_at": "2026-12-29T16:10:15"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:13",
+      "last_snap_ts": "2026-12-30T09:25:59",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -966,7 +972,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:13",
+      "last_snap_ts": "2026-12-30T09:25:59",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1004,7 +1010,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:14",
+      "last_snap_ts": "2026-12-30T09:25:59",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1091,7 +1097,7 @@
           "departed_at": "2026-12-29T14:37:33"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:14",
+      "last_snap_ts": "2026-12-30T09:26:00",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1231,7 +1237,7 @@
       "min_dupr": "3.70",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:14",
+      "last_snap_ts": "2026-12-30T09:26:00",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1307,7 +1313,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:14",
+      "last_snap_ts": "2026-12-30T09:26:00",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1353,7 +1359,7 @@
           "departed_at": "2026-12-30T05:45:58"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:15",
+      "last_snap_ts": "2026-12-30T09:26:00",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1406,7 +1412,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:15",
+      "last_snap_ts": "2026-12-30T09:26:01",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1437,7 +1443,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:15",
+      "last_snap_ts": "2026-12-30T09:26:01",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1468,7 +1474,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:15",
+      "last_snap_ts": "2026-12-30T09:26:01",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1499,7 +1505,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:15",
+      "last_snap_ts": "2026-12-30T09:26:01",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1541,7 +1547,7 @@
           "departed_at": "2026-12-29T17:43:37"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:16",
+      "last_snap_ts": "2026-12-30T09:26:02",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1595,7 +1601,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:16",
+      "last_snap_ts": "2026-12-30T09:26:02",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [
@@ -1655,7 +1661,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:16",
+      "last_snap_ts": "2026-12-30T09:26:02",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1699,7 +1705,7 @@
           "departed_at": "2026-12-29T17:43:38"
         }
       ],
-      "last_snap_ts": "2026-12-30T09:18:16",
+      "last_snap_ts": "2026-12-30T09:26:02",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1749,7 +1755,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:16",
+      "last_snap_ts": "2026-12-30T09:26:03",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1778,7 +1784,7 @@
       "min_dupr": null,
       "gate_type": null,
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:17",
+      "last_snap_ts": "2026-12-30T09:26:03",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -1817,7 +1823,7 @@
       "min_dupr": "4.20",
       "gate_type": "Doubles",
       "departed": [],
-      "last_snap_ts": "2026-12-30T09:18:10",
+      "last_snap_ts": "2026-12-30T09:25:55",
       "thieves": [],
       "big_dogs": [],
       "cloaked_members": [],
@@ -94252,11 +94258,6 @@
       "gate_type": null,
       "departed": [
         {
-          "name": "Ed Kurtz",
-          "uid": "todJzmfCucYrvmiqt2cLhxTtSul1",
-          "departed_at": "2026-12-29T20:01:35"
-        },
-        {
           "name": "Suhail Arora",
           "uid": "V29a0bJHSWX0js2OPVAqC693j3j2",
           "departed_at": "2026-12-29T20:01:35"
@@ -94264,6 +94265,11 @@
         {
           "name": "Bobby Long",
           "uid": "aIB2LocXNibDYVMG6zMAUXfAlbM2",
+          "departed_at": "2026-12-29T20:01:35"
+        },
+        {
+          "name": "Ed Kurtz",
+          "uid": "todJzmfCucYrvmiqt2cLhxTtSul1",
           "departed_at": "2026-12-29T20:01:35"
         }
       ],
@@ -94773,61 +94779,6 @@
       },
       {
         "rank": 2,
-        "median": "4.115",
-        "tier": "ADVANCED",
-        "lo": "3.720",
-        "hi": "4.702",
-        "avg": "4.143",
-        "rated": 8,
-        "field": 11,
-        "date": "WED DEC 30  10:00 AM",
-        "title": "DUPR 4.0 Open Play",
-        "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971",
-        "players": [
-          {
-            "n": "Rodney Giese",
-            "r": "4.702",
-            "c": false
-          },
-          {
-            "n": "Mike Barr",
-            "r": "4.37",
-            "c": false
-          },
-          {
-            "n": "Barbara Dauberman",
-            "r": "4.197",
-            "c": false
-          },
-          {
-            "n": "Wendy Polka",
-            "r": "4.13",
-            "c": false
-          },
-          {
-            "n": "David M.",
-            "r": "4.1",
-            "c": false
-          },
-          {
-            "n": "Erin Conjerti",
-            "r": "4.01",
-            "c": false
-          },
-          {
-            "n": "Chris Whitney",
-            "r": "3.92",
-            "c": false
-          },
-          {
-            "n": "Kevin Adler",
-            "r": "3.72",
-            "c": false
-          }
-        ]
-      },
-      {
-        "rank": 3,
         "median": "4.105",
         "tier": "ADVANCED",
         "lo": "3.660",
@@ -94877,6 +94828,56 @@
           {
             "n": "vish u.",
             "r": "3.66",
+            "c": false
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "median": "4.100",
+        "tier": "ADVANCED",
+        "lo": "3.720",
+        "hi": "4.702",
+        "avg": "4.111",
+        "rated": 7,
+        "field": 10,
+        "date": "WED DEC 30  10:00 AM",
+        "title": "DUPR 4.0 Open Play",
+        "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971",
+        "players": [
+          {
+            "n": "Rodney Giese",
+            "r": "4.702",
+            "c": false
+          },
+          {
+            "n": "Barbara Dauberman",
+            "r": "4.197",
+            "c": false
+          },
+          {
+            "n": "Wendy Polka",
+            "r": "4.13",
+            "c": false
+          },
+          {
+            "n": "David M.",
+            "r": "4.1",
+            "c": false
+          },
+          {
+            "n": "Erin Conjerti",
+            "r": "4.01",
+            "c": false
+          },
+          {
+            "n": "Chris Whitney",
+            "r": "3.92",
+            "c": false
+          },
+          {
+            "n": "Kevin Adler",
+            "r": "3.72",
             "c": false
           }
         ]
@@ -95401,6 +95402,42 @@
     }
   ],
   "activity": [
+    {
+      "ts": "2026-12-30T09:25:56",
+      "type": "full",
+      "name": "42/42",
+      "title": "4.0 Open Play",
+      "start": "WED DEC 30  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225"
+    },
+    {
+      "ts": "2026-12-30T09:25:56",
+      "type": "join",
+      "name": "Janet Green",
+      "title": "4.0 Open Play",
+      "start": "WED DEC 30  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
+      "uid": "njVUlOo2U7ZHQqtU9DITVgL1JNC2",
+      "rating": "4.05"
+    },
+    {
+      "ts": "2026-12-30T09:25:55",
+      "type": "freed",
+      "name": "11/12",
+      "title": "DUPR 4.0 Open Play",
+      "start": "WED DEC 30  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971"
+    },
+    {
+      "ts": "2026-12-30T09:25:55",
+      "type": "cancel",
+      "name": "Mike Barr",
+      "title": "DUPR 4.0 Open Play",
+      "start": "WED DEC 30  10:00 AM",
+      "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971",
+      "uid": "PbXyNNbG9AMUUWwTS6JuSPbubq13",
+      "rating": "4.37"
+    },
     {
       "ts": "2026-12-30T09:18:10",
       "type": "join",
@@ -115162,20 +115199,20 @@
       "uid": "Wh5AcpWb0rWufsOqHFPKfa5ovvz1"
     },
     {
-      "name": "Chris Whitney",
-      "uid": "0Kf1JsPyAegMGzzjGRpWOFRzeNO2",
-      "session_title": "DUPR 4.0 Open Play",
-      "session_url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971",
+      "name": "Elton Wade",
+      "uid": "Wh5AcpWb0rWufsOqHFPKfa5ovvz1",
+      "session_title": "4.0 Open Play",
+      "session_url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
       "session_start": "WED DEC 30  10:00 AM",
       "last_seen_full_ts": "2026-12-30T10:00:00",
       "first_absent_ts": "",
       "reason": "double-booked"
     },
     {
-      "name": "Elton Wade",
-      "uid": "Wh5AcpWb0rWufsOqHFPKfa5ovvz1",
-      "session_title": "DUPR 4.0 Open Play",
-      "session_url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971",
+      "name": "Chris Whitney",
+      "uid": "0Kf1JsPyAegMGzzjGRpWOFRzeNO2",
+      "session_title": "4.0 Open Play",
+      "session_url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
       "session_start": "WED DEC 30  10:00 AM",
       "last_seen_full_ts": "2026-12-30T10:00:00",
       "first_absent_ts": "",
@@ -115450,6 +115487,12 @@
       "cancels": 15
     },
     {
+      "name": "Mike Barr",
+      "uid": "PbXyNNbG9AMUUWwTS6JuSPbubq13",
+      "joins": 10,
+      "cancels": 14
+    },
+    {
       "name": "Konrad Spicer",
       "uid": "JYC5rCI7FEWuA8aEFSXCe8nEPa13",
       "joins": 2,
@@ -115459,12 +115502,6 @@
       "name": "Mark Kibler",
       "uid": "yyNIkdOdTZPVbHk6B43KrnTfb1w1",
       "joins": 11,
-      "cancels": 13
-    },
-    {
-      "name": "Mike Barr",
-      "uid": "PbXyNNbG9AMUUWwTS6JuSPbubq13",
-      "joins": 10,
       "cancels": 13
     },
     {
@@ -116014,14 +116051,14 @@
       "cancels": 2
     },
     {
-      "name": "Jimmy Lorimer",
-      "uid": "um6GlR7D2Gcu7AkRM7notOuvWTy1",
+      "name": "Kevin Ta",
+      "uid": "q3EOCUjxWbPPublWjwH4Plgwx3g2",
       "joins": 11,
       "cancels": 2
     },
     {
-      "name": "Kevin Ta",
-      "uid": "q3EOCUjxWbPPublWjwH4Plgwx3g2",
+      "name": "Jimmy Lorimer",
+      "uid": "um6GlR7D2Gcu7AkRM7notOuvWTy1",
       "joins": 11,
       "cancels": 2
     },
@@ -116482,6 +116519,12 @@
       "cancels": 0
     },
     {
+      "name": "Janet Green",
+      "uid": "njVUlOo2U7ZHQqtU9DITVgL1JNC2",
+      "joins": 10,
+      "cancels": 0
+    },
+    {
       "name": "Raouf Gharbo",
       "uid": "24mQ1W4jmwVKKgUegTtdBEDC04Y2",
       "joins": 9,
@@ -116518,12 +116561,6 @@
       "cancels": 0
     },
     {
-      "name": "Janet Green",
-      "uid": "njVUlOo2U7ZHQqtU9DITVgL1JNC2",
-      "joins": 9,
-      "cancels": 0
-    },
-    {
       "name": "Joe Conte",
       "uid": "MjV67D78V2YdEmb5wSsGriU1PCp2",
       "joins": 8,
@@ -116542,14 +116579,14 @@
       "cancels": 0
     },
     {
-      "name": "Matt Mattingly",
-      "uid": "xzFfENHiCQcrz20ULkhx8fz5nYO2",
+      "name": "Charlie Kim",
+      "uid": "3xjRno9KyEVIACTwNjlq6I1iGir2",
       "joins": 7,
       "cancels": 0
     },
     {
-      "name": "Charlie Kim",
-      "uid": "3xjRno9KyEVIACTwNjlq6I1iGir2",
+      "name": "Matt Mattingly",
+      "uid": "xzFfENHiCQcrz20ULkhx8fz5nYO2",
       "joins": 7,
       "cancels": 0
     },
@@ -116758,14 +116795,14 @@
       "cancels": 0
     },
     {
-      "name": "Jovin Mujar",
-      "uid": "UDdBHjZcqcXOwxcdhJh1La8gzTn1",
+      "name": "Maddie Ndaw",
+      "uid": "h6O1eQju3La3CZqyjWYCiKCz2f02",
       "joins": 5,
       "cancels": 0
     },
     {
-      "name": "Maddie Ndaw",
-      "uid": "h6O1eQju3La3CZqyjWYCiKCz2f02",
+      "name": "Jovin Mujar",
+      "uid": "UDdBHjZcqcXOwxcdhJh1La8gzTn1",
       "joins": 5,
       "cancels": 0
     },
@@ -116824,14 +116861,14 @@
       "cancels": 0
     },
     {
-      "name": "Thuan Trinh",
-      "uid": "jcdAdbHYRzSVmmsEDGzEkdsY0Ey1",
+      "name": "Li Seang",
+      "uid": "v78ShQ9ryKSGw6nz2zeN5fE1GUE3",
       "joins": 4,
       "cancels": 0
     },
     {
-      "name": "Li Seang",
-      "uid": "v78ShQ9ryKSGw6nz2zeN5fE1GUE3",
+      "name": "Thuan Trinh",
+      "uid": "jcdAdbHYRzSVmmsEDGzEkdsY0Ey1",
       "joins": 4,
       "cancels": 0
     },
@@ -116866,6 +116903,12 @@
       "cancels": 0
     },
     {
+      "name": "Savannah Sexton",
+      "uid": "CjYtZ6cG4fVqZnoEtCmLmxXNNqF2",
+      "joins": 4,
+      "cancels": 0
+    },
+    {
       "name": "Aldrin Santaniello",
       "uid": "F45vC2mN8kYaKRcigr0A71IzScS2",
       "joins": 4,
@@ -116874,12 +116917,6 @@
     {
       "name": "Hope Bocchi",
       "uid": "dFE2wBntaQgywGvGZ4ajSQ5whFo1",
-      "joins": 4,
-      "cancels": 0
-    },
-    {
-      "name": "Savannah Sexton",
-      "uid": "CjYtZ6cG4fVqZnoEtCmLmxXNNqF2",
       "joins": 4,
       "cancels": 0
     },
@@ -117235,8 +117272,8 @@
         "cancels": 3
       },
       {
-        "name": "Barbara Dauberman",
-        "uid": "SPm7qtngHOUR0YinExG46b7qA2L2",
+        "name": "mike azzarello",
+        "uid": "uAZSqalSD8bzMO3ByZKlmo0t1xx1",
         "joins": 2,
         "cancels": 0
       },
@@ -117247,8 +117284,8 @@
         "cancels": 0
       },
       {
-        "name": "mike azzarello",
-        "uid": "uAZSqalSD8bzMO3ByZKlmo0t1xx1",
+        "name": "Barbara Dauberman",
+        "uid": "SPm7qtngHOUR0YinExG46b7qA2L2",
         "joins": 2,
         "cancels": 0
       },
@@ -117259,20 +117296,8 @@
         "cancels": 0
       },
       {
-        "name": "Gene Vela",
-        "uid": "QsZT2jy8fSfbFvOP8g4W9QeokE23",
-        "joins": 2,
-        "cancels": 0
-      },
-      {
         "name": "Kelli Downs",
         "uid": "uGrl5TqK6mRwv11Qkg7LuX74Ekv1",
-        "joins": 2,
-        "cancels": 0
-      },
-      {
-        "name": "Brooke Hopkins",
-        "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
         "joins": 2,
         "cancels": 0
       },
@@ -117285,6 +117310,18 @@
       {
         "name": "Marta Locklear",
         "uid": "s0E0N1BRJ5VFVRTPAzJysjaJdF23",
+        "joins": 2,
+        "cancels": 0
+      },
+      {
+        "name": "Brooke Hopkins",
+        "uid": "gC81u0FQaYgkObdzXAbrrDPKXVn2",
+        "joins": 2,
+        "cancels": 0
+      },
+      {
+        "name": "Gene Vela",
+        "uid": "QsZT2jy8fSfbFvOP8g4W9QeokE23",
         "joins": 2,
         "cancels": 0
       },
@@ -117471,14 +117508,14 @@
         "cancels": 0
       },
       {
-        "name": "David Magner",
-        "uid": "cpTU9d5bC5eC68hVqL84QIOXfSf2",
+        "name": "Rodney Giese",
+        "uid": "PRkcw0Rz5jgFRiDF94JadDLeezo1",
         "joins": 2,
         "cancels": 0
       },
       {
-        "name": "Rodney Giese",
-        "uid": "PRkcw0Rz5jgFRiDF94JadDLeezo1",
+        "name": "David Magner",
+        "uid": "cpTU9d5bC5eC68hVqL84QIOXfSf2",
         "joins": 2,
         "cancels": 0
       },
@@ -122639,9 +122676,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
           "status": "upcoming",
           "capacity": 42,
-          "count": 41,
-          "is_full": false,
-          "spots_left": 1
+          "count": 42,
+          "is_full": true,
+          "spots_left": 0
         },
         {
           "cloaked": false,
@@ -122972,9 +123009,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
           "status": "upcoming",
           "capacity": 42,
-          "count": 41,
-          "is_full": false,
-          "spots_left": 1
+          "count": 42,
+          "is_full": true,
+          "spots_left": 0
         },
         {
           "cloaked": false,
@@ -123287,9 +123324,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
           "status": "upcoming",
           "capacity": 42,
-          "count": 41,
-          "is_full": false,
-          "spots_left": 1
+          "count": 42,
+          "is_full": true,
+          "spots_left": 0
         },
         {
           "cloaked": false,
@@ -124117,9 +124154,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
           "status": "upcoming",
           "capacity": 42,
-          "count": 41,
-          "is_full": false,
-          "spots_left": 1
+          "count": 42,
+          "is_full": true,
+          "spots_left": 0
         },
         {
           "cloaked": false,
@@ -124414,9 +124451,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
           "status": "upcoming",
           "capacity": 42,
-          "count": 41,
-          "is_full": false,
-          "spots_left": 1
+          "count": 42,
+          "is_full": true,
+          "spots_left": 0
         },
         {
           "cloaked": false,
@@ -124717,9 +124754,9 @@
           "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971",
           "status": "upcoming",
           "capacity": 12,
-          "count": 12,
-          "is_full": true,
-          "spots_left": 0
+          "count": 11,
+          "is_full": false,
+          "spots_left": 1
         },
         {
           "cloaked": false,
@@ -140133,10 +140170,10 @@
         }
       ],
       "count": 5,
-      "registered": 41,
+      "registered": 42,
       "capacity": 42,
-      "spots_left": 1,
-      "is_full": false,
+      "spots_left": 0,
+      "is_full": true,
       "registrants": [
         "Phyllis B.",
         "Mike L.",
@@ -140178,6 +140215,7 @@
         "Larry M.",
         "Monty S.",
         "Roy A.",
+        "Janet G.",
         "+1 player"
       ],
       "registrant_ids": [
@@ -140220,7 +140258,8 @@
         "aLKFThq0RwdSNQ0V517oxZZBZZN2",
         null,
         "Yyu2izSiMKeU7J99YCsIM9Jux0x1",
-        "4WpOhh7GewZboSxG4uDP3yqDNJo2"
+        "4WpOhh7GewZboSxG4uDP3yqDNJo2",
+        "njVUlOo2U7ZHQqtU9DITVgL1JNC2"
       ],
       "ratings_by_uid": {
         "GXz1kCvZ0Yb8BLMfCAJ3uKIs4CG3": "4.06",
@@ -140245,7 +140284,8 @@
         "1u8GTmsoqZZ4GREpOD6pAhrT2hF3": "3.16",
         "7OfSK8LyRyciEBt19YcarPw5lgy1": "4.32",
         "Yyu2izSiMKeU7J99YCsIM9Jux0x1": "3.96",
-        "4WpOhh7GewZboSxG4uDP3yqDNJo2": "4.01"
+        "4WpOhh7GewZboSxG4uDP3yqDNJo2": "4.01",
+        "njVUlOo2U7ZHQqtU9DITVgL1JNC2": "4.05"
       },
       "cloaked_members": [
         {
@@ -140258,13 +140298,13 @@
       ],
       "departed": [
         {
-          "name": "Konrad Spicer",
-          "uid": "JYC5rCI7FEWuA8aEFSXCe8nEPa13",
+          "name": "Don Barnett",
+          "uid": "yJiUKytjwKeXZ4FV6otMgI5puE42",
           "departed_at": "2026-12-30T09:00:05"
         },
         {
-          "name": "Don Barnett",
-          "uid": "yJiUKytjwKeXZ4FV6otMgI5puE42",
+          "name": "Konrad Spicer",
+          "uid": "JYC5rCI7FEWuA8aEFSXCe8nEPa13",
           "departed_at": "2026-12-30T09:00:05"
         },
         {
@@ -140299,12 +140339,12 @@
         }
       ],
       "skill": {
-        "med": "3.975",
-        "med_val": 3.975,
+        "med": "3.990",
+        "med_val": 3.99,
         "lo": "3.110",
         "hi": "4.590",
-        "rated": 26,
-        "total": 40,
+        "rated": 27,
+        "total": 41,
         "tier": "SKILLED"
       }
     },
@@ -172818,7 +172858,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a28ec3-0917-7bb4-bb11-135423d7e971",
       "status": "upcoming",
       "cloaked_count": 2,
-      "total_count": 12,
+      "total_count": 11,
       "capacity": 12,
       "members": [
         {
@@ -172918,7 +172958,7 @@
       "url": "https://ppbrva.podplay.app/community/events/01a28ec4-8837-7bb4-bb15-9344b9d2b225",
       "status": "upcoming",
       "cloaked_count": 1,
-      "total_count": 41,
+      "total_count": 42,
       "capacity": 42,
       "members": [
         {
