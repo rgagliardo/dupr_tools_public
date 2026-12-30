@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2026-12-29T19:50:55",
+ "updated": "2026-12-29T20:25:48",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 9p today",
- "wet_note": "court wet? \u2014 0.2mm, drying ~9p",
+ "wet_note": "court wet? \u2014 0.4mm, drying ~9p",
  "reason": "rain \u2014 clean window Fri 3p",
  "ranked": [
   {
@@ -75,36 +75,31 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 48,
+   "temp": 43,
    "dew": 39,
-   "wind": 2
+   "wind": 3
   },
   "court": {
-   "wet_mm": 0.2,
+   "wet_mm": 0.4,
    "obs_18h_mm": 0.4,
-   "radar_24h_mm": 2.1
+   "radar_24h_mm": 2.5
   },
   "days": [
    {
     "date": "2026-12-29",
     "label": "Today",
     "sub": "12/29",
-    "grade": "F",
+    "grade": "D",
     "bc": "rain",
-    "score": 0.2,
+    "score": 0.3,
     "best": "",
-    "why": "raining now 7p \u00b7 rain 8p \u00b7 rain 9p \u00b7 NWS: rain 7p, 9p",
+    "why": "raining now 8p \u00b7 rain 9p \u00b7 NWS: rain 9p",
     "wet_mm": 0.4,
     "cells": {
-     "19": {
-      "t": 48,
-      "v": 0,
-      "c": "rnow"
-     },
      "20": {
       "t": 43,
       "v": 0,
-      "c": "rain"
+      "c": "rnow"
      },
      "21": {
       "t": 46,
@@ -288,9 +283,9 @@
     "sub": "1/2",
     "grade": "C",
     "bc": "cold",
-    "score": 0.671,
-    "best": "1p-4p",
-    "why": "cold 8a \u00b7 chilly 9a-12p, 5p-6p \u00b7 rain 7p \u00b7 NWS: cold 9a, 8p-9p",
+    "score": 0.643,
+    "best": "1p-6p",
+    "why": "cold 8a, 8p-9p \u00b7 chilly 9a-12p \u00b7 rain 7p \u00b7 NWS: cold 9a",
     "wet_mm": 0.2,
     "cells": {
      "8": {
@@ -339,14 +334,14 @@
       "c": ""
      },
      "17": {
-      "t": 47,
-      "v": 1,
-      "c": "chl"
+      "t": 51,
+      "v": 2,
+      "c": ""
      },
      "18": {
-      "t": 44,
-      "v": 1,
-      "c": "chl"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "19": {
       "t": 41,
@@ -354,14 +349,14 @@
       "c": "rain"
      },
      "20": {
-      "t": 45,
-      "v": 1,
-      "c": "dry"
+      "t": 39,
+      "v": 0,
+      "c": "cold"
      },
      "21": {
-      "t": 44,
-      "v": 1,
-      "c": "chl"
+      "t": 37,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -465,8 +460,8 @@
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "F",
+    "bc": "gst"
    },
    {
     "date": "2027-01-07",
@@ -489,20 +484,20 @@
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "D",
-    "bc": "gst"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-11",
     "d": "Mo",
     "g": "C",
-    "bc": "gst"
+    "bc": ""
    },
    {
     "date": "2027-01-12",
     "d": "Tu",
-    "g": "D",
-    "bc": "gst"
+    "g": "A",
+    "bc": ""
    },
    {
     "date": "2027-01-13",
