@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-30T01:11:59",
+ "updated": "2026-12-30T03:27:19",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 3p today",
- "wet_note": "court wet? \u2014 1.0mm, drying ~4a",
+ "wet_note": "court wet? \u2014 0.4mm, drying ~4a",
  "reason": "chilly \u2014 clean window Fri 3p",
  "ranked": [
   {
@@ -52,7 +52,7 @@
    "bc": "cold"
   },
   {
-   "day": "Thu",
+   "day": "Today",
    "grade": "C",
    "bc": ""
   },
@@ -75,12 +75,12 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 40,
-   "dew": 36,
+   "temp": 38,
+   "dew": 35,
    "wind": 6
   },
   "court": {
-   "wet_mm": 1.0,
+   "wet_mm": 0.4,
    "obs_18h_mm": 1.9,
    "radar_24h_mm": 3.2
   },
@@ -89,11 +89,11 @@
     "date": "2026-12-30",
     "label": "Today",
     "sub": "12/30",
-    "grade": "D",
-    "bc": "cold",
-    "score": 0.343,
+    "grade": "C",
+    "bc": "",
+    "score": 0.6,
     "best": "",
-    "why": "cold 7p-9p \u00b7 chilly 3p-6p",
+    "why": "chilly 3p-9p \u00b7 NWS: cold 7p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -117,55 +117,7 @@
       "c": "chl"
      },
      "19": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
-     },
-     "20": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
-     },
-     "21": {
-      "t": 36,
-      "v": 0,
-      "c": "cold"
-     }
-    }
-   },
-   {
-    "date": "2026-12-31",
-    "label": "Thu",
-    "sub": "12/31",
-    "grade": "C",
-    "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "chilly 3p-9p \u00b7 NWS: cold 7p-9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "15": {
-      "t": 48,
-      "v": 1,
-      "c": "chl"
-     },
-     "16": {
-      "t": 46,
-      "v": 1,
-      "c": "chl"
-     },
-     "17": {
-      "t": 44,
-      "v": 1,
-      "c": "chl"
-     },
-     "18": {
-      "t": 41,
-      "v": 1,
-      "c": "chl"
-     },
-     "19": {
-      "t": 41,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -182,6 +134,54 @@
     }
    },
    {
+    "date": "2026-12-31",
+    "label": "Thu",
+    "sub": "12/31",
+    "grade": "D",
+    "bc": "cold",
+    "score": 0.257,
+    "best": "",
+    "why": "cold 6p-9p \u00b7 chilly 3p-5p",
+    "wet_mm": 0.0,
+    "cells": {
+     "15": {
+      "t": 48,
+      "v": 1,
+      "c": "chl"
+     },
+     "16": {
+      "t": 45,
+      "v": 1,
+      "c": "chl"
+     },
+     "17": {
+      "t": 42,
+      "v": 1,
+      "c": "chl"
+     },
+     "18": {
+      "t": 38,
+      "v": 0,
+      "c": "cold"
+     },
+     "19": {
+      "t": 36,
+      "v": 0,
+      "c": "cold"
+     },
+     "20": {
+      "t": 34,
+      "v": 0,
+      "c": "cold"
+     },
+     "21": {
+      "t": 33,
+      "v": 0,
+      "c": "cold"
+     }
+    }
+   },
+   {
     "date": "2027-01-01",
     "label": "Fri",
     "sub": "1/1",
@@ -189,7 +189,7 @@
     "bc": "cold",
     "score": 0.567,
     "best": "3p-4p",
-    "why": "cold 8a-9a \u00b7 chilly 10a-12p, 5p-9p \u00b7 NWS: cold 10a, 8p-9p",
+    "why": "cold 8a-9a \u00b7 chilly 10a-12p, 5p-9p \u00b7 NWS: cold 10a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -208,7 +208,7 @@
       "c": "chl"
      },
      "11": {
-      "t": 43,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -238,17 +238,17 @@
       "c": "chl"
      },
      "19": {
-      "t": 40,
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
      "20": {
-      "t": 44,
+      "t": 41,
       "v": 1,
       "c": "chl"
      },
      "21": {
-      "t": 43,
+      "t": 40,
       "v": 1,
       "c": "chl"
      }
