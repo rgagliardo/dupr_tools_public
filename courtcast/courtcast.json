@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Pouncey Tract Park",
- "updated": "2026-12-29T20:25:48",
+ "updated": "2026-12-29T20:45:37",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 9p today",
- "wet_note": "court wet? \u2014 0.1mm, drying ~10p",
- "reason": "rain \u2014 clean window Fri 3p",
+ "headline": "Next OK window: Wed 3p",
+ "wet_note": "court wet? \u2014 0.1mm, drying ~11p",
+ "reason": "chilly \u2014 clean window Fri 3p \u00b7 today: raining now, then rain",
  "ranked": [
   {
    "day": "Sat",
@@ -75,35 +75,35 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 42,
-   "dew": 40,
-   "wind": 3
+   "temp": 46,
+   "dew": 41,
+   "wind": 6
   },
   "court": {
    "wet_mm": 0.1,
-   "obs_18h_mm": 0.2,
-   "radar_24h_mm": 2.7
+   "obs_18h_mm": 0.4,
+   "radar_24h_mm": 4.3
   },
   "days": [
    {
     "date": "2026-12-29",
     "label": "Today",
     "sub": "12/29",
-    "grade": "D",
+    "grade": "F",
     "bc": "rain",
-    "score": 0.3,
+    "score": 0.0,
     "best": "",
-    "why": "raining now 8p \u00b7 rain 9p \u00b7 NWS: rain 9p",
-    "wet_mm": 0.1,
+    "why": "raining now 8p \u00b7 rain 9p \u00b7 NWS: rain 8p",
+    "wet_mm": 0.8,
     "cells": {
      "20": {
-      "t": 42,
+      "t": 46,
       "v": 0,
       "c": "rnow"
      },
      "21": {
-      "t": 44,
-      "v": 1,
+      "t": 42,
+      "v": 0,
       "c": "rain"
      }
     }
