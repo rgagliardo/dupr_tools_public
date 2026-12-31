@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2026-12-30T20:25:38",
+ "updated": "2026-12-30T22:31:03",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -44,7 +44,7 @@
  "kicker": "HOLD UP",
  "headline": "Next OK window: Thu 3p",
  "wet_note": null,
- "reason": "chilly \u2014 clean window Fri 3p \u00b7 today: cold",
+ "reason": "chilly \u2014 clean window Fri 3p",
  "ranked": [
   {
    "day": "Sat",
@@ -75,39 +75,16 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 39,
-   "dew": 29,
-   "wind": 2
+   "temp": 35,
+   "dew": 28,
+   "wind": 3
   },
   "court": {
    "wet_mm": 0.0,
    "obs_18h_mm": 0,
-   "radar_24h_mm": 1.6
+   "radar_24h_mm": 0.5
   },
   "days": [
-   {
-    "date": "2026-12-30",
-    "label": "Today",
-    "sub": "12/30",
-    "grade": "F",
-    "bc": "cold",
-    "score": 0.0,
-    "best": "",
-    "why": "cold 8p-9p",
-    "wet_mm": 0.0,
-    "cells": {
-     "20": {
-      "t": 39,
-      "v": 0,
-      "c": "cold"
-     },
-     "21": {
-      "t": 37,
-      "v": 0,
-      "c": "cold"
-     }
-    }
-   },
    {
     "date": "2026-12-31",
     "label": "Thu",
@@ -178,7 +155,7 @@
       "c": "cold"
      },
      "10": {
-      "t": 41,
+      "t": 40,
       "v": 1,
       "c": "chl"
      },
@@ -479,8 +456,8 @@
    {
     "date": "2027-01-06",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "D",
+    "bc": "rain"
    },
    {
     "date": "2027-01-07",
