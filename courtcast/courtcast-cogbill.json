@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2026-12-31T18:10:22",
+ "updated": "2026-12-31T18:40:38",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -53,7 +53,7 @@
   },
   {
    "day": "Sat",
-   "grade": "D",
+   "grade": "C",
    "bc": "cold"
   },
   {
@@ -195,11 +195,11 @@
     "date": "2027-01-02",
     "label": "Sat",
     "sub": "1/2",
-    "grade": "D",
+    "grade": "C",
     "bc": "cold",
-    "score": 0.471,
+    "score": 0.514,
     "best": "",
-    "why": "cold 8a, 7p-8p \u00b7 chilly 9a-12p, 6p \u00b7 wind (13 mph) 1p-5p \u00b7 NWS: cold 9p",
+    "why": "cold 8a, 9p \u00b7 chilly 9a-12p, 6p-8p \u00b7 wind (13 mph) 1p-5p \u00b7 NWS: cold 7p-8p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -258,19 +258,19 @@
       "c": "chl"
      },
      "19": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
-     },
-     "20": {
-      "t": 37,
-      "v": 0,
-      "c": "cold"
-     },
-     "21": {
       "t": 40,
       "v": 1,
       "c": "chl"
+     },
+     "20": {
+      "t": 40,
+      "v": 1,
+      "c": "chl"
+     },
+     "21": {
+      "t": 36,
+      "v": 0,
+      "c": "cold"
      }
     }
    },
@@ -489,20 +489,20 @@
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "C",
-    "bc": ""
+    "g": "F",
+    "bc": "rain"
    },
    {
     "date": "2027-01-08",
     "d": "Fr",
-    "g": "A",
-    "bc": ""
+    "g": "D",
+    "bc": "rain"
    },
    {
     "date": "2027-01-09",
     "d": "Sa",
-    "g": "F",
-    "bc": "rain"
+    "g": "B",
+    "bc": ""
    },
    {
     "date": "2027-01-10",
@@ -513,8 +513,8 @@
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "F",
-    "bc": "rain"
+    "g": "D",
+    "bc": "gst"
    },
    {
     "date": "2027-01-12",
@@ -525,8 +525,8 @@
    {
     "date": "2027-01-13",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "F",
+    "bc": "rain"
    },
    {
     "date": "2027-01-14",
