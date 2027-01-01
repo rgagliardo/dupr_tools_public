@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2027-01-01T08:49:42",
+ "updated": "2027-01-01T09:04:49",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -62,12 +62,12 @@
    "bc": "cold"
   },
   {
-   "day": "Mon",
+   "day": "Today",
    "grade": "D",
    "bc": "cold"
   },
   {
-   "day": "Today",
+   "day": "Mon",
    "grade": "D",
    "bc": "cold"
   }
@@ -75,9 +75,9 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 28,
-   "dew": 23,
-   "wind": 1
+   "temp": 34,
+   "dew": 24,
+   "wind": 0
   },
   "court": {
    "wet_mm": 0.0,
@@ -91,16 +91,11 @@
     "sub": "1/1",
     "grade": "D",
     "bc": "cold",
-    "score": 0.333,
+    "score": 0.364,
     "best": "3p",
-    "why": "cold 8a-10a, 7p-9p \u00b7 chilly 11a-12p, 4p-6p",
+    "why": "cold 9a-10a, 7p-9p \u00b7 chilly 11a-12p, 4p-6p",
     "wet_mm": 0.0,
     "cells": {
-     "8": {
-      "t": 28,
-      "v": 0,
-      "c": "cold"
-     },
      "9": {
       "t": 34,
       "v": 0,
