@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2027-01-01T15:06:00",
+ "updated": "2027-01-01T17:03:24",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": true,
- "kicker": "PLAY NOW",
- "headline": "until 4p",
+ "playable_now": false,
+ "kicker": "OK NOW",
+ "headline": "not clean \u2014 until 9p (chilly)",
  "wet_note": null,
- "reason": "then chilly",
+ "reason": "clean window Tue 3p",
  "ranked": [
   {
    "day": "Tue",
@@ -58,7 +58,7 @@
   },
   {
    "day": "Today",
-   "grade": "C",
+   "grade": "D",
    "bc": "cold"
   },
   {
@@ -75,8 +75,8 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 50,
-   "dew": 28,
+   "temp": 47,
+   "dew": 29,
    "wind": 3
   },
   "court": {
@@ -89,23 +89,13 @@
     "date": "2027-01-01",
     "label": "Today",
     "sub": "1/1",
-    "grade": "C",
+    "grade": "D",
     "bc": "cold",
-    "score": 0.571,
-    "best": "3p",
-    "why": "cold 9p \u00b7 chilly 4p-8p",
+    "score": 0.48,
+    "best": "",
+    "why": "cold 9p \u00b7 chilly 5p-8p",
     "wet_mm": 0.0,
     "cells": {
-     "15": {
-      "t": 50,
-      "v": 2,
-      "c": ""
-     },
-     "16": {
-      "t": 49,
-      "v": 1,
-      "c": "chl"
-     },
      "17": {
       "t": 47,
       "v": 1,
@@ -497,7 +487,7 @@
    {
     "date": "2027-01-11",
     "d": "Mo",
-    "g": "C",
+    "g": "D",
     "bc": "rain"
    },
    {
