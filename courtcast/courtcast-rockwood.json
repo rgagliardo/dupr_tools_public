@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2027-01-01T14:04:33",
+ "updated": "2027-01-01T15:05:57",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -40,11 +40,11 @@
    "D": 0.25
   }
  },
- "playable_now": false,
- "kicker": "HOLD UP",
- "headline": "Next window: 3p today",
+ "playable_now": true,
+ "kicker": "PLAY NOW",
+ "headline": "until 4p",
  "wet_note": null,
- "reason": "today grades C, best 3p",
+ "reason": "then chilly",
  "ranked": [
   {
    "day": "Tue",
@@ -76,8 +76,8 @@
   "source": "best",
   "now": {
    "temp": 50,
-   "dew": 27,
-   "wind": 5
+   "dew": 28,
+   "wind": 3
   },
   "court": {
    "wet_mm": 0.0,
@@ -141,8 +141,8 @@
     "bc": "cold",
     "score": 0.429,
     "best": "",
-    "why": "cold 8a, 7p-9p \u00b7 wind (15 mph) 10a-4p \u00b7 chilly 5p-6p",
-    "wet_mm": 0.1,
+    "why": "cold 8a, 7p-9p \u00b7 wind (15 mph) 10a-4p \u00b7 chilly 9a, 5p-6p",
+    "wet_mm": 0.0,
     "cells": {
      "8": {
       "t": 38,
@@ -152,7 +152,7 @@
      "9": {
       "t": 40,
       "v": 1,
-      "c": "dry"
+      "c": "chl"
      },
      "10": {
       "t": 42,
