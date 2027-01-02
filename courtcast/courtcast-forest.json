@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2027-01-02T06:27:47",
+ "updated": "2027-01-02T06:42:54",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -82,7 +82,7 @@
   "court": {
    "wet_mm": 0.6,
    "obs_18h_mm": 0.4,
-   "radar_24h_mm": 1.5
+   "radar_24h_mm": 1.8
   },
   "days": [
    {
@@ -426,15 +426,15 @@
     "sub": "1/7",
     "grade": "F",
     "bc": "rain",
-    "score": 0.0,
+    "score": 0.086,
     "best": "",
-    "why": "wet court? 3p-9p",
+    "why": "wet court? 4p-9p \u00b7 rain 3p",
     "wet_mm": 1.3,
     "cells": {
      "15": {
       "t": 58,
-      "v": 0,
-      "c": "wet"
+      "v": 1,
+      "c": "rain"
      },
      "16": {
       "t": 57,
@@ -479,13 +479,13 @@
    {
     "date": "2027-01-09",
     "d": "Sa",
-    "g": "A",
+    "g": "B",
     "bc": ""
    },
    {
     "date": "2027-01-10",
     "d": "Su",
-    "g": "D",
+    "g": "C",
     "bc": "gst"
    },
    {
@@ -497,26 +497,26 @@
    {
     "date": "2027-01-12",
     "d": "Tu",
-    "g": "C",
-    "bc": ""
+    "g": "F",
+    "bc": "gst"
    },
    {
     "date": "2027-01-13",
     "d": "We",
-    "g": "C",
-    "bc": ""
+    "g": "F",
+    "bc": "cold"
    },
    {
     "date": "2027-01-14",
     "d": "Th",
-    "g": "B",
-    "bc": ""
+    "g": "D",
+    "bc": "gst"
    },
    {
     "date": "2027-01-15",
     "d": "Fr",
-    "g": "B",
-    "bc": ""
+    "g": "C",
+    "bc": "cold"
    },
    {
     "date": "2027-01-16",
@@ -527,7 +527,7 @@
    {
     "date": "2027-01-17",
     "d": "Su",
-    "g": "B",
+    "g": "C",
     "bc": ""
    }
   ]
