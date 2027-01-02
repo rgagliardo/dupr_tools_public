@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Broad Rock Sports Complex",
- "updated": "2027-01-01T21:37:30",
+ "updated": "2027-01-01T21:52:38",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -47,22 +47,22 @@
  "reason": "rain \u2014 clean window Tue 3p \u00b7 today: cold",
  "ranked": [
   {
+   "day": "Wed",
+   "grade": "B",
+   "bc": ""
+  },
+  {
    "day": "Tue",
    "grade": "C",
    "bc": ""
   },
   {
-   "day": "Wed",
-   "grade": "C",
-   "bc": ""
-  },
-  {
-   "day": "Mon",
+   "day": "Sat",
    "grade": "D",
    "bc": "cold"
   },
   {
-   "day": "Sat",
+   "day": "Mon",
    "grade": "D",
    "bc": "cold"
   },
@@ -275,9 +275,9 @@
     "sub": "1/4",
     "grade": "D",
     "bc": "cold",
-    "score": 0.35,
+    "score": 0.3,
     "best": "",
-    "why": "cold 8a-10a, 8p-9p \u00b7 chilly 11a-12p, 3p-7p",
+    "why": "cold 8a-10a, 7p-9p \u00b7 chilly 11a-12p, 3p-6p",
     "wet_mm": 0.0,
     "cells": {
      "8": {
@@ -326,17 +326,17 @@
       "c": "chl"
      },
      "19": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
-     },
-     "20": {
       "t": 38,
       "v": 0,
       "c": "cold"
      },
-     "21": {
+     "20": {
       "t": 36,
+      "v": 0,
+      "c": "cold"
+     },
+     "21": {
+      "t": 35,
       "v": 0,
       "c": "cold"
      }
@@ -348,9 +348,9 @@
     "sub": "1/5",
     "grade": "C",
     "bc": "",
-    "score": 0.714,
-    "best": "3p-4p",
-    "why": "chilly 5p-9p",
+    "score": 0.657,
+    "best": "3p",
+    "why": "chilly 4p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
@@ -359,27 +359,27 @@
       "c": ""
      },
      "16": {
-      "t": 50,
-      "v": 2,
-      "c": ""
-     },
-     "17": {
       "t": 49,
       "v": 1,
       "c": "chl"
      },
-     "18": {
-      "t": 47,
+     "17": {
+      "t": 48,
       "v": 1,
       "c": "chl"
      },
-     "19": {
+     "18": {
       "t": 45,
       "v": 1,
       "c": "chl"
      },
-     "20": {
+     "19": {
       "t": 43,
+      "v": 1,
+      "c": "chl"
+     },
+     "20": {
+      "t": 42,
       "v": 1,
       "c": "chl"
      },
@@ -394,27 +394,27 @@
     "date": "2027-01-06",
     "label": "Wed",
     "sub": "1/6",
-    "grade": "C",
+    "grade": "B",
     "bc": "",
-    "score": 0.6,
-    "best": "",
-    "why": "rain 3p-9p",
+    "score": 0.771,
+    "best": "3p-5p",
+    "why": "rain 6p-9p",
     "wet_mm": 0.0,
     "cells": {
      "15": {
-      "t": 55,
-      "v": 1,
-      "c": "rain"
+      "t": 52,
+      "v": 2,
+      "c": ""
      },
      "16": {
-      "t": 54,
-      "v": 1,
-      "c": "rain"
+      "t": 51,
+      "v": 2,
+      "c": ""
      },
      "17": {
-      "t": 53,
-      "v": 1,
-      "c": "rain"
+      "t": 50,
+      "v": 2,
+      "c": ""
      },
      "18": {
       "t": 51,
@@ -443,7 +443,7 @@
    {
     "date": "2027-01-07",
     "d": "Th",
-    "g": "A",
+    "g": "B",
     "bc": ""
    },
    {
@@ -468,7 +468,7 @@
     "date": "2027-01-11",
     "d": "Mo",
     "g": "F",
-    "bc": "rain"
+    "bc": "gst"
    },
    {
     "date": "2027-01-12",
