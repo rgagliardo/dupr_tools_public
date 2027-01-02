@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Cogbill Park",
- "updated": "2027-01-02T02:09:57",
+ "updated": "2027-01-02T03:10:33",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 10a today",
+ "headline": "Next OK window: 8a today",
  "wet_note": null,
- "reason": "wind (12 mph) \u2014 clean window Tue 3p",
+ "reason": "rain \u2014 clean window Tue 3p",
  "ranked": [
   {
    "day": "Tue",
@@ -57,12 +57,12 @@
    "bc": ""
   },
   {
-   "day": "Mon",
+   "day": "Today",
    "grade": "D",
    "bc": "cold"
   },
   {
-   "day": "Today",
+   "day": "Mon",
    "grade": "D",
    "bc": "cold"
   },
@@ -77,7 +77,7 @@
   "now": {
    "temp": 36,
    "dew": 30,
-   "wind": 2
+   "wind": 3
   },
   "court": {
    "wet_mm": 0.0,
@@ -91,15 +91,15 @@
     "sub": "1/2",
     "grade": "D",
     "bc": "cold",
-    "score": 0.343,
+    "score": 0.386,
     "best": "",
-    "why": "cold 8a-9a, 6p-9p \u00b7 wind (15 mph) 10a-4p \u00b7 chilly 5p",
-    "wet_mm": 0.0,
+    "why": "cold 9a, 6p-9p \u00b7 wind (15 mph) 10a-4p \u00b7 rain 8a \u00b7 NWS: cold 8a",
+    "wet_mm": 0.1,
     "cells": {
      "8": {
-      "t": 38,
-      "v": 0,
-      "c": "cold"
+      "t": 40,
+      "v": 1,
+      "c": "rain"
      },
      "9": {
       "t": 39,
