@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Forest Hill Park",
- "updated": "2027-01-02T07:58:44",
+ "updated": "2027-01-02T08:13:52",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 9a today",
- "wet_note": "court wet? \u2014 1.0mm, drying ~9a",
+ "wet_note": "court wet? \u2014 0.4mm, drying ~9a",
  "reason": "rain \u2014 clean window Tue 3p",
  "ranked": [
   {
@@ -76,13 +76,13 @@
   "source": "best",
   "now": {
    "temp": 37,
-   "dew": 31,
-   "wind": 5
+   "dew": 32,
+   "wind": 7
   },
   "court": {
-   "wet_mm": 1.0,
+   "wet_mm": 0.4,
    "obs_18h_mm": 0.4,
-   "radar_24h_mm": 2.1
+   "radar_24h_mm": 2.2
   },
   "days": [
    {
@@ -93,13 +93,13 @@
     "bc": "cold",
     "score": 0.429,
     "best": "",
-    "why": "cold 8a, 7p-9p \u00b7 wind (15 mph) 10a-4p \u00b7 chilly 5p-6p \u00b7 NWS: cold 9a",
+    "why": "cold 7p-9p \u00b7 raining now 8a \u00b7 wind (15 mph) 10a-4p \u00b7 NWS: cold 9a",
     "wet_mm": 0.4,
     "cells": {
      "8": {
       "t": 37,
       "v": 0,
-      "c": "cold"
+      "c": "rnow"
      },
      "9": {
       "t": 42,

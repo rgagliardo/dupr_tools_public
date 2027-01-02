@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Harry G. Daniel Park",
- "updated": "2027-01-02T07:58:43",
+ "updated": "2027-01-02T08:13:51",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -42,9 +42,9 @@
  },
  "playable_now": false,
  "kicker": "HOLD UP",
- "headline": "Next OK window: 8a today",
- "wet_note": "court wet? \u2014 0.7mm, drying ~8a",
- "reason": "rain \u2014 clean window Wed 3p",
+ "headline": "Next OK window: 10a today",
+ "wet_note": null,
+ "reason": "chilly \u2014 clean window Wed 3p",
  "ranked": [
   {
    "day": "Wed",
@@ -75,14 +75,14 @@
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 37,
-   "dew": 30,
-   "wind": 5
+   "temp": 42,
+   "dew": 33,
+   "wind": 9
   },
   "court": {
-   "wet_mm": 0.7,
+   "wet_mm": 0.0,
    "obs_18h_mm": 0.4,
-   "radar_24h_mm": 1.6
+   "radar_24h_mm": 1.7
   },
   "days": [
    {
@@ -91,15 +91,15 @@
     "sub": "1/2",
     "grade": "D",
     "bc": "cold",
-    "score": 0.429,
+    "score": 0.386,
     "best": "",
-    "why": "cold 9a, 7p-9p \u00b7 wind (15 mph) 11a-4p \u00b7 chilly 10a, 5p-6p \u00b7 NWS: cold 8a",
+    "why": "cold 9a, 7p-9p \u00b7 raining now 8a \u00b7 wind (15 mph) 11a-4p \u00b7 NWS: cold 8a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
       "t": 42,
-      "v": 1,
-      "c": "rain"
+      "v": 0,
+      "c": "rnow"
      },
      "9": {
       "t": 39,

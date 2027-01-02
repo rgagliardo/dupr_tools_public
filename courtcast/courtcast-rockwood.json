@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2027-01-02T07:58:42",
+ "updated": "2027-01-02T08:13:50",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -43,7 +43,7 @@
  "playable_now": false,
  "kicker": "HOLD UP",
  "headline": "Next OK window: 9a today",
- "wet_note": "court wet? \u2014 0.5mm, drying ~8a",
+ "wet_note": null,
  "reason": "rain \u2014 clean window Wed 3p",
  "ranked": [
   {
@@ -76,13 +76,13 @@
   "source": "best",
   "now": {
    "temp": 37,
-   "dew": 30,
-   "wind": 5
+   "dew": 31,
+   "wind": 7
   },
   "court": {
-   "wet_mm": 0.5,
+   "wet_mm": 0.0,
    "obs_18h_mm": 0.4,
-   "radar_24h_mm": 1.5
+   "radar_24h_mm": 1.6
   },
   "days": [
    {
@@ -93,13 +93,13 @@
     "bc": "cold",
     "score": 0.429,
     "best": "",
-    "why": "cold 8a, 7p-9p \u00b7 wind (15 mph) 10a-5p \u00b7 rain 9a \u00b7 NWS: cold 9a",
+    "why": "cold 7p-9p \u00b7 raining now 8a \u00b7 wind (15 mph) 10a-5p \u00b7 NWS: cold 9a",
     "wet_mm": 0.0,
     "cells": {
      "8": {
       "t": 37,
       "v": 0,
-      "c": "cold"
+      "c": "rnow"
      },
      "9": {
       "t": 42,
