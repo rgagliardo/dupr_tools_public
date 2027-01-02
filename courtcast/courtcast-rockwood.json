@@ -2,7 +2,7 @@
  "version": 1,
  "generator": "wx_play v4.12",
  "spot": "Rockwood Park",
- "updated": "2027-01-01T20:51:59",
+ "updated": "2027-01-01T21:07:08",
  "thresholds": {
   "rain_pct": {
    "degrade": 25,
@@ -41,10 +41,10 @@
   }
  },
  "playable_now": false,
- "kicker": "OK NOW",
- "headline": "not clean \u2014 until 9p (chilly)",
+ "kicker": "HOLD UP",
+ "headline": "Next OK window: Sat 9a",
  "wet_note": null,
- "reason": "clean window Tue 3p",
+ "reason": "chilly \u2014 clean window Tue 3p \u00b7 today: cold",
  "ranked": [
   {
    "day": "Tue",
@@ -62,20 +62,20 @@
    "bc": "cold"
   },
   {
-   "day": "Today",
+   "day": "Mon",
    "grade": "D",
    "bc": "cold"
   },
   {
-   "day": "Mon",
-   "grade": "D",
+   "day": "Sun",
+   "grade": "F",
    "bc": "cold"
   }
  ],
  "dashboard": {
   "source": "best",
   "now": {
-   "temp": 40,
+   "temp": 39,
    "dew": 29,
    "wind": 2
   },
@@ -89,18 +89,13 @@
     "date": "2027-01-01",
     "label": "Today",
     "sub": "1/1",
-    "grade": "D",
+    "grade": "F",
     "bc": "cold",
-    "score": 0.3,
+    "score": 0.0,
     "best": "",
-    "why": "cold 9p \u00b7 chilly 8p",
+    "why": "cold 9p",
     "wet_mm": 0.0,
     "cells": {
-     "20": {
-      "t": 40,
-      "v": 1,
-      "c": "chl"
-     },
      "21": {
       "t": 39,
       "v": 0,
